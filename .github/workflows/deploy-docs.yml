@@ -24,7 +24,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install mkdocs
+          pip install mkdocs-material
           # If you use themes or plugins, install from requirements.txt instead:
           # pip install -r requirements.txt
 

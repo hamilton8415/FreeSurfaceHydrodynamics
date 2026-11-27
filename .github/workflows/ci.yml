@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [ "matlab_bindings" "main" ]
+    branches: [ "main", "matlab_bindings" ]
   pull_request:
     branches: [ "main" ]
 

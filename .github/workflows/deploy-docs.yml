@@ -1,0 +1,32 @@
+name: Deploy MkDocs from Feature Branch
+
+on:
+  push:
+    branches:
+      - matlab_bindings # Or use 'feature/**' for all feature branches
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Needed for git-revision-date plugins if used
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - name: Install dependencies
+        run: |
+          pip install mkdocs
+          # If you use themes or plugins, install from requirements.txt instead:
+          # pip install -r requirements.txt
+
+      - name: Deploy to GitHub Pages
+        run: mkdocs gh-deploy --force

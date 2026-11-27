@@ -17,6 +17,11 @@ jobs:
         with:
           fetch-depth: 0 # Needed for git-revision-date plugins if used
 
+      - name: Install Doxygen
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y doxygen graphviz
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -24,7 +29,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install mkdocs-material
+          pip install mkdocs-material mkdocs mkdoxy
           # If you use themes or plugins, install from requirements.txt instead:
           # pip install -r requirements.txt
 

@@ -58,8 +58,13 @@ set(BOOST_USE_MULTITHREADED ON)
 set(BOOST_USE_STATIC_RUNTIME OFF)
 find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
 
-find_package(Matlab REQUIRED COMPONENTS MX_LIBRARY MEX_COMPILER)
 
+if(APPLE)
+    #Replace R2025a with your target MATLAB version
+    set(Matlab_ROOT_DIR "/Applications/MATLAB_R2025a.app" CACHE PATH "Path to MATLAB installation" FORCE)
+endif()
+find_package(Matlab REQUIRED COMPONENTS MX_LIBRARY MEX_COMPILER)
+message(STATUS "Found MATLAB root: ${Matlab_ROOT_DIR}")
 
 set(CMAKE_INSTALL_PREFIX  /opt/${PROJECT_NAME}/)
 include(GNUInstallDirs)
@@ -112,6 +117,34 @@ if(BUILD_PYTHON_BINDINGS)
     )
   ENDIF()
 ENDIF()
+
+option(BUILD_DOCS "Enable MkDoxy documentation targets" ON)
+
+if(BUILD_DOCS)
+    find_package(Doxygen REQUIRED)
+    find_program(MKDOCS_EXECUTABLE mkdocs)
+
+    if(MKDOCS_EXECUTABLE)
+        add_custom_target(docs ALL
+            COMMAND ${MKDOCS_EXECUTABLE} build
+                    --config-file ${CMAKE_SOURCE_DIR}/mkdocs.yml
+                    --site-dir ${CMAKE_BINARY_DIR}/site
+            WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+            COMMENT "Building documentation with MkDocs and MkDoxy"
+            VERBATIM
+        )
+
+        add_custom_target(docs_serve
+            COMMAND ${MKDOCS_EXECUTABLE} serve
+                    --config-file ${CMAKE_SOURCE_DIR}/mkdocs.yml
+            WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+            COMMENT "Serving MkDoxy documentation locally"
+            VERBATIM
+        )
+    else()
+        message(WARNING "mkdocs not found; documentation targets will not be available.")
+    endif()
+endif()
 
 if(CMAKE_CURRENT_SOURCE_DIR STREQUAL CMAKE_SOURCE_DIR)  # In Root, include targets for developers
   add_executable(IncidentWaveExample examples/IncidentWaveExample.cpp)

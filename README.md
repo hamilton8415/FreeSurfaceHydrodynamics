@@ -13,8 +13,16 @@ To build the library and examples from source, in the top-level directory of the
    $ make
    ```
 
+### Python bindings
 By default, python bindings are built, but they can be turned on/off with the cmake flag
 `-DBUILD_PYTHON_BINDINGS=<ON,OFF>`. If `pybind11` is missing, the bindings will not be built.
+
+### Matlab bindings
+Matlab bindings will be built if a matlab installation is found.  On MacOS cmake struggles to find the matlab installation, use the following to specify where to look (adjust this to match the installed version of matlab):
+
+$ cmake -DMatlab_ROOT_DIR="/Applications/MATLAB_R2025a.app" ..
+
+
 
 ## C++ Examples
 There are a number of example programs that exercise various portions of the library in an interactive way.  The source for these is in the examples directory and can be run from the build directory as indicated below.  Looking at the source code for these examples is a good way to understand the use of the library:

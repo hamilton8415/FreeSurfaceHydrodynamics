@@ -1,0 +1,1287 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classLinearIncidentWave" kind="class" language="C++" prot="public">
+    <compoundname>LinearIncidentWave</compoundname>
+    <basecompoundref refid="classIncidentWave" prot="public" virt="non-virtual">IncidentWave</basecompoundref>
+    <includes refid="LinearIncidentWave_8hpp" local="no">LinearIncidentWave.hpp</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classLinearIncidentWave_1ac7d3e702b8193ca9d24619688fec15ab" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double LinearIncidentWave::m_grav</definition>
+        <argsstring></argsstring>
+        <name>m_grav</name>
+        <qualifiedname>LinearIncidentWave::m_grav</qualifiedname>
+        <initializer>{9.81}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="99" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="99" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a50fce81d9bd4905de9fa8c10e03072a0" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double LinearIncidentWave::m_rho</definition>
+        <argsstring></argsstring>
+        <name>m_rho</name>
+        <qualifiedname>LinearIncidentWave::m_rho</qualifiedname>
+        <initializer>{1025.0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="100" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="100" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1ac09b5c68294963e7b6f084a288d5755f" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double LinearIncidentWave::m_depth</definition>
+        <argsstring></argsstring>
+        <name>m_depth</name>
+        <qualifiedname>LinearIncidentWave::m_depth</qualifiedname>
+        <initializer>{-1.0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="101" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="101" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int LinearIncidentWave::NumWaveComponents</definition>
+        <argsstring></argsstring>
+        <name>NumWaveComponents</name>
+        <qualifiedname>LinearIncidentWave::NumWaveComponents</qualifiedname>
+        <initializer>{0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="102" column="7" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="102" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a8f3279e28034a1cb2812cf8fe1fd49bb" prot="public" static="no" mutable="no">
+        <type>CoordSysType</type>
+        <definition>CoordSysType LinearIncidentWave::m_CoordSys</definition>
+        <argsstring></argsstring>
+        <name>m_CoordSys</name>
+        <qualifiedname>LinearIncidentWave::m_CoordSys</qualifiedname>
+        <initializer>{CoordSysType::ENU}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="103" column="16" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="103" bodyend="103"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1ad7fb1903057c383d7decfd3197c6acaa" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; WaveSpectrumType &gt;</type>
+        <definition>std::vector&lt;WaveSpectrumType&gt; LinearIncidentWave::m_SpectrumType</definition>
+        <argsstring></argsstring>
+        <name>m_SpectrumType</name>
+        <qualifiedname>LinearIncidentWave::m_SpectrumType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="105" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1acec721e5285259602bbfa304fad43bc3" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; Eigen::VectorXd &gt;</type>
+        <definition>std::vector&lt;Eigen::VectorXd&gt; LinearIncidentWave::m_Spectrum</definition>
+        <argsstring></argsstring>
+        <name>m_Spectrum</name>
+        <qualifiedname>LinearIncidentWave::m_Spectrum</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="106" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a62bf754bb2519146dbecf984269853fa" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; Eigen::VectorXd &gt;</type>
+        <definition>std::vector&lt;Eigen::VectorXd&gt; LinearIncidentWave::m_A</definition>
+        <argsstring></argsstring>
+        <name>m_A</name>
+        <qualifiedname>LinearIncidentWave::m_A</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="107" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a44f7c4ce235bdc787727b5436ad5d2e9" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; Eigen::VectorXd &gt;</type>
+        <definition>std::vector&lt;Eigen::VectorXd&gt; LinearIncidentWave::m_omega</definition>
+        <argsstring></argsstring>
+        <name>m_omega</name>
+        <qualifiedname>LinearIncidentWave::m_omega</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="108" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a30d846dea408bc7df73b131f490fdac6" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; Eigen::VectorXd &gt;</type>
+        <definition>std::vector&lt;Eigen::VectorXd&gt; LinearIncidentWave::m_k</definition>
+        <argsstring></argsstring>
+        <name>m_k</name>
+        <qualifiedname>LinearIncidentWave::m_k</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="109" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a59ea482611b496ee6f3627fa667b45e3" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; Eigen::VectorXd &gt;</type>
+        <definition>std::vector&lt;Eigen::VectorXd&gt; LinearIncidentWave::m_phases</definition>
+        <argsstring></argsstring>
+        <name>m_phases</name>
+        <qualifiedname>LinearIncidentWave::m_phases</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="110" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a1bf1583b7d096d151b3212d3a6bba83b" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; double &gt;</type>
+        <definition>std::vector&lt;double&gt; LinearIncidentWave::m_beta</definition>
+        <argsstring></argsstring>
+        <name>m_beta</name>
+        <qualifiedname>LinearIncidentWave::m_beta</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="111" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1ad74073d39576b6156b778dc554641b8e" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; double &gt;</type>
+        <definition>std::vector&lt;double&gt; LinearIncidentWave::m_Hs</definition>
+        <argsstring></argsstring>
+        <name>m_Hs</name>
+        <qualifiedname>LinearIncidentWave::m_Hs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="112" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classLinearIncidentWave_1a2696aaec7e31356976e333090e277cd7" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; double &gt;</type>
+        <definition>std::vector&lt;double&gt; LinearIncidentWave::m_Tp</definition>
+        <argsstring></argsstring>
+        <name>m_Tp</name>
+        <qualifiedname>LinearIncidentWave::m_Tp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="113" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="113" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classLinearIncidentWave_1a1cdd7da2d9e798d5980c72d0759a263d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>LinearIncidentWave::LinearIncidentWave</definition>
+        <argsstring>()</argsstring>
+        <name>LinearIncidentWave</name>
+        <qualifiedname>LinearIncidentWave::LinearIncidentWave</qualifiedname>
+        <briefdescription>
+<para>Constructor, defaults to monotchromatic wave and default gravity and density. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="54" column="3" bodyfile="src/LinearIncidentWave.cpp" bodystart="51" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1ad88d6ae4b17d1a18717be41a3e73540a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>LinearIncidentWave::LinearIncidentWave</definition>
+        <argsstring>(unsigned int seed)</argsstring>
+        <name>LinearIncidentWave</name>
+        <qualifiedname>LinearIncidentWave::LinearIncidentWave</qualifiedname>
+        <param>
+          <type>unsigned int</type>
+          <declname>seed</declname>
+        </param>
+        <briefdescription>
+<para>Constructor, sets seed and defaults to monotchromatic wave and default gravity and density. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="55" column="3" bodyfile="src/LinearIncidentWave.cpp" bodystart="57" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a5c892ac1252f6f97a4bca326f480052d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetSeed</definition>
+        <argsstring>(unsigned int seed)</argsstring>
+        <name>SetSeed</name>
+        <qualifiedname>LinearIncidentWave::SetSeed</qualifiedname>
+        <param>
+          <type>unsigned int</type>
+          <declname>seed</declname>
+        </param>
+        <briefdescription>
+<para>Sets seed to specified value. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="56" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="63" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1afc96485352777032608375a2bce1445f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToMonoChromatic</definition>
+        <argsstring>(double A, double T, double phase, double beta)</argsstring>
+        <name>SetToMonoChromatic</name>
+        <qualifiedname>LinearIncidentWave::SetToMonoChromatic</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>A</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>T</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>phase</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <briefdescription>
+<para>Select single frequency wave. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="57" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="84" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a39db8b37b08e8c2adf606f273d5868bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetDepth</definition>
+        <argsstring>(double h)</argsstring>
+        <name>SetDepth</name>
+        <qualifiedname>LinearIncidentWave::SetDepth</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>h</declname>
+        </param>
+        <briefdescription>
+<para>Sets depth, negative values indicate infinite depth. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="58" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="72" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1ad3292086775e15f38e70ed243cb20d23" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetCoordSysType</definition>
+        <argsstring>(CoordSysType CS)</argsstring>
+        <name>SetCoordSysType</name>
+        <qualifiedname>LinearIncidentWave::SetCoordSysType</qualifiedname>
+        <param>
+          <type>CoordSysType</type>
+          <declname>CS</declname>
+        </param>
+        <briefdescription>
+<para>Sets coordinate system type, ENU or NED. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="59" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="78" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1add0bb1925bfb46ce7385fcd151838d73" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrum</definition>
+        <argsstring>(double Hs, double beta)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <briefdescription>
+<para>Select PM-Spectrum (default num of phases). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="60" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="190" bodyend="193"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1ae583dde3e40c40b9c319baefa8202db5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrum</definition>
+        <argsstring>(double Hs, double beta, int n_phases)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <briefdescription>
+<para>Select PM-Spectrum (set num of phases). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="61" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="196" bodyend="228"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a994686d23dcffa3d1b42f444e71c3f44" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrum</definition>
+        <argsstring>(double Hs, double UnusedTp, double beta)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>UnusedTp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <briefdescription>
+<para>Select PM-Spectrum (default num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="62" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="176" bodyend="179"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a469fe249549cf6f7e239ed6073322847" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrum</definition>
+        <argsstring>(double Hs, double UnusedTp, double beta, int n_phases)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>UnusedTp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <briefdescription>
+<para>Select PM-Spectrum (set num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="63" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="183" bodyend="187"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1af24e6dff13318315cd4da539f3213abc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading</definition>
+        <argsstring>(double Hs, double beta, int n_phases, int spreading_factor, int n_sectors)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>spreading_factor</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_sectors</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="64" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="163" bodyend="172"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a03538ff77c7fdbd324044c3d7706a108" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading</definition>
+        <argsstring>(double Hs, double beta, int spreading_factor, int n_sectors)</argsstring>
+        <name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name>
+        <qualifiedname>LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>spreading_factor</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_sectors</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="65" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="158" bodyend="161"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1ae77787a7b86b2c3a39f4830f8fbea5bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToBretschneiderSpectrum</definition>
+        <argsstring>(double Hs, double Tp, double beta)</argsstring>
+        <name>SetToBretschneiderSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToBretschneiderSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>Tp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <briefdescription>
+<para>Select PM-Spectrum (default num of phases). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="66" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="104" bodyend="107"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1acd7d8bd93f6ac193f96d511e47b44957" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToBretschneiderSpectrum</definition>
+        <argsstring>(double Hs, double Tp, double beta, int n_phases)</argsstring>
+        <name>SetToBretschneiderSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToBretschneiderSpectrum</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>Tp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <briefdescription>
+<para>Select Bretschneider Spectrum (set num of phases). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="67" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="126" bodyend="156"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a98f10bf964a45185671c9f5768896b4e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading</definition>
+        <argsstring>(double Hs, double Tp, double beta, int spreading_factor, int n_sectors)</argsstring>
+        <name>SetToBretschneiderSpectrumWithCos2Spreading</name>
+        <qualifiedname>LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>Tp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>spreading_factor</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_sectors</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="68" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="109" bodyend="112"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a72e672480ea141852ae4d3aa42271c74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading</definition>
+        <argsstring>(double Hs, double Tp, double beta, int n_phases, int spreading_factor, int n_sectors)</argsstring>
+        <name>SetToBretschneiderSpectrumWithCos2Spreading</name>
+        <qualifiedname>LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>Hs</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>Tp</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>spreading_factor</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_sectors</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="69" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="114" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a753a9c718e87fea4cdf7f496befeff1f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToCustomSpectrum</definition>
+        <argsstring>(std::vector&lt; double &gt; freq, std::vector&lt; double &gt; S, double beta)</argsstring>
+        <name>SetToCustomSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToCustomSpectrum</qualifiedname>
+        <param>
+          <type>std::vector&lt; double &gt;</type>
+          <declname>freq</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; double &gt;</type>
+          <declname>S</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <briefdescription>
+<para>Specify Custom Spectrum (default num of phases). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="70" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="231" bodyend="234"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a66b8ee1286f2ae2cf513e33bbe075eea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::SetToCustomSpectrum</definition>
+        <argsstring>(std::vector&lt; double &gt; freq, std::vector&lt; double &gt; S, double beta, int n_phases)</argsstring>
+        <name>SetToCustomSpectrum</name>
+        <qualifiedname>LinearIncidentWave::SetToCustomSpectrum</qualifiedname>
+        <param>
+          <type>std::vector&lt; double &gt;</type>
+          <declname>freq</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; double &gt;</type>
+          <declname>S</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>beta</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n_phases</declname>
+        </param>
+        <briefdescription>
+<para>Specify Custom Spectrum (set num of phases) freq[Hz], S[m^2/Hz]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="71" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="238" bodyend="271"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::PrintWaveInfo</definition>
+        <argsstring>() const</argsstring>
+        <name>PrintWaveInfo</name>
+        <qualifiedname>LinearIncidentWave::PrintWaveInfo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="72" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="328" bodyend="380"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, int n) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <reimplements refid="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82">eta</reimplements>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="74" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="497" bodyend="500"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <reimplements refid="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1">eta</reimplements>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="75" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="541" bodyend="544"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, double *deta_dx, double *deta_dy, int n) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dx</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dy</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="77" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="492" bodyend="495"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a09ac48bd6ae8be435f0db1e9b70fa7b0" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, double *deta_dx, double *deta_dy) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dx</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dy</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="78" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="536" bodyend="539"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a7068231e7bebe5cf95d3d240470f8f1d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, double *deta_dx, double *deta_dy, double *u_east, double *v_north, int n) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dx</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dy</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>u_east</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>v_north</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="80" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="404" bodyend="490"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a84b324f5e988b2df100ca992730bb4fc" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, double *deta_dx, double *deta_dy, double *u_east, double *v_north) const</argsstring>
+        <name>eta</name>
+        <qualifiedname>LinearIncidentWave::eta</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dx</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>deta_dy</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>u_east</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>v_north</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="83" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="502" bodyend="534"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a8b4393f8cf2eb829a063b667e5dbc5b4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::etadot</definition>
+        <argsstring>(double x, double y, double t, int n) const</argsstring>
+        <name>etadot</name>
+        <qualifiedname>LinearIncidentWave::etadot</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="87" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="546" bodyend="560"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a397903dab3438d89a36e37fcc3c11fde" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::etadot</definition>
+        <argsstring>(double x, double y, double t) const</argsstring>
+        <name>etadot</name>
+        <qualifiedname>LinearIncidentWave::etadot</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="88" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="562" bodyend="569"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a86836ab7eb1bb7cf94b4eb61dd8703fe" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::vel</definition>
+        <argsstring>(double x, double y, double z, double t, double *vel_x, double *vel_y, double *vel_z, int n) const</argsstring>
+        <name>vel</name>
+        <qualifiedname>LinearIncidentWave::vel</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>z</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_x</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_y</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_z</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="90" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="590" bodyend="629"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a78e0ea933ee5d4e77856dfffd799a14e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void LinearIncidentWave::vel</definition>
+        <argsstring>(double x, double y, double z, double t, double *vel_x, double *vel_y, double *vel_z) const</argsstring>
+        <name>vel</name>
+        <qualifiedname>LinearIncidentWave::vel</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>z</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_x</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_y</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>vel_z</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="91" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="571" bodyend="588"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1af99a3b841baad53fefaf008df5e212ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string LinearIncidentWave::Version</definition>
+        <argsstring>()</argsstring>
+        <name>Version</name>
+        <qualifiedname>LinearIncidentWave::Version</qualifiedname>
+        <briefdescription>
+<para>Returns Version String. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="93" column="15" bodyfile="src/LinearIncidentWave.cpp" bodystart="648" bodyend="648"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a904c37846d9c632a8acbeb8af21d0436" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int LinearIncidentWave::MajorVersionNumber</definition>
+        <argsstring>()</argsstring>
+        <name>MajorVersionNumber</name>
+        <qualifiedname>LinearIncidentWave::MajorVersionNumber</qualifiedname>
+        <briefdescription>
+<para>Returns Major Version Number. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="94" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="651" bodyend="651"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a23753342b66c97c29f728241c3635538" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int LinearIncidentWave::MinorVersionNumber</definition>
+        <argsstring>()</argsstring>
+        <name>MinorVersionNumber</name>
+        <qualifiedname>LinearIncidentWave::MinorVersionNumber</qualifiedname>
+        <briefdescription>
+<para>Returns Minor Version Number. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="95" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="654" bodyend="654"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1a6e2f4ab75baf88d36105d33b1c963de1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int LinearIncidentWave::PatchVersionNumber</definition>
+        <argsstring>()</argsstring>
+        <name>PatchVersionNumber</name>
+        <qualifiedname>LinearIncidentWave::PatchVersionNumber</qualifiedname>
+        <briefdescription>
+<para>Returns Major Version Number. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="96" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="657" bodyend="657"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="classLinearIncidentWave_1aca2f8baf50f68113d26cfe27f747d56d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::ostream &amp;</type>
+        <definition>std::ostream &amp; operator&lt;&lt;</definition>
+        <argsstring>(std::ostream &amp;out, const LinearIncidentWave &amp;IncWave)</argsstring>
+        <name>operator&lt;&lt;</name>
+        <qualifiedname>LinearIncidentWave::operator&lt;&lt;</qualifiedname>
+        <param>
+          <type>std::ostream &amp;</type>
+          <declname>out</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classLinearIncidentWave" kindref="compound">LinearIncidentWave</ref> &amp;</type>
+          <declname>IncWave</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="73" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="382" bodyend="386"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classLinearIncidentWave_1aae17b8cbb895b6812f19a81bedfa4e09" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::WaveNumber</definition>
+        <argsstring>(double w)</argsstring>
+        <name>WaveNumber</name>
+        <qualifiedname>LinearIncidentWave::WaveNumber</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>w</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="116" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="631" bodyend="645"/>
+      </memberdef>
+      <memberdef kind="function" id="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double LinearIncidentWave::ComputeDistanceFromOriginAlongWaveDir</definition>
+        <argsstring>(double x, double y, int n) const</argsstring>
+        <name>ComputeDistanceFromOriginAlongWaveDir</name>
+        <qualifiedname>LinearIncidentWave::ComputeDistanceFromOriginAlongWaveDir</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="117" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="388" bodyend="402"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The <ref refid="classIncidentWave" kindref="compound">IncidentWave</ref> class generates wave heights and fluid velocities at specified points and times. The waves are specfied as Monochromatic, Pierson-Moskowitz, or by a supplied spectrum. The wave direction (beta) is specified at the time of wave-type selection. At this time the resulting waves are from a single direction. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>After initialization, member functions provide the wave height and fluid velocities at specified points in space and time.</para>
+<para><simplesect kind="author"><para>Andrew Hamilton </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>IncidentWave</label>
+        <link refid="classIncidentWave"/>
+      </node>
+      <node id="1">
+        <label>LinearIncidentWave</label>
+        <link refid="classLinearIncidentWave"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>IncidentWave</label>
+        <link refid="classIncidentWave"/>
+      </node>
+      <node id="1">
+        <label>LinearIncidentWave</label>
+        <link refid="classLinearIncidentWave"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="51" column="1" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="52" bodyend="118"/>
+    <listofallmembers>
+      <member refid="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" prot="private" virt="non-virtual"><scope>LinearIncidentWave</scope><name>ComputeDistanceFromOriginAlongWaveDir</name></member>
+      <member refid="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" prot="public" virt="virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" prot="public" virt="virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a09ac48bd6ae8be435f0db1e9b70fa7b0" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a7068231e7bebe5cf95d3d240470f8f1d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a84b324f5e988b2df100ca992730bb4fc" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
+      <member refid="classLinearIncidentWave_1a8b4393f8cf2eb829a063b667e5dbc5b4" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>etadot</name></member>
+      <member refid="classLinearIncidentWave_1a397903dab3438d89a36e37fcc3c11fde" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>etadot</name></member>
+      <member refid="classLinearIncidentWave_1a1cdd7da2d9e798d5980c72d0759a263d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>LinearIncidentWave</name></member>
+      <member refid="classLinearIncidentWave_1ad88d6ae4b17d1a18717be41a3e73540a" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>LinearIncidentWave</name></member>
+      <member refid="classLinearIncidentWave_1a62bf754bb2519146dbecf984269853fa" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_A</name></member>
+      <member refid="classLinearIncidentWave_1a1bf1583b7d096d151b3212d3a6bba83b" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_beta</name></member>
+      <member refid="classLinearIncidentWave_1a8f3279e28034a1cb2812cf8fe1fd49bb" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_CoordSys</name></member>
+      <member refid="classLinearIncidentWave_1ac09b5c68294963e7b6f084a288d5755f" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_depth</name></member>
+      <member refid="classLinearIncidentWave_1ac7d3e702b8193ca9d24619688fec15ab" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_grav</name></member>
+      <member refid="classLinearIncidentWave_1ad74073d39576b6156b778dc554641b8e" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_Hs</name></member>
+      <member refid="classLinearIncidentWave_1a30d846dea408bc7df73b131f490fdac6" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_k</name></member>
+      <member refid="classLinearIncidentWave_1a44f7c4ce235bdc787727b5436ad5d2e9" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_omega</name></member>
+      <member refid="classLinearIncidentWave_1a59ea482611b496ee6f3627fa667b45e3" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_phases</name></member>
+      <member refid="classLinearIncidentWave_1a50fce81d9bd4905de9fa8c10e03072a0" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_rho</name></member>
+      <member refid="classLinearIncidentWave_1acec721e5285259602bbfa304fad43bc3" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_Spectrum</name></member>
+      <member refid="classLinearIncidentWave_1ad7fb1903057c383d7decfd3197c6acaa" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_SpectrumType</name></member>
+      <member refid="classLinearIncidentWave_1a2696aaec7e31356976e333090e277cd7" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>m_Tp</name></member>
+      <member refid="classLinearIncidentWave_1a904c37846d9c632a8acbeb8af21d0436" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>MajorVersionNumber</name></member>
+      <member refid="classLinearIncidentWave_1a23753342b66c97c29f728241c3635538" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>MinorVersionNumber</name></member>
+      <member refid="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>NumWaveComponents</name></member>
+      <member refid="classLinearIncidentWave_1aca2f8baf50f68113d26cfe27f747d56d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>operator&lt;&lt;</name></member>
+      <member refid="classLinearIncidentWave_1a6e2f4ab75baf88d36105d33b1c963de1" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>PatchVersionNumber</name></member>
+      <member refid="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>PrintWaveInfo</name></member>
+      <member refid="classLinearIncidentWave_1ad3292086775e15f38e70ed243cb20d23" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetCoordSysType</name></member>
+      <member refid="classLinearIncidentWave_1a39db8b37b08e8c2adf606f273d5868bf" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetDepth</name></member>
+      <member refid="classLinearIncidentWave_1a5c892ac1252f6f97a4bca326f480052d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetSeed</name></member>
+      <member refid="classLinearIncidentWave_1ae77787a7b86b2c3a39f4830f8fbea5bb" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToBretschneiderSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1acd7d8bd93f6ac193f96d511e47b44957" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToBretschneiderSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1a98f10bf964a45185671c9f5768896b4e" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToBretschneiderSpectrumWithCos2Spreading</name></member>
+      <member refid="classLinearIncidentWave_1a72e672480ea141852ae4d3aa42271c74" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToBretschneiderSpectrumWithCos2Spreading</name></member>
+      <member refid="classLinearIncidentWave_1a753a9c718e87fea4cdf7f496befeff1f" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToCustomSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1a66b8ee1286f2ae2cf513e33bbe075eea" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToCustomSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1afc96485352777032608375a2bce1445f" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToMonoChromatic</name></member>
+      <member refid="classLinearIncidentWave_1add0bb1925bfb46ce7385fcd151838d73" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1ae583dde3e40c40b9c319baefa8202db5" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1a994686d23dcffa3d1b42f444e71c3f44" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1a469fe249549cf6f7e239ed6073322847" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrum</name></member>
+      <member refid="classLinearIncidentWave_1af24e6dff13318315cd4da539f3213abc" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name></member>
+      <member refid="classLinearIncidentWave_1a03538ff77c7fdbd324044c3d7706a108" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name></member>
+      <member refid="classLinearIncidentWave_1a86836ab7eb1bb7cf94b4eb61dd8703fe" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>vel</name></member>
+      <member refid="classLinearIncidentWave_1a78e0ea933ee5d4e77856dfffd799a14e" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>vel</name></member>
+      <member refid="classLinearIncidentWave_1af99a3b841baad53fefaf008df5e212ed" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>Version</name></member>
+      <member refid="classLinearIncidentWave_1aae17b8cbb895b6812f19a81bedfa4e09" prot="private" virt="non-virtual"><scope>LinearIncidentWave</scope><name>WaveNumber</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

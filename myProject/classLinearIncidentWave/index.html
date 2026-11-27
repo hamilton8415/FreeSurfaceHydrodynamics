@@ -1,0 +1,1893 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://example.com/myProject/classLinearIncidentWave/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Class LinearIncidentWave - FreeSurfaceHydrodynamics Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#class-linearincidentwave" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="FreeSurfaceHydrodynamics Documentation" class="md-header__button md-logo" aria-label="FreeSurfaceHydrodynamics Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            FreeSurfaceHydrodynamics Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Class LinearIncidentWave
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="FreeSurfaceHydrodynamics Documentation" class="md-nav__button md-logo" aria-label="FreeSurfaceHydrodynamics Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    FreeSurfaceHydrodynamics Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../BuildAndInstall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build and Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CppExamples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C++ Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../PythonExamples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MatlabExamples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matlab Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CoordinateSystems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coordinate Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../annotated/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class List
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../classes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hierarchy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Hierarchy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File List
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#public-attributes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Attributes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#public-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#public-functions-inherited-from-incidentwave" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Functions inherited from IncidentWave
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed Description
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#public-attributes-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Attributes Documentation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Public Attributes Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#variable-numwavecomponents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable NumWaveComponents
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_A
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_coordsys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_CoordSys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_hs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_Hs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_spectrum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_Spectrum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_spectrumtype" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_SpectrumType
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_tp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_Tp
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_beta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_beta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_depth" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_depth
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_grav" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_grav
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_k" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_k
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_omega" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_omega
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_phases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_phases
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variable-m_rho" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_rho
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#public-functions-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Functions Documentation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Public Functions Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#function-linearincidentwave-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function LinearIncidentWave [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-linearincidentwave-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function LinearIncidentWave [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-majorversionnumber" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function MajorVersionNumber
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-minorversionnumber" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function MinorVersionNumber
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-patchversionnumber" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function PatchVersionNumber
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-printwaveinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function PrintWaveInfo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-setcoordsystype" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetCoordSysType
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-setdepth" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetDepth
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-setseed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetSeed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settobretschneiderspectrum-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToBretschneiderSpectrum [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settobretschneiderspectrum-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToBretschneiderSpectrum [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settobretschneiderspectrumwithcos2spreading-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToBretschneiderSpectrumWithCos2Spreading [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settobretschneiderspectrumwithcos2spreading-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToBretschneiderSpectrumWithCos2Spreading [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settocustomspectrum-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToCustomSpectrum [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settocustomspectrum-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToCustomSpectrum [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settomonochromatic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToMonoChromatic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrum-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrum [1/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrum-24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrum [2/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrum-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrum [3/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrum-44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrum [4/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrumwithcos2spreading-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrumWithCos2Spreading [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-settopiersonmoskowitzspectrumwithcos2spreading-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetToPiersonMoskowitzSpectrumWithCos2Spreading [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function Version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [1/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [2/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [3/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-46" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [4/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-56" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [5/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-eta-66" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function eta [6/6]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-etadot-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function etadot [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-etadot-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function etadot [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-vel-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function vel [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-vel-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function vel [2/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#friends-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Friends Documentation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Friends Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#friend-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        friend operator&lt;&lt;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="class-linearincidentwave">Class LinearIncidentWave<a class="headerlink" href="#class-linearincidentwave" title="Permanent link">&para;</a></h1>
+<p><a href="../annotated/"><strong>ClassList</strong></a> <strong>&gt;</strong> <a href="./"><strong>LinearIncidentWave</strong></a></p>
+<p><em>The</em> <a href="../classIncidentWave/"><em><strong>IncidentWave</strong></em></a> <em>class generates wave heights and fluid velocities at specified points and times. The waves are specfied as Monochromatic, Pierson-Moskowitz, or by a supplied spectrum. The wave direction (beta) is specified at the time of wave-type selection. At this time the resulting waves are from a single direction.</em><a href="#detailed-description">More...</a></p>
+<ul>
+<li><code>#include &lt;LinearIncidentWave.hpp&gt;</code></li>
+</ul>
+<p>Inherits the following classes: <a href="../classIncidentWave/">IncidentWave</a></p>
+<h2 id="public-attributes">Public Attributes<a class="headerlink" href="#public-attributes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Type</th>
+<th style="text-align: left;">Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">int</td>
+<td style="text-align: left;"><a href="#variable-numwavecomponents"><strong>NumWaveComponents</strong></a>   = <code>{0}</code><br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; Eigen::VectorXd &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_a"><strong>m_A</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">CoordSysType</td>
+<td style="text-align: left;"><a href="#variable-m_coordsys"><strong>m_CoordSys</strong></a>   = <code>{CoordSysType::ENU}</code><br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; double &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_hs"><strong>m_Hs</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; Eigen::VectorXd &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_spectrum"><strong>m_Spectrum</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; WaveSpectrumType &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_spectrumtype"><strong>m_SpectrumType</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; double &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_tp"><strong>m_Tp</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; double &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_beta"><strong>m_beta</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#variable-m_depth"><strong>m_depth</strong></a>   = <code>{-1.0}</code><br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#variable-m_grav"><strong>m_grav</strong></a>   = <code>{9.81}</code><br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; Eigen::VectorXd &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_k"><strong>m_k</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; Eigen::VectorXd &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_omega"><strong>m_omega</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::vector&lt; Eigen::VectorXd &gt;</td>
+<td style="text-align: left;"><a href="#variable-m_phases"><strong>m_phases</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#variable-m_rho"><strong>m_rho</strong></a>   = <code>{1025.0}</code><br></td>
+</tr>
+</tbody>
+</table>
+<h2 id="public-functions">Public Functions<a class="headerlink" href="#public-functions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Type</th>
+<th style="text-align: left;">Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"><a href="#function-linearincidentwave-12"><strong>LinearIncidentWave</strong></a> () <br><em>Constructor, defaults to monotchromatic wave and default gravity and density.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"><a href="#function-linearincidentwave-22"><strong>LinearIncidentWave</strong></a> (unsigned int seed) <br><em>Constructor, sets seed and defaults to monotchromatic wave and default gravity and density.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">int</td>
+<td style="text-align: left;"><a href="#function-majorversionnumber"><strong>MajorVersionNumber</strong></a> () <br><em>Returns Major Version Number.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">int</td>
+<td style="text-align: left;"><a href="#function-minorversionnumber"><strong>MinorVersionNumber</strong></a> () <br><em>Returns Minor Version Number.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">int</td>
+<td style="text-align: left;"><a href="#function-patchversionnumber"><strong>PatchVersionNumber</strong></a> () <br><em>Returns Major Version Number.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-printwaveinfo"><strong>PrintWaveInfo</strong></a> () const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-setcoordsystype"><strong>SetCoordSysType</strong></a> (CoordSysType CS) <br><em>Sets coordinate system type, ENU or NED.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-setdepth"><strong>SetDepth</strong></a> (double h) <br><em>Sets depth, negative values indicate infinite depth.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-setseed"><strong>SetSeed</strong></a> (unsigned int seed) <br><em>Sets seed to specified value.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settobretschneiderspectrum-12"><strong>SetToBretschneiderSpectrum</strong></a> (double Hs, double Tp, double beta) <br><em>Select PM-Spectrum (default num of phases).</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settobretschneiderspectrum-22"><strong>SetToBretschneiderSpectrum</strong></a> (double Hs, double Tp, double beta, int n_phases) <br><em>Select Bretschneider Spectrum (set num of phases).</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settobretschneiderspectrumwithcos2spreading-12"><strong>SetToBretschneiderSpectrumWithCos2Spreading</strong></a> (double Hs, double Tp, double beta, int spreading_factor, int n_sectors) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settobretschneiderspectrumwithcos2spreading-22"><strong>SetToBretschneiderSpectrumWithCos2Spreading</strong></a> (double Hs, double Tp, double beta, int n_phases, int spreading_factor, int n_sectors) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settocustomspectrum-12"><strong>SetToCustomSpectrum</strong></a> (std::vector&lt; double &gt; freq, std::vector&lt; double &gt; S, double beta) <br><em>Specify Custom Spectrum (default num of phases).</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settocustomspectrum-22"><strong>SetToCustomSpectrum</strong></a> (std::vector&lt; double &gt; freq, std::vector&lt; double &gt; S, double beta, int n_phases) <br><em>Specify Custom Spectrum (set num of phases) freq[Hz], S[m^2/Hz].</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settomonochromatic"><strong>SetToMonoChromatic</strong></a> (double A, double T, double phase, double beta) <br><em>Select single frequency wave.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrum-14"><strong>SetToPiersonMoskowitzSpectrum</strong></a> (double Hs, double beta) <br><em>Select PM-Spectrum (default num of phases).</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrum-24"><strong>SetToPiersonMoskowitzSpectrum</strong></a> (double Hs, double beta, int n_phases) <br><em>Select PM-Spectrum (set num of phases).</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrum-34"><strong>SetToPiersonMoskowitzSpectrum</strong></a> (double Hs, double UnusedTp, double beta) <br><em>Select PM-Spectrum (default num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future].</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrum-44"><strong>SetToPiersonMoskowitzSpectrum</strong></a> (double Hs, double UnusedTp, double beta, int n_phases) <br><em>Select PM-Spectrum (set num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future].</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrumwithcos2spreading-12"><strong>SetToPiersonMoskowitzSpectrumWithCos2Spreading</strong></a> (double Hs, double beta, int n_phases, int spreading_factor, int n_sectors) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrumwithcos2spreading-22"><strong>SetToPiersonMoskowitzSpectrumWithCos2Spreading</strong></a> (double Hs, double beta, int spreading_factor, int n_sectors) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">std::string</td>
+<td style="text-align: left;"><a href="#function-version"><strong>Version</strong></a> () <br><em>Returns Version String.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">virtual double</td>
+<td style="text-align: left;"><a href="#function-eta-16"><strong>eta</strong></a> (double x, double y, double t, int n) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">virtual double</td>
+<td style="text-align: left;"><a href="#function-eta-26"><strong>eta</strong></a> (double x, double y, double t) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-eta-36"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, int n) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-eta-46"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-eta-56"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u_east, double * v_north, int n) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-eta-66"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u_east, double * v_north) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-etadot-12"><strong>etadot</strong></a> (double x, double y, double t, int n) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">double</td>
+<td style="text-align: left;"><a href="#function-etadot-22"><strong>etadot</strong></a> (double x, double y, double t) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-vel-12"><strong>vel</strong></a> (double x, double y, double z, double t, double * vel_x, double * vel_y, double * vel_z, int n) const<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-vel-22"><strong>vel</strong></a> (double x, double y, double z, double t, double * vel_x, double * vel_y, double * vel_z) const<br></td>
+</tr>
+</tbody>
+</table>
+<h2 id="public-functions-inherited-from-incidentwave">Public Functions inherited from IncidentWave<a class="headerlink" href="#public-functions-inherited-from-incidentwave" title="Permanent link">&para;</a></h2>
+<p>See <a href="../classIncidentWave/">IncidentWave</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Type</th>
+<th style="text-align: left;">Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">virtual double</td>
+<td style="text-align: left;"><a href="../classIncidentWave/#function-eta-12"><strong>eta</strong></a> (double x, double y, double t, int n) const = 0<br></td>
+</tr>
+<tr>
+<td style="text-align: right;">virtual double</td>
+<td style="text-align: left;"><a href="../classIncidentWave/#function-eta-22"><strong>eta</strong></a> (double x, double y, double t) const = 0<br></td>
+</tr>
+</tbody>
+</table>
+<h2 id="detailed-description">Detailed Description<a class="headerlink" href="#detailed-description" title="Permanent link">&para;</a></h2>
+<p>After initialization, member functions provide the wave height and fluid velocities at specified points in space and time.</p>
+<p><strong>Author:</strong></p>
+<p>Andrew Hamilton </p>
+<h2 id="public-attributes-documentation">Public Attributes Documentation<a class="headerlink" href="#public-attributes-documentation" title="Permanent link">&para;</a></h2>
+<h3 id="variable-numwavecomponents">variable NumWaveComponents<a class="headerlink" href="#variable-numwavecomponents" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">NumWaveComponents</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_a">variable m_A<a class="headerlink" href="#variable-m_a" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_A</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_coordsys">variable m_CoordSys<a class="headerlink" href="#variable-m_coordsys" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">CoordSysType</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_CoordSys</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_hs">variable m_Hs<a class="headerlink" href="#variable-m_hs" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">double</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_Hs</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_spectrum">variable m_Spectrum<a class="headerlink" href="#variable-m_spectrum" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_Spectrum</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_spectrumtype">variable m_SpectrumType<a class="headerlink" href="#variable-m_spectrumtype" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">WaveSpectrumType</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_SpectrumType</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_tp">variable m_Tp<a class="headerlink" href="#variable-m_tp" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">double</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_Tp</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_beta">variable m_beta<a class="headerlink" href="#variable-m_beta" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">double</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_beta</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_depth">variable m_depth<a class="headerlink" href="#variable-m_depth" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_depth</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_grav">variable m_grav<a class="headerlink" href="#variable-m_grav" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_grav</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_k">variable m_k<a class="headerlink" href="#variable-m_k" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_k</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_omega">variable m_omega<a class="headerlink" href="#variable-m_omega" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_omega</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_phases">variable m_phases<a class="headerlink" href="#variable-m_phases" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_phases</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
+<h3 id="variable-m_rho">variable m_rho<a class="headerlink" href="#variable-m_rho" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_rho</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+<h2 id="public-functions-documentation">Public Functions Documentation<a class="headerlink" href="#public-functions-documentation" title="Permanent link">&para;</a></h2>
+<h3 id="function-linearincidentwave-12">function LinearIncidentWave [1/2]<a class="headerlink" href="#function-linearincidentwave-12" title="Permanent link">&para;</a></h3>
+<p><em>Constructor, defaults to monotchromatic wave and default gravity and density.</em> 
+<div class="highlight"><pre><span></span><code><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">LinearIncidentWave</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-linearincidentwave-22">function LinearIncidentWave [2/2]<a class="headerlink" href="#function-linearincidentwave-22" title="Permanent link">&para;</a></h3>
+<p><em>Constructor, sets seed and defaults to monotchromatic wave and default gravity and density.</em> 
+<div class="highlight"><pre><span></span><code><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">LinearIncidentWave</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">seed</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-majorversionnumber">function MajorVersionNumber<a class="headerlink" href="#function-majorversionnumber" title="Permanent link">&para;</a></h3>
+<p><em>Returns Major Version Number.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">MajorVersionNumber</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-minorversionnumber">function MinorVersionNumber<a class="headerlink" href="#function-minorversionnumber" title="Permanent link">&para;</a></h3>
+<p><em>Returns Minor Version Number.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">MinorVersionNumber</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-patchversionnumber">function PatchVersionNumber<a class="headerlink" href="#function-patchversionnumber" title="Permanent link">&para;</a></h3>
+<p><em>Returns Major Version Number.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">PatchVersionNumber</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-printwaveinfo">function PrintWaveInfo<a class="headerlink" href="#function-printwaveinfo" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">PrintWaveInfo</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-setcoordsystype">function SetCoordSysType<a class="headerlink" href="#function-setcoordsystype" title="Permanent link">&para;</a></h3>
+<p><em>Sets coordinate system type, ENU or NED.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetCoordSysType</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">CoordSysType</span><span class="w"> </span><span class="n">CS</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-setdepth">function SetDepth<a class="headerlink" href="#function-setdepth" title="Permanent link">&para;</a></h3>
+<p><em>Sets depth, negative values indicate infinite depth.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetDepth</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">h</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-setseed">function SetSeed<a class="headerlink" href="#function-setseed" title="Permanent link">&para;</a></h3>
+<p><em>Sets seed to specified value.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetSeed</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">seed</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settobretschneiderspectrum-12">function SetToBretschneiderSpectrum [1/2]<a class="headerlink" href="#function-settobretschneiderspectrum-12" title="Permanent link">&para;</a></h3>
+<p><em>Select PM-Spectrum (default num of phases).</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToBretschneiderSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Tp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settobretschneiderspectrum-22">function SetToBretschneiderSpectrum [2/2]<a class="headerlink" href="#function-settobretschneiderspectrum-22" title="Permanent link">&para;</a></h3>
+<p><em>Select Bretschneider Spectrum (set num of phases).</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToBretschneiderSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Tp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settobretschneiderspectrumwithcos2spreading-12">function SetToBretschneiderSpectrumWithCos2Spreading [1/2]<a class="headerlink" href="#function-settobretschneiderspectrumwithcos2spreading-12" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToBretschneiderSpectrumWithCos2Spreading</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Tp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">spreading_factor</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_sectors</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-settobretschneiderspectrumwithcos2spreading-22">function SetToBretschneiderSpectrumWithCos2Spreading [2/2]<a class="headerlink" href="#function-settobretschneiderspectrumwithcos2spreading-22" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToBretschneiderSpectrumWithCos2Spreading</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Tp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">spreading_factor</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_sectors</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-settocustomspectrum-12">function SetToCustomSpectrum [1/2]<a class="headerlink" href="#function-settocustomspectrum-12" title="Permanent link">&para;</a></h3>
+<p><em>Specify Custom Spectrum (default num of phases).</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToCustomSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">freq</span><span class="p">,</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">S</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settocustomspectrum-22">function SetToCustomSpectrum [2/2]<a class="headerlink" href="#function-settocustomspectrum-22" title="Permanent link">&para;</a></h3>
+<p><em>Specify Custom Spectrum (set num of phases) freq[Hz], S[m^2/Hz].</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToCustomSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">freq</span><span class="p">,</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">S</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settomonochromatic">function SetToMonoChromatic<a class="headerlink" href="#function-settomonochromatic" title="Permanent link">&para;</a></h3>
+<p><em>Select single frequency wave.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToMonoChromatic</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">A</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">T</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">phase</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrum-14">function SetToPiersonMoskowitzSpectrum [1/4]<a class="headerlink" href="#function-settopiersonmoskowitzspectrum-14" title="Permanent link">&para;</a></h3>
+<p><em>Select PM-Spectrum (default num of phases).</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrum-24">function SetToPiersonMoskowitzSpectrum [2/4]<a class="headerlink" href="#function-settopiersonmoskowitzspectrum-24" title="Permanent link">&para;</a></h3>
+<p><em>Select PM-Spectrum (set num of phases).</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrum-34">function SetToPiersonMoskowitzSpectrum [3/4]<a class="headerlink" href="#function-settopiersonmoskowitzspectrum-34" title="Permanent link">&para;</a></h3>
+<p><em>Select PM-Spectrum (default num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future].</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">UnusedTp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrum-44">function SetToPiersonMoskowitzSpectrum [4/4]<a class="headerlink" href="#function-settopiersonmoskowitzspectrum-44" title="Permanent link">&para;</a></h3>
+<p><em>Select PM-Spectrum (set num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future].</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrum</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">UnusedTp</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrumwithcos2spreading-12">function SetToPiersonMoskowitzSpectrumWithCos2Spreading [1/2]<a class="headerlink" href="#function-settopiersonmoskowitzspectrumwithcos2spreading-12" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrumWithCos2Spreading</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">spreading_factor</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_sectors</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-settopiersonmoskowitzspectrumwithcos2spreading-22">function SetToPiersonMoskowitzSpectrumWithCos2Spreading [2/2]<a class="headerlink" href="#function-settopiersonmoskowitzspectrumwithcos2spreading-22" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetToPiersonMoskowitzSpectrumWithCos2Spreading</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">spreading_factor</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n_sectors</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-version">function Version<a class="headerlink" href="#function-version" title="Permanent link">&para;</a></h3>
+<p><em>Returns Version String.</em> 
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">Version</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
+<h3 id="function-eta-16">function eta [1/6]<a class="headerlink" href="#function-eta-16" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="k">virtual</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<p>Implements <a href="../classIncidentWave/#function-eta-12"><em>IncidentWave::eta</em></a></p>
+<hr>
+
+<h3 id="function-eta-26">function eta [2/6]<a class="headerlink" href="#function-eta-26" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="k">virtual</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<p>Implements <a href="../classIncidentWave/#function-eta-22"><em>IncidentWave::eta</em></a></p>
+<hr>
+
+<h3 id="function-eta-36">function eta [3/6]<a class="headerlink" href="#function-eta-36" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-eta-46">function eta [4/6]<a class="headerlink" href="#function-eta-46" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-eta-56">function eta [5/6]<a class="headerlink" href="#function-eta-56" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u_east</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v_north</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-eta-66">function eta [6/6]<a class="headerlink" href="#function-eta-66" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">eta</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u_east</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v_north</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-etadot-12">function etadot [1/2]<a class="headerlink" href="#function-etadot-12" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">etadot</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-etadot-22">function etadot [2/2]<a class="headerlink" href="#function-etadot-22" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">double</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">etadot</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-vel-12">function vel [1/2]<a class="headerlink" href="#function-vel-12" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">vel</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">z</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_z</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-vel-22">function vel [2/2]<a class="headerlink" href="#function-vel-22" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">vel</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">z</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">vel_z</span>
+<span class="p">)</span><span class="w"> </span><span class="k">const</span>
+</code></pre></div>
+<hr>
+<h2 id="friends-documentation">Friends Documentation<a class="headerlink" href="#friends-documentation" title="Permanent link">&para;</a></h2>
+<h3 id="friend-operator">friend operator&lt;&lt;<a class="headerlink" href="#friend-operator" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">ostream</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="k">operator</span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">ostream</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">out</span><span class="p">,</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">IncWave</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<hr />
+<p>The documentation for this class was generated from the following file <code>include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</code></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.indexes", "navigation.tracking"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

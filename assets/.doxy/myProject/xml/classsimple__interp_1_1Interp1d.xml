@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classsimple__interp_1_1Interp1d" kind="class" language="C++" prot="public">
+    <compoundname>simple_interp::Interp1d</compoundname>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classsimple__interp_1_1Interp1d_1a37e81ac3b1b2f4c9cd2f543e911fdde9" prot="public" static="no">
+        <type>std::pair&lt; double, double &gt;</type>
+        <definition>typedef std::pair&lt;double, double&gt; simple_interp::Interp1d::point_t</definition>
+        <argsstring></argsstring>
+        <name>point_t</name>
+        <qualifiedname>simple_interp::Interp1d::point_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="29" column="21" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classsimple__interp_1_1Interp1d_1aa71d5f597e156fcca6af1e2b65e5be91" prot="public" static="no">
+        <type>std::vector&lt; point_t &gt;</type>
+        <definition>typedef std::vector&lt;point_t&gt; simple_interp::Interp1d::table_t</definition>
+        <argsstring></argsstring>
+        <name>table_t</name>
+        <qualifiedname>simple_interp::Interp1d::table_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="30" column="23" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classsimple__interp_1_1Interp1d_1a4c21c76822764235bbc65caf54f700e1" prot="private" static="no" mutable="no">
+        <type>table_t</type>
+        <definition>table_t simple_interp::Interp1d::table_</definition>
+        <argsstring></argsstring>
+        <name>table_</name>
+        <qualifiedname>simple_interp::Interp1d::table_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="52" column="11" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsimple__interp_1_1Interp1d_1a23675f4dede25cf4afe9ac93d570a8dc" prot="private" static="no" mutable="yes">
+        <type>table_t::const_iterator</type>
+        <definition>table_t::const_iterator simple_interp::Interp1d::latest_upper_edge_</definition>
+        <argsstring></argsstring>
+        <name>latest_upper_edge_</name>
+        <qualifiedname>simple_interp::Interp1d::latest_upper_edge_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="53" column="35" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classsimple__interp_1_1Interp1d_1aa8d612f34e1dbcd95e5713aaa011d782" prot="private" static="no" mutable="yes">
+        <type>bool</type>
+        <definition>bool simple_interp::Interp1d::latest_bin_initialized_</definition>
+        <argsstring></argsstring>
+        <name>latest_bin_initialized_</name>
+        <qualifiedname>simple_interp::Interp1d::latest_bin_initialized_</qualifiedname>
+        <initializer>{false}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="54" column="16" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="54" bodyend="54"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1a0678b4a6ddff23bbf38fc331b08b41e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>simple_interp::Interp1d::Interp1d</definition>
+        <argsstring>(const std::vector&lt; double &gt; &amp;x, const std::vector&lt; double &gt; &amp;y)</argsstring>
+        <name>Interp1d</name>
+        <qualifiedname>simple_interp::Interp1d::Interp1d</qualifiedname>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="32" column="3" bodyfile="src/interp1d.cpp" bodystart="26" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1a9f887266904d8243abbfe686c31424b0" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>simple_interp::Interp1d::Interp1d</definition>
+        <argsstring>(const table_t &amp;table)</argsstring>
+        <name>Interp1d</name>
+        <qualifiedname>simple_interp::Interp1d::Interp1d</qualifiedname>
+        <param>
+          <type>const table_t &amp;</type>
+          <declname>table</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="33" column="12" bodyfile="src/interp1d.cpp" bodystart="31" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1a5da0fa875eb4a5784cb140c4033bf222" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void simple_interp::Interp1d::update</definition>
+        <argsstring>(const std::vector&lt; double &gt; &amp;x, const std::vector&lt; double &gt; &amp;y)</argsstring>
+        <name>update</name>
+        <qualifiedname>simple_interp::Interp1d::update</qualifiedname>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="35" column="8" bodyfile="src/interp1d.cpp" bodystart="36" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1a50d375283ac85f2d721c8ba26d593888" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double simple_interp::Interp1d::operator()</definition>
+        <argsstring>(const double &amp;x) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>simple_interp::Interp1d::operator()</qualifiedname>
+        <param>
+          <type>const double &amp;</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="47" column="10" bodyfile="src/interp1d.cpp" bodystart="72" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1ad2227417b386fafe4537c60cca3f0ee4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double simple_interp::Interp1d::eval</definition>
+        <argsstring>(const double &amp;x) const</argsstring>
+        <name>eval</name>
+        <qualifiedname>simple_interp::Interp1d::eval</qualifiedname>
+        <param>
+          <type>const double &amp;</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="49" column="10" bodyfile="src/interp1d.cpp" bodystart="78" bodyend="140"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1a8a7e7d81e1b2f5e9c93b62c07ac91e19" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>table_t</type>
+        <definition>Interp1d::table_t simple_interp::Interp1d::make_table</definition>
+        <argsstring>(const std::vector&lt; double &gt; &amp;x, const std::vector&lt; double &gt; &amp;y)</argsstring>
+        <name>make_table</name>
+        <qualifiedname>simple_interp::Interp1d::make_table</qualifiedname>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="37" column="18" bodyfile="src/interp1d.cpp" bodystart="41" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1adc0a934af22745edee4aaef52ac78cc3" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double simple_interp::Interp1d::eval</definition>
+        <argsstring>(const std::vector&lt; double &gt; &amp;x_table, const std::vector&lt; double &gt; &amp;y_table, const double &amp;x_eval)</argsstring>
+        <name>eval</name>
+        <qualifiedname>simple_interp::Interp1d::eval</qualifiedname>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>x_table</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>y_table</declname>
+        </param>
+        <param>
+          <type>const double &amp;</type>
+          <declname>x_eval</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="40" column="17" bodyfile="src/interp1d.cpp" bodystart="57" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="classsimple__interp_1_1Interp1d_1aaa2aff796bdab8ed5d3722983edab64a" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double simple_interp::Interp1d::eval</definition>
+        <argsstring>(const table_t &amp;table, const double &amp;x)</argsstring>
+        <name>eval</name>
+        <qualifiedname>simple_interp::Interp1d::eval</qualifiedname>
+        <param>
+          <type>const table_t &amp;</type>
+          <declname>table</declname>
+        </param>
+        <param>
+          <type>const double &amp;</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="45" column="17" bodyfile="src/interp1d.cpp" bodystart="66" bodyend="69"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="25" column="1" bodyfile="include/FreeSurfaceHydrodynamics/interp1d.hpp" bodystart="26" bodyend="55"/>
+    <listofallmembers>
+      <member refid="classsimple__interp_1_1Interp1d_1adc0a934af22745edee4aaef52ac78cc3" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>eval</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1aaa2aff796bdab8ed5d3722983edab64a" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>eval</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1ad2227417b386fafe4537c60cca3f0ee4" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>eval</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a0678b4a6ddff23bbf38fc331b08b41e5" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>Interp1d</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a9f887266904d8243abbfe686c31424b0" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>Interp1d</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1aa8d612f34e1dbcd95e5713aaa011d782" prot="private" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>latest_bin_initialized_</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a23675f4dede25cf4afe9ac93d570a8dc" prot="private" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>latest_upper_edge_</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a8a7e7d81e1b2f5e9c93b62c07ac91e19" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>make_table</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a50d375283ac85f2d721c8ba26d593888" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>operator()</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a37e81ac3b1b2f4c9cd2f543e911fdde9" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>point_t</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a4c21c76822764235bbc65caf54f700e1" prot="private" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>table_</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1aa71d5f597e156fcca6af1e2b65e5be91" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>table_t</name></member>
+      <member refid="classsimple__interp_1_1Interp1d_1a5da0fa875eb4a5784cb140c4033bf222" prot="public" virt="non-virtual"><scope>simple_interp::Interp1d</scope><name>update</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

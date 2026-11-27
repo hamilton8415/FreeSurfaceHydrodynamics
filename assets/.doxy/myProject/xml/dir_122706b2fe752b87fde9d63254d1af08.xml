@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_122706b2fe752b87fde9d63254d1af08" kind="dir">
+    <compoundname>include/FreeSurfaceHydrodynamics</compoundname>
+    <innerfile refid="FS__Hydrodynamics_8hpp">FS_Hydrodynamics.hpp</innerfile>
+    <innerfile refid="IncidentWave_8hpp">IncidentWave.hpp</innerfile>
+    <innerfile refid="interp1d_8hpp">interp1d.hpp</innerfile>
+    <innerfile refid="LinearIncidentWave_8hpp">LinearIncidentWave.hpp</innerfile>
+    <innerfile refid="mlinterp_8hpp">mlinterp.hpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/FreeSurfaceHydrodynamics/"/>
+  </compounddef>
+</doxygen>

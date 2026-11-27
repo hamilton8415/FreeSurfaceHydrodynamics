@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="namespacemlinterp" kind="namespace" language="C++">
+    <compoundname>mlinterp</compoundname>
+    <innerclass refid="structmlinterp_1_1natord" prot="public">mlinterp::natord</innerclass>
+    <innerclass refid="structmlinterp_1_1rnatord" prot="public">mlinterp::rnatord</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacemlinterp_1aaf5392d9339f3517b4a0f22576f507a5" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Order</type>
+            <defval>natord</defval>
+          </param>
+          <param>
+            <type>typename ...</type>
+            <declname>Args</declname>
+            <defname>Args</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+          <param>
+            <type>typename Index</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void mlinterp::interp</definition>
+        <argsstring>(const Index *nd, Index ni, const T *yd, T *yi, Args... args)</argsstring>
+        <name>interp</name>
+        <qualifiedname>mlinterp::interp</qualifiedname>
+        <param>
+          <type>const Index *</type>
+          <declname>nd</declname>
+        </param>
+        <param>
+          <type>Index</type>
+          <declname>ni</declname>
+        </param>
+        <param>
+          <type>const T *</type>
+          <declname>yd</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>yi</declname>
+        </param>
+        <param>
+          <type>Args...</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/mlinterp.hpp" line="136" column="13" bodyfile="include/FreeSurfaceHydrodynamics/mlinterp.hpp" bodystart="136" bodyend="178"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MIT License</para>
+<para>Copyright (c) 2017 Parsiad Azimzadeh</para>
+<para>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</para>
+<para>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</para>
+<para>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </para>
+    </detaileddescription>
+    <location file="include/FreeSurfaceHydrodynamics/mlinterp.hpp" line="32" column="1"/>
+  </compounddef>
+</doxygen>

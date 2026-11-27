@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classIncidentWave" kind="class" language="C++" prot="public" abstract="yes">
+    <compoundname>IncidentWave</compoundname>
+    <derivedcompoundref refid="classLinearIncidentWave" prot="public" virt="non-virtual">LinearIncidentWave</derivedcompoundref>
+    <includes refid="IncidentWave_8hpp" local="no">IncidentWave.hpp</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type>double</type>
+        <definition>virtual double IncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t, int n) const =0</argsstring>
+        <name>eta</name>
+        <qualifiedname>IncidentWave::eta</qualifiedname>
+        <reimplementedby refid="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a">eta</reimplementedby>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="27" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type>double</type>
+        <definition>virtual double IncidentWave::eta</definition>
+        <argsstring>(double x, double y, double t) const =0</argsstring>
+        <name>eta</name>
+        <qualifiedname>IncidentWave::eta</qualifiedname>
+        <reimplementedby refid="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a">eta</reimplementedby>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="28" column="18"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The <ref refid="classIncidentWave" kindref="compound">IncidentWave</ref> class is a base class for Incident Wave implementations, which must at least provide eta(x,y,t). </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>Andrew Hamilton </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>IncidentWave</label>
+        <link refid="classIncidentWave"/>
+      </node>
+      <node id="2">
+        <label>LinearIncidentWave</label>
+        <link refid="classLinearIncidentWave"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="24" column="1" bodyfile="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" bodystart="25" bodyend="29"/>
+    <listofallmembers>
+      <member refid="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" prot="public" virt="pure-virtual"><scope>IncidentWave</scope><name>eta</name></member>
+      <member refid="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" prot="public" virt="pure-virtual"><scope>IncidentWave</scope><name>eta</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.15.0" xml:lang="en-US">
+  <compound refid="structDispersionFunctor" kind="struct"><name>DispersionFunctor</name>
+    <member refid="structDispersionFunctor_1a41fc3fe859fa42bb3195bddf8f0b56fc" kind="variable"><name>h</name></member>
+    <member refid="structDispersionFunctor_1abaa1ffdfffca6e96cef6bf4edeb98f68" kind="variable"><name>g</name></member>
+    <member refid="structDispersionFunctor_1a6f432dec05328781caed60b0a95c5d2b" kind="variable"><name>w</name></member>
+    <member refid="structDispersionFunctor_1a9107bfa43503091f0de03b618fc714ab" kind="function"><name>DispersionFunctor</name></member>
+    <member refid="structDispersionFunctor_1a6380d58ee259b8e100f710ea6788eeaf" kind="function"><name>inputs</name></member>
+    <member refid="structDispersionFunctor_1a1602f68c708126ac533c67b754a8fba6" kind="function"><name>values</name></member>
+    <member refid="structDispersionFunctor_1a77891bb66a9342981ac19f835a70814b" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="classFS__HydroDynamics" kind="class"><name>FS_HydroDynamics</name>
+    <member refid="classFS__HydroDynamics_1a3d1e4a68bd28686948df5350b496bbad" kind="variable"><name>m_gam</name></member>
+    <member refid="classFS__HydroDynamics_1ab5cd94b2d46dcb055f010c299b5d100e" kind="variable"><name>m_fd_filename</name></member>
+    <member refid="classFS__HydroDynamics_1af7254e9e3b95791cd4157c7665764f73" kind="variable"><name>m_td_filename</name></member>
+    <member refid="classFS__HydroDynamics_1ab27a62bc512e6cf3d9b96f0ce27fed14" kind="variable"><name>_IncWave</name></member>
+    <member refid="classFS__HydroDynamics_1ad7fb9180591d7cdaabe8d5c3e73314f8" kind="variable"><name>m_L</name></member>
+    <member refid="classFS__HydroDynamics_1add5775eded1d3c7996b1399e0fca310c" kind="variable"><name>m_grav</name></member>
+    <member refid="classFS__HydroDynamics_1af03ed7f7055e6ed0410954ce2a4a6365" kind="variable"><name>m_rho</name></member>
+    <member refid="classFS__HydroDynamics_1a192562062c153648c9f9de57cf6a2e8a" kind="variable"><name>m_b</name></member>
+    <member refid="classFS__HydroDynamics_1a89f2b9c12fe5db7652a014d9165c773e" kind="variable"><name>m_Cd</name></member>
+    <member refid="classFS__HydroDynamics_1ad3c181cf1a2ec4f897a0c546b154cb91" kind="variable"><name>m_Area</name></member>
+    <member refid="classFS__HydroDynamics_1ab2f654a207faae7dfcd5098801ae237e" kind="variable"><name>fd_am_dmp_tps</name></member>
+    <member refid="classFS__HydroDynamics_1ad2257b368051b6ee9701e35132a9916a" kind="variable"><name>fd_am_dmp_omega</name></member>
+    <member refid="classFS__HydroDynamics_1aba73d0280829cabb077270886cd97e58" kind="variable"><name>fd_A</name></member>
+    <member refid="classFS__HydroDynamics_1aab03e01707b28f6ef3fe0c46ad66ed6b" kind="variable"><name>fd_B</name></member>
+    <member refid="classFS__HydroDynamics_1a9b3136e8e886ba65bb7343feeba4df96" kind="variable"><name>fd_A_inf_freq</name></member>
+    <member refid="classFS__HydroDynamics_1a481616164afce5bead1f18b80703c1cc" kind="variable"><name>fd_B_inf_freq</name></member>
+    <member refid="classFS__HydroDynamics_1a1efb0d257cc3eb332a64632ce571856d" kind="variable"><name>fd_ext_tps</name></member>
+    <member refid="classFS__HydroDynamics_1acb5456c897bc39f24ef47eefe20d1f14" kind="variable"><name>fd_ext_omega</name></member>
+    <member refid="classFS__HydroDynamics_1ad15d9ff218944d236f18baf2385d6182" kind="variable"><name>fd_ext_beta</name></member>
+    <member refid="classFS__HydroDynamics_1ab17160c40f96977b28f95e8f71f32443" kind="variable"><name>fd_Mod_Chi</name></member>
+    <member refid="classFS__HydroDynamics_1ad4065ca93071d029639b307ba46c1599" kind="variable"><name>fd_Pha_Chi</name></member>
+    <member refid="classFS__HydroDynamics_1a7e0f6062f6a53ddd0a21b098128e7f52" kind="variable"><name>fd_Re_Chi</name></member>
+    <member refid="classFS__HydroDynamics_1af1cda1e1475f78ba5d8cd3c563ae5a14" kind="variable"><name>fd_Im_Chi</name></member>
+    <member refid="classFS__HydroDynamics_1a3caf89d0bd16d0f2cad9df1867a22616" kind="variable"><name>c</name></member>
+    <member refid="classFS__HydroDynamics_1a0350df4d0b210ea80a9a699f833780a7" kind="variable"><name>m_tau_rad</name></member>
+    <member refid="classFS__HydroDynamics_1a36911f5bacca17f542c2158989456fcd" kind="variable"><name>m_IR_cosint</name></member>
+    <member refid="classFS__HydroDynamics_1aae40a1b36618fb137f78809f77ead3d9" kind="variable"><name>m_IR_sinint</name></member>
+    <member refid="classFS__HydroDynamics_1a81ec3b8bee9160fc7d40e8ad640d0800" kind="variable"><name>m_dtau_exc</name></member>
+    <member refid="classFS__HydroDynamics_1afea5c1d862874faabf00ffad4badd429" kind="variable"><name>m_tau_exc</name></member>
+    <member refid="classFS__HydroDynamics_1a6286b21d6bd016bbf2cd13ef4e669a44" kind="variable"><name>m_IR_exc</name></member>
+    <member refid="classFS__HydroDynamics_1a2924bf30a112993dbcdad5b86cfdc005" kind="variable"><name>m_dt</name></member>
+    <member refid="classFS__HydroDynamics_1a3ecc75708f01c30ac6e0b582a4b67621" kind="variable"><name>m_L_rad</name></member>
+    <member refid="classFS__HydroDynamics_1a3444aff99cb7a3f8967be7d4ff23619b" kind="variable"><name>m_L_exc</name></member>
+    <member refid="classFS__HydroDynamics_1a9114b8ab3360f9adc94d28fcd4fdcc49" kind="variable"><name>m_xddot</name></member>
+    <member refid="classFS__HydroDynamics_1aeb6afa6c797ba29eef09c42fcacad9d7" kind="variable"><name>_eta0</name></member>
+    <member refid="classFS__HydroDynamics_1a7908e13512119f15d11160c9a9c8e9c4" kind="variable"><name>_rad_tstep_index</name></member>
+    <member refid="classFS__HydroDynamics_1a14266b90ced9dc94cebb8dff141e42e8" kind="variable"><name>_exc_tstep_index</name></member>
+    <member refid="classFS__HydroDynamics_1a6033f3bfbea1374b3417ebe418904460" kind="variable"><name>_n_rad_intpts</name></member>
+    <member refid="classFS__HydroDynamics_1a1bc260389cb761d9e3f7e5a17a49cc10" kind="variable"><name>_n_exc_intpts</name></member>
+    <member refid="classFS__HydroDynamics_1a096b2061b90fba54d9523b6f4ca2dc3d" kind="variable"><name>_t_eta</name></member>
+    <member refid="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" kind="variable"><name>S</name></member>
+    <member refid="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" kind="variable"><name>S11</name></member>
+    <member refid="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" kind="variable"><name>S22</name></member>
+    <member refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kind="variable"><name>Vol</name></member>
+    <member refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kind="variable"><name>COB</name></member>
+    <member refid="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" kind="variable"><name>COG</name></member>
+    <member refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kind="variable"><name>M</name></member>
+    <member refid="classFS__HydroDynamics_1af0c341beac7ad40127ef0edb8a634492" kind="function"><name>FS_HydroDynamics</name></member>
+    <member refid="classFS__HydroDynamics_1ae16e068749f4c6a0869f5740f353b8a2" kind="function"><name>FS_HydroDynamics</name></member>
+    <member refid="classFS__HydroDynamics_1a5bdee5f0c381d55b761248fd113b45df" kind="function"><name>SetGravity</name></member>
+    <member refid="classFS__HydroDynamics_1afb76ee35fbddd9c863d7a27d78733ff3" kind="function"><name>SetDensity</name></member>
+    <member refid="classFS__HydroDynamics_1ab4e7dc3813ff6c24326ecca76bec9b63" kind="function"><name>AssignIncidentWave</name></member>
+    <member refid="classFS__HydroDynamics_1ae8b2c141c2da01da430c82560f18084a" kind="function"><name>ReadWAMITData_FD</name></member>
+    <member refid="classFS__HydroDynamics_1ae5ffba00fa8f4e412bf3cba008ee8bc0" kind="function"><name>ReadWAMITData_TD</name></member>
+    <member refid="classFS__HydroDynamics_1a667d88624ba5fe02b551fac27b98030b" kind="function"><name>Plot_FD_Coeffs</name></member>
+    <member refid="classFS__HydroDynamics_1aa9859ef8a11c56193ff24d1b536bfc98" kind="function"><name>Plot_TD_Coeffs</name></member>
+    <member refid="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" kind="function"><name>AddedMass</name></member>
+    <member refid="classFS__HydroDynamics_1a1a559c336ca4e223da7886289ab706f3" kind="function"><name>AddedMass</name></member>
+    <member refid="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" kind="function"><name>RadiationDamping</name></member>
+    <member refid="classFS__HydroDynamics_1a0eb89826e81034da424b272eb49620dc" kind="function"><name>RadiationDamping</name></member>
+    <member refid="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" kind="function"><name>WaveExcitingForceComponents</name></member>
+    <member refid="classFS__HydroDynamics_1a9d336f34b7e9c55b844dbbd8a33a345e" kind="function"><name>WaveExcitingForceComponents</name></member>
+    <member refid="classFS__HydroDynamics_1ab542b453c38c5ae0fee55f9ee33d1e16" kind="function"><name>SetTimestepSize</name></member>
+    <member refid="classFS__HydroDynamics_1aa6faef81cb6d3fb889e01060a5b2c2d7" kind="function"><name>GetTimestepSize</name></member>
+    <member refid="classFS__HydroDynamics_1ab5cf74fabb74b96b31643b94685e96ab" kind="function"><name>SetDampingCoeffs</name></member>
+    <member refid="classFS__HydroDynamics_1a2f7cfd1aa02d0b86e9fc03021e2b4641" kind="function"><name>SetDragCoeffs</name></member>
+    <member refid="classFS__HydroDynamics_1a3c3a05e8cd729a1cbdc2a54e7db1cb12" kind="function"><name>SetAreas</name></member>
+    <member refid="classFS__HydroDynamics_1a8f2131f867bf61643a7a3da94ae1fac8" kind="function"><name>SetWaterplane</name></member>
+    <member refid="classFS__HydroDynamics_1a6837bc18136cb73d9255310347454e2d" kind="function"><name>SetCOB</name></member>
+    <member refid="classFS__HydroDynamics_1afadd7974f75da9c35514d8b3011fd024" kind="function"><name>SetCOG</name></member>
+    <member refid="classFS__HydroDynamics_1a751a61613790cb510278fc5b8a86f297" kind="function"><name>SetVolume</name></member>
+    <member refid="classFS__HydroDynamics_1ac1efaded0f357e20bdc8fcbf4ca4bdf0" kind="function"><name>SetMass</name></member>
+    <member refid="classFS__HydroDynamics_1aade32d919eb4d8f29fd3263a4f416786" kind="function"><name>SetI</name></member>
+    <member refid="classFS__HydroDynamics_1adc45698f69cba0e122e8520d3b956ca5" kind="function"><name>operator()</name></member>
+    <member refid="classFS__HydroDynamics_1af7f4f503950c37daaabed33149f1b0e8" kind="function"><name>ViscousDragForce</name></member>
+    <member refid="classFS__HydroDynamics_1a31d62c2388a60fde5c58f419a4b298f7" kind="function"><name>LinearDampingForce</name></member>
+    <member refid="classFS__HydroDynamics_1a52d14a7572f1944bb217f0216befa017" kind="function"><name>GravityForce</name></member>
+    <member refid="classFS__HydroDynamics_1adac38d7951fda11b11e8867c21a9cd67" kind="function"><name>BuoyancyForce</name></member>
+    <member refid="classFS__HydroDynamics_1ab517028c40747625295c58cd7696daf2" kind="function"><name>RadiationForce</name></member>
+    <member refid="classFS__HydroDynamics_1a41401010cd00eb94f48f79d766414e81" kind="function"><name>ExcitingForce</name></member>
+    <member refid="classFS__HydroDynamics_1a1f580cb5b7e2530811c43b93b0caa4a0" kind="function"><name>ExcitingForce</name></member>
+    <member refid="classFS__HydroDynamics_1a07df8aa13354de57455db17dcbeb6d16" kind="function"><name>ComplexAmplitude</name></member>
+    <member refid="classFS__HydroDynamics_1a582e3f62b2452f8b24a23a389375283b" kind="function"><name>ComplexAmplitude</name></member>
+    <member refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kind="function"><name>Version</name></member>
+    <member refid="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" kind="function"><name>MajorVersionNumber</name></member>
+    <member refid="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" kind="function"><name>MinorVersionNumber</name></member>
+    <member refid="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" kind="function"><name>PatchVersionNumber</name></member>
+    <member refid="classFS__HydroDynamics_1a4832ecec757fa9f59278947fb5a13132" kind="friend"><name>operator&lt;&lt;</name></member>
+    <member refid="classFS__HydroDynamics_1a96f2dee01d71b5605869a8dffb04edd3" kind="function"><name>Compute_cij</name></member>
+  </compound>
+  <compound refid="classIncidentWave" kind="class"><name>IncidentWave</name>
+    <member refid="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" kind="function"><name>eta</name></member>
+    <member refid="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" kind="function"><name>eta</name></member>
+  </compound>
+  <compound refid="classsimple__interp_1_1Interp1d" kind="class"><name>simple_interp::Interp1d</name>
+    <member refid="classsimple__interp_1_1Interp1d_1a37e81ac3b1b2f4c9cd2f543e911fdde9" kind="typedef"><name>point_t</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1aa71d5f597e156fcca6af1e2b65e5be91" kind="typedef"><name>table_t</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a4c21c76822764235bbc65caf54f700e1" kind="variable"><name>table_</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a23675f4dede25cf4afe9ac93d570a8dc" kind="variable"><name>latest_upper_edge_</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1aa8d612f34e1dbcd95e5713aaa011d782" kind="variable"><name>latest_bin_initialized_</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a0678b4a6ddff23bbf38fc331b08b41e5" kind="function"><name>Interp1d</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a9f887266904d8243abbfe686c31424b0" kind="function"><name>Interp1d</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a5da0fa875eb4a5784cb140c4033bf222" kind="function"><name>update</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a50d375283ac85f2d721c8ba26d593888" kind="function"><name>operator()</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1ad2227417b386fafe4537c60cca3f0ee4" kind="function"><name>eval</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1a8a7e7d81e1b2f5e9c93b62c07ac91e19" kind="function"><name>make_table</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1adc0a934af22745edee4aaef52ac78cc3" kind="function"><name>eval</name></member>
+    <member refid="classsimple__interp_1_1Interp1d_1aaa2aff796bdab8ed5d3722983edab64a" kind="function"><name>eval</name></member>
+  </compound>
+  <compound refid="classLinearIncidentWave" kind="class"><name>LinearIncidentWave</name>
+    <member refid="classLinearIncidentWave_1ac7d3e702b8193ca9d24619688fec15ab" kind="variable"><name>m_grav</name></member>
+    <member refid="classLinearIncidentWave_1a50fce81d9bd4905de9fa8c10e03072a0" kind="variable"><name>m_rho</name></member>
+    <member refid="classLinearIncidentWave_1ac09b5c68294963e7b6f084a288d5755f" kind="variable"><name>m_depth</name></member>
+    <member refid="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" kind="variable"><name>NumWaveComponents</name></member>
+    <member refid="classLinearIncidentWave_1a8f3279e28034a1cb2812cf8fe1fd49bb" kind="variable"><name>m_CoordSys</name></member>
+    <member refid="classLinearIncidentWave_1ad7fb1903057c383d7decfd3197c6acaa" kind="variable"><name>m_SpectrumType</name></member>
+    <member refid="classLinearIncidentWave_1acec721e5285259602bbfa304fad43bc3" kind="variable"><name>m_Spectrum</name></member>
+    <member refid="classLinearIncidentWave_1a62bf754bb2519146dbecf984269853fa" kind="variable"><name>m_A</name></member>
+    <member refid="classLinearIncidentWave_1a44f7c4ce235bdc787727b5436ad5d2e9" kind="variable"><name>m_omega</name></member>
+    <member refid="classLinearIncidentWave_1a30d846dea408bc7df73b131f490fdac6" kind="variable"><name>m_k</name></member>
+    <member refid="classLinearIncidentWave_1a59ea482611b496ee6f3627fa667b45e3" kind="variable"><name>m_phases</name></member>
+    <member refid="classLinearIncidentWave_1a1bf1583b7d096d151b3212d3a6bba83b" kind="variable"><name>m_beta</name></member>
+    <member refid="classLinearIncidentWave_1ad74073d39576b6156b778dc554641b8e" kind="variable"><name>m_Hs</name></member>
+    <member refid="classLinearIncidentWave_1a2696aaec7e31356976e333090e277cd7" kind="variable"><name>m_Tp</name></member>
+    <member refid="classLinearIncidentWave_1a1cdd7da2d9e798d5980c72d0759a263d" kind="function"><name>LinearIncidentWave</name></member>
+    <member refid="classLinearIncidentWave_1ad88d6ae4b17d1a18717be41a3e73540a" kind="function"><name>LinearIncidentWave</name></member>
+    <member refid="classLinearIncidentWave_1a5c892ac1252f6f97a4bca326f480052d" kind="function"><name>SetSeed</name></member>
+    <member refid="classLinearIncidentWave_1afc96485352777032608375a2bce1445f" kind="function"><name>SetToMonoChromatic</name></member>
+    <member refid="classLinearIncidentWave_1a39db8b37b08e8c2adf606f273d5868bf" kind="function"><name>SetDepth</name></member>
+    <member refid="classLinearIncidentWave_1ad3292086775e15f38e70ed243cb20d23" kind="function"><name>SetCoordSysType</name></member>
+    <member refid="classLinearIncidentWave_1add0bb1925bfb46ce7385fcd151838d73" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1ae583dde3e40c40b9c319baefa8202db5" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1a994686d23dcffa3d1b42f444e71c3f44" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1a469fe249549cf6f7e239ed6073322847" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1af24e6dff13318315cd4da539f3213abc" kind="function"><name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name></member>
+    <member refid="classLinearIncidentWave_1a03538ff77c7fdbd324044c3d7706a108" kind="function"><name>SetToPiersonMoskowitzSpectrumWithCos2Spreading</name></member>
+    <member refid="classLinearIncidentWave_1ae77787a7b86b2c3a39f4830f8fbea5bb" kind="function"><name>SetToBretschneiderSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1acd7d8bd93f6ac193f96d511e47b44957" kind="function"><name>SetToBretschneiderSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1a98f10bf964a45185671c9f5768896b4e" kind="function"><name>SetToBretschneiderSpectrumWithCos2Spreading</name></member>
+    <member refid="classLinearIncidentWave_1a72e672480ea141852ae4d3aa42271c74" kind="function"><name>SetToBretschneiderSpectrumWithCos2Spreading</name></member>
+    <member refid="classLinearIncidentWave_1a753a9c718e87fea4cdf7f496befeff1f" kind="function"><name>SetToCustomSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1a66b8ee1286f2ae2cf513e33bbe075eea" kind="function"><name>SetToCustomSpectrum</name></member>
+    <member refid="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" kind="function"><name>PrintWaveInfo</name></member>
+    <member refid="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a09ac48bd6ae8be435f0db1e9b70fa7b0" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a7068231e7bebe5cf95d3d240470f8f1d" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a84b324f5e988b2df100ca992730bb4fc" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a8b4393f8cf2eb829a063b667e5dbc5b4" kind="function"><name>etadot</name></member>
+    <member refid="classLinearIncidentWave_1a397903dab3438d89a36e37fcc3c11fde" kind="function"><name>etadot</name></member>
+    <member refid="classLinearIncidentWave_1a86836ab7eb1bb7cf94b4eb61dd8703fe" kind="function"><name>vel</name></member>
+    <member refid="classLinearIncidentWave_1a78e0ea933ee5d4e77856dfffd799a14e" kind="function"><name>vel</name></member>
+    <member refid="classLinearIncidentWave_1af99a3b841baad53fefaf008df5e212ed" kind="function"><name>Version</name></member>
+    <member refid="classLinearIncidentWave_1a904c37846d9c632a8acbeb8af21d0436" kind="function"><name>MajorVersionNumber</name></member>
+    <member refid="classLinearIncidentWave_1a23753342b66c97c29f728241c3635538" kind="function"><name>MinorVersionNumber</name></member>
+    <member refid="classLinearIncidentWave_1a6e2f4ab75baf88d36105d33b1c963de1" kind="function"><name>PatchVersionNumber</name></member>
+    <member refid="classLinearIncidentWave_1aca2f8baf50f68113d26cfe27f747d56d" kind="friend"><name>operator&lt;&lt;</name></member>
+    <member refid="classLinearIncidentWave_1aae17b8cbb895b6812f19a81bedfa4e09" kind="function"><name>WaveNumber</name></member>
+    <member refid="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" kind="function"><name>ComputeDistanceFromOriginAlongWaveDir</name></member>
+  </compound>
+  <compound refid="structmlinterp_1_1natord" kind="struct"><name>mlinterp::natord</name>
+    <member refid="structmlinterp_1_1natord_1a86ce43545d35aaf2c5cb2fccd60cc3a7" kind="function"><name>mux</name></member>
+  </compound>
+  <compound refid="structmlinterp_1_1rnatord" kind="struct"><name>mlinterp::rnatord</name>
+    <member refid="structmlinterp_1_1rnatord_1a2811278a705256b951582c7575bfef87" kind="function"><name>mux</name></member>
+  </compound>
+  <compound refid="namespacemlinterp" kind="namespace"><name>mlinterp</name>
+    <member refid="namespacemlinterp_1aaf5392d9339f3517b4a0f22576f507a5" kind="function"><name>interp</name></member>
+  </compound>
+  <compound refid="namespacemlinterp_1_1_0d014227055014372347116272351102002062363255044277" kind="namespace"><name>mlinterp::@014227055014372347116272351102002062363255044277</name>
+  </compound>
+  <compound refid="namespacesimple__interp" kind="namespace"><name>simple_interp</name>
+  </compound>
+  <compound refid="FS__Hydrodynamics_8hpp" kind="file"><name>FS_Hydrodynamics.hpp</name>
+    <member refid="FS__Hydrodynamics_8hpp_1a0295c1ceedec928b007be22986c197fa" kind="define"><name>STORAGE_MULTIPLIER</name></member>
+  </compound>
+  <compound refid="IncidentWave_8hpp" kind="file"><name>IncidentWave.hpp</name>
+  </compound>
+  <compound refid="interp1d_8hpp" kind="file"><name>interp1d.hpp</name>
+  </compound>
+  <compound refid="LinearIncidentWave_8hpp" kind="file"><name>LinearIncidentWave.hpp</name>
+    <member refid="LinearIncidentWave_8hpp_1a63e19738cdf37264e743b6ce01be4320" kind="define"><name>DEFAULT_N_PHASES</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a9f1abe07c4d92ce70925be770153bb5d" kind="define"><name>MAX_FREQ</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62" kind="enum"><name>WaveSpectrumType</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62ab4775d8c42b8bfeda5bb5680e76b9443" kind="enumvalue"><name>MonoChromatic</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a8ce4f1adf400259ca76ab9f0dc943807" kind="enumvalue"><name>Bretschneider</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62abe44565995a080b680fa3fbaac72519d" kind="enumvalue"><name>PiersonMoskowitz</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a90589c47f06eb971d548591f23c285af" kind="enumvalue"><name>Custom</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100af" kind="enum"><name>CoordSysType</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100afa392b810f865591aa5ec210e849ae769f" kind="enumvalue"><name>ENU</name></member>
+    <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100afacd3459b28418fa8fa75ffaba4f3e7c74" kind="enumvalue"><name>NED</name></member>
+  </compound>
+  <compound refid="mlinterp_8hpp" kind="file"><name>mlinterp.hpp</name>
+  </compound>
+  <compound refid="FS__Hydrodynamics_8cpp" kind="file"><name>FS_Hydrodynamics.cpp</name>
+    <member refid="FS__Hydrodynamics_8cpp_1a04ebb54d9584773a8e689d06d214f68c" kind="variable"><name>modes</name></member>
+    <member refid="FS__Hydrodynamics_8cpp_1affe5b7ff90ba4eda94ec9203ec180a02" kind="function"><name>CountLines</name></member>
+    <member refid="FS__Hydrodynamics_8cpp_1a4832ecec757fa9f59278947fb5a13132" kind="function"><name>operator&lt;&lt;</name></member>
+  </compound>
+  <compound refid="interp1d_8cpp" kind="file"><name>interp1d.cpp</name>
+  </compound>
+  <compound refid="LinearIncidentWave_8cpp" kind="file"><name>LinearIncidentWave.cpp</name>
+    <member refid="LinearIncidentWave_8cpp_1aca2f8baf50f68113d26cfe27f747d56d" kind="function"><name>operator&lt;&lt;</name></member>
+  </compound>
+  <compound refid="bindings_8cpp" kind="file"><name>bindings.cpp</name>
+    <member refid="bindings_8cpp_1a1345bbf641b7c109f4ccb63a0f3dd294" kind="function"><name>PYBIND11_MODULE</name></member>
+  </compound>
+  <compound refid="dir_122706b2fe752b87fde9d63254d1af08" kind="dir"><name>include/FreeSurfaceHydrodynamics</name>
+  </compound>
+  <compound refid="dir_d44c64559bbebec7f509842c48db8b23" kind="dir"><name>include</name>
+  </compound>
+  <compound refid="dir_cd464031df94a913615d2763134b5168" kind="dir"><name>src/pybind11</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+</doxygenindex>

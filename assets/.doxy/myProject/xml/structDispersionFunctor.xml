@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structDispersionFunctor" kind="struct" language="C++" prot="public">
+    <compoundname>DispersionFunctor</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structDispersionFunctor_1a41fc3fe859fa42bb3195bddf8f0b56fc" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double DispersionFunctor::h</definition>
+        <argsstring></argsstring>
+        <name>h</name>
+        <qualifiedname>DispersionFunctor::h</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="45" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structDispersionFunctor_1abaa1ffdfffca6e96cef6bf4edeb98f68" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double DispersionFunctor::g</definition>
+        <argsstring></argsstring>
+        <name>g</name>
+        <qualifiedname>DispersionFunctor::g</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="46" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structDispersionFunctor_1a6f432dec05328781caed60b0a95c5d2b" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double DispersionFunctor::w</definition>
+        <argsstring></argsstring>
+        <name>w</name>
+        <qualifiedname>DispersionFunctor::w</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="47" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="47" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structDispersionFunctor_1a9107bfa43503091f0de03b618fc714ab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>DispersionFunctor::DispersionFunctor</definition>
+        <argsstring>(double omega, double depth, double grav)</argsstring>
+        <name>DispersionFunctor</name>
+        <qualifiedname>DispersionFunctor::DispersionFunctor</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>omega</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>depth</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>grav</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="29" column="3" bodyfile="src/LinearIncidentWave.cpp" bodystart="29" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="structDispersionFunctor_1a6380d58ee259b8e100f710ea6788eeaf" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int DispersionFunctor::inputs</definition>
+        <argsstring>() const</argsstring>
+        <name>inputs</name>
+        <qualifiedname>DispersionFunctor::inputs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="31" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="31" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="structDispersionFunctor_1a1602f68c708126ac533c67b754a8fba6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int DispersionFunctor::values</definition>
+        <argsstring>() const</argsstring>
+        <name>values</name>
+        <qualifiedname>DispersionFunctor::values</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="32" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="32" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="structDispersionFunctor_1a77891bb66a9342981ac19f835a70814b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int DispersionFunctor::operator()</definition>
+        <argsstring>(const Eigen::VectorXd &amp;x, Eigen::VectorXd &amp;fvec) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>DispersionFunctor::operator()</qualifiedname>
+        <param>
+          <type>const Eigen::VectorXd &amp;</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>Eigen::VectorXd &amp;</type>
+          <declname>fvec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/LinearIncidentWave.cpp" line="35" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="35" bodyend="42"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/LinearIncidentWave.cpp" line="26" column="1" bodyfile="src/LinearIncidentWave.cpp" bodystart="27" bodyend="48"/>
+    <listofallmembers>
+      <member refid="structDispersionFunctor_1a9107bfa43503091f0de03b618fc714ab" prot="public" virt="non-virtual"><scope>DispersionFunctor</scope><name>DispersionFunctor</name></member>
+      <member refid="structDispersionFunctor_1abaa1ffdfffca6e96cef6bf4edeb98f68" prot="private" virt="non-virtual"><scope>DispersionFunctor</scope><name>g</name></member>
+      <member refid="structDispersionFunctor_1a41fc3fe859fa42bb3195bddf8f0b56fc" prot="private" virt="non-virtual"><scope>DispersionFunctor</scope><name>h</name></member>
+      <member refid="structDispersionFunctor_1a6380d58ee259b8e100f710ea6788eeaf" prot="public" virt="non-virtual"><scope>DispersionFunctor</scope><name>inputs</name></member>
+      <member refid="structDispersionFunctor_1a77891bb66a9342981ac19f835a70814b" prot="public" virt="non-virtual"><scope>DispersionFunctor</scope><name>operator()</name></member>
+      <member refid="structDispersionFunctor_1a1602f68c708126ac533c67b754a8fba6" prot="public" virt="non-virtual"><scope>DispersionFunctor</scope><name>values</name></member>
+      <member refid="structDispersionFunctor_1a6f432dec05328781caed60b0a95c5d2b" prot="private" virt="non-virtual"><scope>DispersionFunctor</scope><name>w</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

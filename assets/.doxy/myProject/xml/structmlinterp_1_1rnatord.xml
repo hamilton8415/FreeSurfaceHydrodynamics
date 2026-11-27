@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structmlinterp_1_1rnatord" kind="struct" language="C++" prot="public">
+    <compoundname>mlinterp::rnatord</compoundname>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structmlinterp_1_1rnatord_1a2811278a705256b951582c7575bfef87" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Index</type>
+          </param>
+          <param>
+            <type>Index</type>
+            <declname>Dimension</declname>
+            <defname>Dimension</defname>
+          </param>
+        </templateparamlist>
+        <type>Index</type>
+        <definition>static Index mlinterp::rnatord::mux</definition>
+        <argsstring>(const Index *nd, const Index *indices)</argsstring>
+        <name>mux</name>
+        <qualifiedname>mlinterp::rnatord::mux</qualifiedname>
+        <param>
+          <type>const Index *</type>
+          <declname>nd</declname>
+        </param>
+        <param>
+          <type>const Index *</type>
+          <declname>indices</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/mlinterp.hpp" line="121" column="16" bodyfile="include/FreeSurfaceHydrodynamics/mlinterp.hpp" bodystart="121" bodyend="132"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/FreeSurfaceHydrodynamics/mlinterp.hpp" line="118" column="1" bodyfile="include/FreeSurfaceHydrodynamics/mlinterp.hpp" bodystart="119" bodyend="133"/>
+    <listofallmembers>
+      <member refid="structmlinterp_1_1rnatord_1a2811278a705256b951582c7575bfef87" prot="public" virt="non-virtual"><scope>mlinterp::rnatord</scope><name>mux</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

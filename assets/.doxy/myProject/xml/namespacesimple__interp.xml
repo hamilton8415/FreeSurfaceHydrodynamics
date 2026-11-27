@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="namespacesimple__interp" kind="namespace" language="C++">
+    <compoundname>simple_interp</compoundname>
+    <innerclass refid="classsimple__interp_1_1Interp1d" prot="public">simple_interp::Interp1d</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/FreeSurfaceHydrodynamics/interp1d.hpp" line="23" column="1"/>
+  </compounddef>
+</doxygen>

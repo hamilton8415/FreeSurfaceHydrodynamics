@@ -56,7 +56,8 @@ find_package(Eigen3 3.4 REQUIRED NO_MODULE)
 set(BOOST_USE_STATIC_LIBS OFF)
 set(BOOST_USE_MULTITHREADED ON)
 set(BOOST_USE_STATIC_RUNTIME OFF)
-find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
+#find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
+find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS iostreams filesystem)
 
 
 if(APPLE)
@@ -72,7 +73,7 @@ include(GNUInstallDirs)
 set(LIB_SOURCE_FILES src/FS_Hydrodynamics.cpp src/LinearIncidentWave.cpp src/interp1d.cpp)
 
 add_library(${PROJECT_NAME} SHARED ${LIB_SOURCE_FILES})
-target_link_libraries(FreeSurfaceHydrodynamics PUBLIC Eigen3::Eigen Boost::system Boost::iostreams Boost::filesystem)
+target_link_libraries(FreeSurfaceHydrodynamics PUBLIC Eigen3::Eigen Boost::iostreams Boost::filesystem)
 
 target_include_directories(${PROJECT_NAME}
     PUBLIC

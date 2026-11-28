@@ -88,13 +88,15 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION 1)
 
-matlab_add_mex(
+if(Matlab_FOUND)
+  matlab_add_mex(
     NAME LinearIncidentWave_mex            # The command name you will call inside MATLAB
     SRC matlab/LinearIncidentWave_mex.cpp       # The gateway source file
     LINK_TO ${PROJECT_NAME})              # Links your custom C++ library and relevant dependencies
 
-file(COPY "${CMAKE_CURRENT_SOURCE_DIR}/matlab/LinearIncidentWave.m"
+  file(COPY "${CMAKE_CURRENT_SOURCE_DIR}/matlab/LinearIncidentWave.m"
      DESTINATION "${CMAKE_CURRENT_BINARY_DIR}/.")
+endif()
 
 
 #option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" ON)

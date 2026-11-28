@@ -24,6 +24,7 @@ jobs:
             libeigen3-dev \
             libgnuplot-iostream-dev \
             doxygen graphviz \
+            libgtest-dev \
             gnuplot
 
     - name: Install Boost

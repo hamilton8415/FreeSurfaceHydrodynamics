@@ -87,18 +87,25 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION 1)
 
-if(Matlab_FOUND)
-  matlab_add_mex(
-    NAME LinearIncidentWave_mex            # The command name you will call inside MATLAB
-    SRC matlab/LinearIncidentWave_mex.cpp       # The gateway source file
-    LINK_TO ${PROJECT_NAME})              # Links your custom C++ library and relevant dependencies
 
-  file(COPY "${CMAKE_CURRENT_SOURCE_DIR}/matlab/LinearIncidentWave.m"
-     DESTINATION "${CMAKE_CURRENT_BINARY_DIR}/.")
+option(BUILD_MATLAB_BINDINGS "Build MATLAB MEX bindings" OFF)
+
+if(BUILD_MATLAB_BINDINGS)
+    if(APPLE)
+      #Replace R2025a with your target MATLAB version
+      set(Matlab_ROOT_DIR "/Applications/MATLAB_R2025a.app" CACHE PATH "Path to MATLAB installation" FORCE)
+    endif()
+    find_package(Matlab REQUIRED COMPONENTS MX_LIBRARY MEX_COMPILER)
+
+    message(STATUS "Found MATLAB root: ${Matlab_ROOT_DIR}")
+
+    matlab_add_mex(
+        NAME LinearIncidentWave_mex
+        SRC matlab/LinearIncidentWave_mex.cpp
+        LINK_TO ${PROJECT_NAME})
 endif()
 
 
-#option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" ON)
 option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" OFF)
 if(BUILD_PYTHON_BINDINGS)
   find_package(Python REQUIRED COMPONENTS Interpreter Development)

@@ -56,8 +56,7 @@ find_package(Eigen3 3.4 REQUIRED NO_MODULE)
 set(BOOST_USE_STATIC_LIBS OFF)
 set(BOOST_USE_MULTITHREADED ON)
 set(BOOST_USE_STATIC_RUNTIME OFF)
-#find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
-find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS iostreams filesystem)
+find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
 
 
 if(APPLE)

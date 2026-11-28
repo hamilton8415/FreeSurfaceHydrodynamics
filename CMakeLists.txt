@@ -59,13 +59,6 @@ set(BOOST_USE_STATIC_RUNTIME OFF)
 find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
 
 
-if(APPLE)
-    #Replace R2025a with your target MATLAB version
-    set(Matlab_ROOT_DIR "/Applications/MATLAB_R2025a.app" CACHE PATH "Path to MATLAB installation" FORCE)
-endif()
-find_package(Matlab REQUIRED COMPONENTS MX_LIBRARY MEX_COMPILER)
-message(STATUS "Found MATLAB root: ${Matlab_ROOT_DIR}")
-
 set(CMAKE_INSTALL_PREFIX  /opt/${PROJECT_NAME}/)
 include(GNUInstallDirs)
 

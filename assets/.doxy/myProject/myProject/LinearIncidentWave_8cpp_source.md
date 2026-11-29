@@ -384,8 +384,8 @@ double LinearIncidentWave::ComputeDistanceFromOriginAlongWaveDir(double x, doubl
   switch (m_CoordSys)
   {
   case CoordSysType::ENU:
- //   xx = -y * cos(m_beta[n]) - x * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
-    xx = x * cos(m_beta[n]) + y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
+    xx = -y * cos(m_beta[n]) - x * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
+ //   xx = x * cos(m_beta[n]) + y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
     break;
   case CoordSysType::NED:
     xx = -x * cos(m_beta[n]) - y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.

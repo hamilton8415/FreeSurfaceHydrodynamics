@@ -954,6 +954,7 @@
 <span class="w">                               </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">u_east</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">v_north</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="k">const</span>
 <span class="p">{</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="n">eta</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span>
+
 <span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">deta_dx</span><span class="p">)</span>
 <span class="w">    </span><span class="o">*</span><span class="n">deta_dx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span>
 <span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">deta_dy</span><span class="p">)</span>
@@ -1019,6 +1020,7 @@
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">v_north</span><span class="p">)</span>
 <span class="w">      </span><span class="o">*</span><span class="n">v_north</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="o">-</span><span class="n">u_along</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">cos</span><span class="p">(</span><span class="n">m_beta</span><span class="p">[</span><span class="n">n</span><span class="p">]);</span>
 <span class="w">    </span><span class="k">break</span><span class="p">;</span>
+
 <span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="no">CoordSysType</span><span class="o">::</span><span class="no">NED</span><span class="p">:</span>
 <span class="w">    </span><span class="c1">// water plane slope</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">deta_dy</span><span class="p">)</span>

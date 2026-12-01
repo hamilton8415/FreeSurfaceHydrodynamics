@@ -399,6 +399,7 @@ double LinearIncidentWave::eta(double x, double y, double t,
                                double *u_east, double *v_north, int n) const
 {
   double eta = 0.0;
+
   if (deta_dx)
     *deta_dx = 0.0;
   if (deta_dy)
@@ -464,6 +465,7 @@ double LinearIncidentWave::eta(double x, double y, double t,
     if (v_north)
       *v_north += -u_along * cos(m_beta[n]);
     break;
+
   case CoordSysType::NED:
     // water plane slope
     if (deta_dy)

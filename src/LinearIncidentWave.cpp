@@ -209,7 +209,8 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(
 
   double w0 = sqrt(.21 * m_grav / Hs);
   double a = 0.0081;
-  double b = 0.74;
+  //double b = 0.74;
+  double b = 0.032*m_grav*m_grav/(Hs*Hs);
 
   double d_omega = MAX_FREQ * 2 * M_PI / n_phases;
 
@@ -217,7 +218,8 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(
   {
     m_omega[NumWaveComponents](i) = d_omega * (i + 1) + (0.25 * d_omega * (std::rand() - RAND_MAX / 2)) / (RAND_MAX / 2);
     m_k[NumWaveComponents](i) = WaveNumber(m_omega[NumWaveComponents](i));
-    m_Spectrum[NumWaveComponents](i) = (a * m_grav * m_grav / pow(m_omega[NumWaveComponents](i), 5)) * exp(-b * pow(w0 / m_omega[NumWaveComponents](i), 4));
+    //m_Spectrum[NumWaveComponents](i) = (a * m_grav * m_grav / pow(m_omega[NumWaveComponents](i), 5)) * exp(-b * pow(w0 / m_omega[NumWaveComponents](i), 4));
+    m_Spectrum[NumWaveComponents](i) = (a * m_grav * m_grav / pow(m_omega[NumWaveComponents](i), 5)) * exp(-b / pow(m_omega[NumWaveComponents](i), 4));
     if (i == 0)
       m_A[NumWaveComponents](i) = sqrt(2.0 * m_omega[NumWaveComponents](0) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
     else
@@ -325,63 +327,58 @@ void PrintWaveInfo()
   }
     */
 
-void LinearIncidentWave::PrintWaveInfo() const
-{
-  std::cout << "# IncidentWave consists of " << NumWaveComponents << " Components" << std::endl;
-  for (int n = 0; n < NumWaveComponents; n++)
-  {
-    switch (m_SpectrumType[n])
-    {
-    case WaveSpectrumType::MonoChromatic:
-      std::cout << "# IncidentWave Type = Mono-Chromatic" << std::endl;
-      std::cout << "# Amplitude = " << m_Hs[n] / 2 << std::endl;
-      std::cout << "# Period = " << m_Tp[n] << std::endl;
-      std::cout << "# Num Phases = " << m_Spectrum[n].size() << std::endl;
-      std::cout << "# Wave Freq = " << m_omega[n].transpose() << std::endl;
-      std::cout << "# Wave Numbers = " << m_k[n].transpose() << std::endl;
-      std::cout << "# Phases = " << m_phases[n].transpose() << std::endl;
-      std::cout << "# Component Amplitudes = " << m_A[n].transpose() << std::endl;
-      break;
-    case WaveSpectrumType::PiersonMoskowitz:
-      std::cout << "# IncidentWave Type = Pierson Moskowitz" << std::endl;
-      std::cout << "# Hs = " << m_Hs[n] << std::endl;
-      std::cout << "# Tp = " << m_Tp[n] << std::endl;
-      std::cout << "# Num Phases = " << m_Spectrum[n].size() << std::endl;
-      std::cout << "# Wave Freq = " << m_omega[n].transpose() << std::endl;
-      std::cout << "# Wave Numbers = " << m_k[n].transpose() << std::endl;
-      std::cout << "# Phases = " << m_phases[n].transpose() << std::endl;
-      std::cout << "# Spectrum = " << m_Spectrum[n].transpose() << std::endl;
-      std::cout << "# Component Amplitudes = " << m_A[n].transpose() << std::endl;
-      break;
-    case WaveSpectrumType::Bretschneider:
-      std::cout << "# IncidentWave Type = Bretschneider" << std::endl;
-      std::cout << "# Hs = " << m_Hs[n] << std::endl;
-      std::cout << "# Tp = " << m_Tp[n] << std::endl;
-      std::cout << "# Beta = " << m_beta[n] << std::endl;
-      std::cout << "# Num Phases = " << m_Spectrum[n].size() << std::endl;
-      std::cout << "# Wave Freq = " << m_omega[n].transpose() << std::endl;
-      std::cout << "# Wave Numbers = " << m_k[n].transpose() << std::endl;
-      std::cout << "# Phases = " << m_phases[n].transpose() << std::endl;
-      std::cout << "# Spectrum = " << m_Spectrum[n].transpose() << std::endl;
-      std::cout << "# Component Amplitudes = " << m_A[n].transpose() << std::endl;
-      break;
-    case WaveSpectrumType::Custom:
-      std::cout << "# IncidentWave Type = Custom Spectrum";
-      std::cout << "# Num Phases = " << m_Spectrum[n].size() << std::endl;
-      std::cout << "# Wave Freq = " << m_omega[n].transpose() << std::endl;
-      std::cout << "# Wave Numbers = " << m_k[n].transpose() << std::endl;
-      std::cout << "# Phases = " << m_phases[n].transpose() << std::endl;
-      std::cout << "# Spectrum = " << m_Spectrum[n].transpose() << std::endl;
-      std::cout << "# Component Amplitudes = " << m_A[n].transpose() << std::endl;
-      break;
-    }
-    std::cout << std::endl;
-  }
-}
-
 std::ostream &operator<<(std::ostream &out, const LinearIncidentWave &IncWave)
 {
-  IncWave.PrintWaveInfo();
+  out << "# IncidentWave consists of " << IncWave.NumWaveComponents << " Components" << std::endl;
+  for (int n = 0; n < IncWave.NumWaveComponents; n++)
+  {
+    switch (IncWave.m_SpectrumType[n])
+    {
+    case WaveSpectrumType::MonoChromatic:
+      out << "# IncidentWave Type = Mono-Chromatic" << std::endl;
+      out << "# Amplitude = " << IncWave.m_Hs[n] / 2 << std::endl;
+      out << "# Period = " << IncWave.m_Tp[n] << std::endl;
+      out << "# Num Phases = " << IncWave.m_Spectrum[n].size() << std::endl;
+      out << "# Wave Freq = " << IncWave.m_omega[n].transpose() << std::endl;
+      out << "# Wave Numbers = " << IncWave.m_k[n].transpose() << std::endl;
+      out << "# Phases = " << IncWave.m_phases[n].transpose() << std::endl;
+      out << "# Component Amplitudes = " << IncWave.m_A[n].transpose() << std::endl;
+      break;
+    case WaveSpectrumType::PiersonMoskowitz:
+      out << "# IncidentWave Type = Pierson Moskowitz" << std::endl;
+      out << "# Hs = " << IncWave.m_Hs[n] << std::endl;
+      out << "# Tp = " << IncWave.m_Tp[n] << std::endl;
+      out << "# Num Phases = " << IncWave.m_Spectrum[n].size() << std::endl;
+      out << "# Wave Freq = " << IncWave.m_omega[n].transpose() << std::endl;
+      out << "# Wave Numbers = " << IncWave.m_k[n].transpose() << std::endl;
+      out << "# Phases = " << IncWave.m_phases[n].transpose() << std::endl;
+      out << "# Spectrum = " << IncWave.m_Spectrum[n].transpose() << std::endl;
+      out << "# Component Amplitudes = " << IncWave.m_A[n].transpose() << std::endl;
+      break;
+    case WaveSpectrumType::Bretschneider:
+      out << "# IncidentWave Type = Bretschneider" << std::endl;
+      out << "# Hs = " << IncWave.m_Hs[n] << std::endl;
+      out << "# Tp = " << IncWave.m_Tp[n] << std::endl;
+      out << "# Beta = " << IncWave.m_beta[n] << std::endl;
+      out << "# Num Phases = " << IncWave.m_Spectrum[n].size() << std::endl;
+      out << "# Wave Freq = " << IncWave.m_omega[n].transpose() << std::endl;
+      out << "# Wave Numbers = " << IncWave.m_k[n].transpose() << std::endl;
+      out << "# Phases = " << IncWave.m_phases[n].transpose() << std::endl;
+      out << "# Spectrum = " << IncWave.m_Spectrum[n].transpose() << std::endl;
+      out << "# Component Amplitudes = " << IncWave.m_A[n].transpose() << std::endl;
+      break;
+    case WaveSpectrumType::Custom:
+      out << "# IncidentWave Type = Custom Spectrum";
+      out << "# Num Phases = " << IncWave.m_Spectrum[n].size() << std::endl;
+      out << "# Wave Freq = " << IncWave.m_omega[n].transpose() << std::endl;
+      out << "# Wave Numbers = " << IncWave.m_k[n].transpose() << std::endl;
+      out << "# Phases = " << IncWave.m_phases[n].transpose() << std::endl;
+      out << "# Spectrum = " << IncWave.m_Spectrum[n].transpose() << std::endl;
+      out << "# Component Amplitudes = " << IncWave.m_A[n].transpose() << std::endl;
+      break;
+    }
+    out << std::endl;
+  }
   return out; // return std::ostream so we can chain calls to operator<<
 }
 

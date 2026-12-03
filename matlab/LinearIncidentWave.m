@@ -231,11 +231,6 @@ classdef LinearIncidentWave < handle
             val = LinearIncidentWave_mex('PatchVersionNumber', obj.ObjectHandle);
         end
 
-        % PrintWaveInfo method
-        function PrintWaveInfo(obj)
-            LinearIncidentWave_mex('PrintWaveInfo', obj.ObjectHandle);
-        end
-
         % Destructor (triggers automatically when MATLAB clears the object)
         function delete(obj)
 

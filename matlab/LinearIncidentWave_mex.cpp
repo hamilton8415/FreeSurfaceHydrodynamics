@@ -345,14 +345,6 @@ public:
       outputs[0] = factory.createScalar<int>(val);
     }
 
-    // ----------------- PrintWaveInfo(); -----------------
-    else if (action == "PrintWaveInfo")
-    {
-      uint64_t handle = inputs[1][0];
-      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
-      obj->PrintWaveInfo();
-    }
-
     // ----------------- ACTION: DELETE -----------------
     else if (action == "Delete")
     {

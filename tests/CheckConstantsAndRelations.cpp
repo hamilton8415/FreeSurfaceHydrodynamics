@@ -25,7 +25,7 @@ TEST(CheckConstantsAndRelations, CheckDispersionRelations)
   std::uniform_real_distribution<double> ddist(.1,4);
   double beta = 0;
   double phase = 0;
-  double spreading_factor = 45 * M_PI / 180;
+  double spreading_factor = 45.0 * M_PI / 180;
   std::uniform_int_distribution<int> dist(10,100);
 
   for (int k = -40; k <= 40; k += 40) // Run for three depths

@@ -8,5 +8,9 @@ target_link_libraries(MonoChromeWaves_tests PRIVATE FreeSurfaceHydrodynamics GTe
 add_executable(ConstantsAndRelations_tests CheckConstantsAndRelations.cpp)
 target_link_libraries(ConstantsAndRelations_tests PRIVATE FreeSurfaceHydrodynamics GTest::gtest_main)
 
+add_executable(Cos2_tests CheckCos2SpreadingBehavior.cpp)
+target_link_libraries(Cos2_tests PRIVATE FreeSurfaceHydrodynamics GTest::gtest_main)
+
 gtest_discover_tests(ConstantsAndRelations_tests)
 gtest_discover_tests(MonoChromeWaves_tests)
+gtest_discover_tests(Cos2_tests)

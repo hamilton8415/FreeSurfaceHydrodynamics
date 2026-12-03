@@ -120,7 +120,7 @@ if(BUILD_PYTHON_BINDINGS)
   ENDIF()
 ENDIF()
 
-option(BUILD_DOCS "Enable MkDoxy documentation targets" ON)
+option(BUILD_DOCS "Enable MkDoxy documentation targets" OFF)
 
 if(BUILD_DOCS)
     find_package(Doxygen REQUIRED)

@@ -18,7 +18,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="99" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="99" bodyend="99"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="98" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="98" bodyend="98"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a50fce81d9bd4905de9fa8c10e03072a0" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -33,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="100" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="100" bodyend="100"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="99" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="99" bodyend="99"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1ac09b5c68294963e7b6f084a288d5755f" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -48,7 +48,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="101" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="101" bodyend="101"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="100" column="10" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="100" bodyend="100"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -63,7 +63,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="102" column="7" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="102" bodyend="102"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="101" column="7" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="101" bodyend="101"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a8f3279e28034a1cb2812cf8fe1fd49bb" prot="public" static="no" mutable="no">
         <type>CoordSysType</type>
@@ -78,7 +78,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="103" column="16" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="103" bodyend="103"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="102" column="16" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="102" bodyend="102"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1ad7fb1903057c383d7decfd3197c6acaa" prot="public" static="no" mutable="no">
         <type>std::vector&lt; WaveSpectrumType &gt;</type>
@@ -92,7 +92,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="105" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="105" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="104" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="104" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1acec721e5285259602bbfa304fad43bc3" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -106,7 +106,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="106" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="106" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="105" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a62bf754bb2519146dbecf984269853fa" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -120,7 +120,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="107" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="107" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="106" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="106" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a44f7c4ce235bdc787727b5436ad5d2e9" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -134,7 +134,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="108" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="108" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="107" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a30d846dea408bc7df73b131f490fdac6" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -148,7 +148,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="109" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="109" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="108" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="108" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a59ea482611b496ee6f3627fa667b45e3" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -162,7 +162,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="110" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="110" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="109" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="109" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a1bf1583b7d096d151b3212d3a6bba83b" prot="public" static="no" mutable="no">
         <type>std::vector&lt; double &gt;</type>
@@ -176,7 +176,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="111" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="111" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="110" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="110" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1ad74073d39576b6156b778dc554641b8e" prot="public" static="no" mutable="no">
         <type>std::vector&lt; double &gt;</type>
@@ -190,7 +190,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="112" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="112" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="111" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="111" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classLinearIncidentWave_1a2696aaec7e31356976e333090e277cd7" prot="public" static="no" mutable="no">
         <type>std::vector&lt; double &gt;</type>
@@ -204,7 +204,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="113" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="113" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="112" column="15" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="112" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -378,7 +378,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="61" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="196" bodyend="228"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="61" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="196" bodyend="230"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a994686d23dcffa3d1b42f444e71c3f44" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -657,7 +657,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="70" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="231" bodyend="234"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="70" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="233" bodyend="236"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a66b8ee1286f2ae2cf513e33bbe075eea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -688,21 +688,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="71" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="238" bodyend="271"/>
-      </memberdef>
-      <memberdef kind="function" id="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>void</type>
-        <definition>void LinearIncidentWave::PrintWaveInfo</definition>
-        <argsstring>() const</argsstring>
-        <name>PrintWaveInfo</name>
-        <qualifiedname>LinearIncidentWave::PrintWaveInfo</qualifiedname>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="72" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="328" bodyend="380"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="71" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="240" bodyend="273"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>double</type>
@@ -733,7 +719,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="74" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="499" bodyend="502"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="73" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="496" bodyend="499"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>double</type>
@@ -760,7 +746,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="75" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="543" bodyend="546"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="74" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="540" bodyend="543"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -798,7 +784,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="77" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="494" bodyend="497"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="76" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="491" bodyend="494"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a09ac48bd6ae8be435f0db1e9b70fa7b0" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -832,7 +818,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="78" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="538" bodyend="541"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="77" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="535" bodyend="538"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a7068231e7bebe5cf95d3d240470f8f1d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -878,7 +864,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="80" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="404" bodyend="492"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="79" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="401" bodyend="489"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a84b324f5e988b2df100ca992730bb4fc" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -920,7 +906,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="83" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="504" bodyend="536"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="82" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="501" bodyend="533"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a8b4393f8cf2eb829a063b667e5dbc5b4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -950,7 +936,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="87" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="548" bodyend="562"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="86" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="545" bodyend="559"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a397903dab3438d89a36e37fcc3c11fde" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -976,7 +962,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="88" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="564" bodyend="571"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="87" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="561" bodyend="568"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a86836ab7eb1bb7cf94b4eb61dd8703fe" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1022,7 +1008,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="90" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="592" bodyend="631"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="89" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="589" bodyend="628"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a78e0ea933ee5d4e77856dfffd799a14e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1064,7 +1050,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="91" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="573" bodyend="590"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="90" column="8" bodyfile="src/LinearIncidentWave.cpp" bodystart="570" bodyend="587"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1af99a3b841baad53fefaf008df5e212ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1079,7 +1065,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="93" column="15" bodyfile="src/LinearIncidentWave.cpp" bodystart="650" bodyend="650"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="92" column="15" bodyfile="src/LinearIncidentWave.cpp" bodystart="647" bodyend="647"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a904c37846d9c632a8acbeb8af21d0436" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1094,7 +1080,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="94" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="653" bodyend="653"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="93" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="650" bodyend="650"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a23753342b66c97c29f728241c3635538" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1109,7 +1095,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="95" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="656" bodyend="656"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="94" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="653" bodyend="653"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1a6e2f4ab75baf88d36105d33b1c963de1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1124,7 +1110,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="96" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="659" bodyend="659"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="95" column="7" bodyfile="src/LinearIncidentWave.cpp" bodystart="656" bodyend="656"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="friend">
@@ -1148,7 +1134,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="73" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="382" bodyend="386"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="72" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="330" bodyend="383"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -1168,7 +1154,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="116" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="633" bodyend="647"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="115" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="630" bodyend="644"/>
       </memberdef>
       <memberdef kind="function" id="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -1194,7 +1180,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="117" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="388" bodyend="402"/>
+        <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="116" column="10" bodyfile="src/LinearIncidentWave.cpp" bodystart="385" bodyend="399"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -1230,7 +1216,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="51" column="1" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="52" bodyend="118"/>
+    <location file="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" line="51" column="1" bodyfile="include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp" bodystart="52" bodyend="117"/>
     <listofallmembers>
       <member refid="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" prot="private" virt="non-virtual"><scope>LinearIncidentWave</scope><name>ComputeDistanceFromOriginAlongWaveDir</name></member>
       <member refid="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" prot="public" virt="virtual"><scope>LinearIncidentWave</scope><name>eta</name></member>
@@ -1261,7 +1247,6 @@
       <member refid="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>NumWaveComponents</name></member>
       <member refid="classLinearIncidentWave_1aca2f8baf50f68113d26cfe27f747d56d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>operator&lt;&lt;</name></member>
       <member refid="classLinearIncidentWave_1a6e2f4ab75baf88d36105d33b1c963de1" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>PatchVersionNumber</name></member>
-      <member refid="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>PrintWaveInfo</name></member>
       <member refid="classLinearIncidentWave_1ad3292086775e15f38e70ed243cb20d23" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetCoordSysType</name></member>
       <member refid="classLinearIncidentWave_1a39db8b37b08e8c2adf606f273d5868bf" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetDepth</name></member>
       <member refid="classLinearIncidentWave_1a5c892ac1252f6f97a4bca326f480052d" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>SetSeed</name></member>

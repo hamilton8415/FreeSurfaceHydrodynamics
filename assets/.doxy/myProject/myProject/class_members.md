@@ -135,7 +135,6 @@
 * **PatchVersionNumber** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md), [**LinearIncidentWave**](classLinearIncidentWave.md))
 * **Plot\_FD\_Coeffs** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
 * **Plot\_TD\_Coeffs** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
-* **PrintWaveInfo** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **point\_t** ([**simple\_interp::Interp1d**](classsimple__interp_1_1Interp1d.md))
 
 

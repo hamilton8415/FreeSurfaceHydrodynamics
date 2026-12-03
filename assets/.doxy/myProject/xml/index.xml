@@ -152,7 +152,6 @@
     <member refid="classLinearIncidentWave_1a72e672480ea141852ae4d3aa42271c74" kind="function"><name>SetToBretschneiderSpectrumWithCos2Spreading</name></member>
     <member refid="classLinearIncidentWave_1a753a9c718e87fea4cdf7f496befeff1f" kind="function"><name>SetToCustomSpectrum</name></member>
     <member refid="classLinearIncidentWave_1a66b8ee1286f2ae2cf513e33bbe075eea" kind="function"><name>SetToCustomSpectrum</name></member>
-    <member refid="classLinearIncidentWave_1a700786d40c772fa20db2cd843f35d06a" kind="function"><name>PrintWaveInfo</name></member>
     <member refid="classLinearIncidentWave_1acfcef5cce14d355dca90f4d2fb850c0a" kind="function"><name>eta</name></member>
     <member refid="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" kind="function"><name>eta</name></member>
     <member refid="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" kind="function"><name>eta</name></member>

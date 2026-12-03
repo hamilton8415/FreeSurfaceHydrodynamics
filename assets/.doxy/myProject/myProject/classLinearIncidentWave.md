@@ -96,7 +96,6 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 |  int | [**MajorVersionNumber**](#function-majorversionnumber) () <br>_Returns Major Version Number._  |
 |  int | [**MinorVersionNumber**](#function-minorversionnumber) () <br>_Returns Minor Version Number._  |
 |  int | [**PatchVersionNumber**](#function-patchversionnumber) () <br>_Returns Major Version Number._  |
-|  void | [**PrintWaveInfo**](#function-printwaveinfo) () const<br> |
 |  void | [**SetCoordSysType**](#function-setcoordsystype) (CoordSysType CS) <br>_Sets coordinate system type, ENU or NED._  |
 |  void | [**SetDepth**](#function-setdepth) (double h) <br>_Sets depth, negative values indicate infinite depth._  |
 |  void | [**SetSeed**](#function-setseed) (unsigned int seed) <br>_Sets seed to specified value._  |
@@ -457,19 +456,6 @@ int LinearIncidentWave::MinorVersionNumber ()
 _Returns Major Version Number._ 
 ```C++
 int LinearIncidentWave::PatchVersionNumber () 
-```
-
-
-
-
-<hr>
-
-
-
-### function PrintWaveInfo 
-
-```C++
-void LinearIncidentWave::PrintWaveInfo () const
 ```
 
 

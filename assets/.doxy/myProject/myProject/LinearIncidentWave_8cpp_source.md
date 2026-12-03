@@ -121,7 +121,7 @@ void LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading(double Hs, 
   {
     double beta = beta_0 - (n * d_beta - M_PI);
     double D = std::pow(cos((beta - beta_0) / 2), 2 * spreading_factor) * std::tgamma(1.0 + spreading_factor) / (2 * sqrt(M_PI) * std::tgamma(0.5 + spreading_factor));
-    SetToBretschneiderSpectrum(Hs * sqrt(D), Tp, beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D) introduces a factor of D into the Spectrum
+    SetToBretschneiderSpectrum(Hs * sqrt(D*d_beta), Tp, beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D*d_beta) introduces a factor of D into the Spectrum
   }
 }
 
@@ -140,7 +140,7 @@ void LinearIncidentWave::SetToBretschneiderSpectrum(
   m_Spectrum.push_back(tmp_array);
   m_A.push_back(tmp_array);
 
-  double wp = 2.0 * M_PI / (1.2957 * Tp);
+  double wp = 2.0 * M_PI /Tp;
   double d_omega = MAX_FREQ * 2 * M_PI / n_phases;
 
   for (int i = 0; i < m_k[NumWaveComponents].size(); i++)
@@ -169,7 +169,7 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading(double H
   {
     double beta = beta_0 - (n * d_beta - M_PI);
     double D = std::pow(cos((beta - beta_0) / 2), 2 * spreading_factor) * std::tgamma(1.0 + spreading_factor) / (2 * sqrt(M_PI) * std::tgamma(0.5 + spreading_factor));
-    SetToPiersonMoskowitzSpectrum(Hs * sqrt(D), beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D) introduces a factor of D into the Spectrum
+    SetToPiersonMoskowitzSpectrum(Hs * sqrt(D*d_beta), beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D*d_beta) introduces a factor of D into the Spectrum
   }
 }
 

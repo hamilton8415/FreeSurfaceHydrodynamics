@@ -1,0 +1,43 @@
+site_name: "FreeSurfaceHydrodynamics Documentation"
+site_url: https://example.com/
+nav:
+  - Introduction: Introduction.md
+  - Build and Install: BuildAndInstall.md
+  - C++ Examples:  CppExamples.md
+  - Python Examples: PythonExamples.md
+  - Matlab Examples: MatlabExamples.md
+  - Coordinate Systems: CoordinateSystems.md
+
+  - API Documentation:
+      - 'Class List': myProject/annotated.md
+      - 'Class Index': myProject/classes.md
+      - 'Class Hierarchy': myProject/hierarchy.md
+      - 'File List': myProject/files.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: False
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - toc:
+      permalink: True
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.indexes
+    - navigation.tracking
+
+plugins:
+  - search
+  - mkdoxy:
+      projects:
+        myProject: # Alphanumeric only, no spaces
+          src-dirs: include/ src/ # Path to your source code
+          full-doc: True
+          doxy-cfg:
+            FILE_PATTERNS: "*.cpp *.hpp *.h *.py"
+            RECURSIVE: True

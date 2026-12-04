@@ -133,6 +133,7 @@ See [IncidentWave](classIncidentWave.md)
 | ---: | :--- |
 | virtual double | [**eta**](classIncidentWave.md#function-eta-12) (double x, double y, double t, int n) const = 0<br> |
 | virtual double | [**eta**](classIncidentWave.md#function-eta-22) (double x, double y, double t) const = 0<br> |
+| virtual  | [**~IncidentWave**](classIncidentWave.md#function-incidentwave) () = default<br> |
 
 
 

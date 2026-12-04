@@ -1267,6 +1267,7 @@
       <member refid="classLinearIncidentWave_1a78e0ea933ee5d4e77856dfffd799a14e" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>vel</name></member>
       <member refid="classLinearIncidentWave_1af99a3b841baad53fefaf008df5e212ed" prot="public" virt="non-virtual"><scope>LinearIncidentWave</scope><name>Version</name></member>
       <member refid="classLinearIncidentWave_1aae17b8cbb895b6812f19a81bedfa4e09" prot="private" virt="non-virtual"><scope>LinearIncidentWave</scope><name>WaveNumber</name></member>
+      <member refid="classIncidentWave_1a59dd06640d2759c09726af7f5eb7b49b" prot="public" virt="virtual"><scope>LinearIncidentWave</scope><name>~IncidentWave</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

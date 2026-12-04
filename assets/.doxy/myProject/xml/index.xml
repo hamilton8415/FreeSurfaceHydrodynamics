@@ -101,6 +101,7 @@
     <member refid="classFS__HydroDynamics_1a96f2dee01d71b5605869a8dffb04edd3" kind="function"><name>Compute_cij</name></member>
   </compound>
   <compound refid="classIncidentWave" kind="class"><name>IncidentWave</name>
+    <member refid="classIncidentWave_1a59dd06640d2759c09726af7f5eb7b49b" kind="function"><name>~IncidentWave</name></member>
     <member refid="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" kind="function"><name>eta</name></member>
     <member refid="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" kind="function"><name>eta</name></member>
   </compound>

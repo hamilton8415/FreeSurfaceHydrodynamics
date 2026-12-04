@@ -201,6 +201,11 @@
 * **WaveNumber** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
+## ~
+
+* **~IncidentWave** ([**IncidentWave**](classIncidentWave.md))
+
+
 ## _
 
 * **\_IncWave** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))

@@ -129,5 +129,10 @@
 * **WaveNumber** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
+## ~
+
+* **~IncidentWave** ([**IncidentWave**](classIncidentWave.md))
+
+
 
 

@@ -5,6 +5,20 @@
     <derivedcompoundref refid="classLinearIncidentWave" prot="public" virt="non-virtual">LinearIncidentWave</derivedcompoundref>
     <includes refid="IncidentWave_8hpp" local="no">IncidentWave.hpp</includes>
     <sectiondef kind="public-func">
+      <memberdef kind="function" id="classIncidentWave_1a59dd06640d2759c09726af7f5eb7b49b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual IncidentWave::~IncidentWave</definition>
+        <argsstring>()=default</argsstring>
+        <name>~IncidentWave</name>
+        <qualifiedname>IncidentWave::~IncidentWave</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="27" column="11"/>
+      </memberdef>
       <memberdef kind="function" id="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
         <type>double</type>
         <definition>virtual double IncidentWave::eta</definition>
@@ -34,7 +48,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="27" column="18"/>
+        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="28" column="18"/>
       </memberdef>
       <memberdef kind="function" id="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
         <type>double</type>
@@ -61,7 +75,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="28" column="18"/>
+        <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="29" column="18"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -84,10 +98,11 @@
         </childnode>
       </node>
     </inheritancegraph>
-    <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="24" column="1" bodyfile="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" bodystart="25" bodyend="29"/>
+    <location file="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" line="24" column="1" bodyfile="include/FreeSurfaceHydrodynamics/IncidentWave.hpp" bodystart="25" bodyend="30"/>
     <listofallmembers>
       <member refid="classIncidentWave_1a1cdb2675f2814ef44fb59d299d4c2e82" prot="public" virt="pure-virtual"><scope>IncidentWave</scope><name>eta</name></member>
       <member refid="classIncidentWave_1afed88a4c0ff52c26c09d0bbd71236fb1" prot="public" virt="pure-virtual"><scope>IncidentWave</scope><name>eta</name></member>
+      <member refid="classIncidentWave_1a59dd06640d2759c09726af7f5eb7b49b" prot="public" virt="virtual"><scope>IncidentWave</scope><name>~IncidentWave</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

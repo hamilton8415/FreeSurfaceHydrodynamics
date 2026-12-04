@@ -55,6 +55,7 @@ Inherited by the following classes: [LinearIncidentWave](classLinearIncidentWave
 | ---: | :--- |
 | virtual double | [**eta**](#function-eta-12) (double x, double y, double t, int n) const = 0<br> |
 | virtual double | [**eta**](#function-eta-22) (double x, double y, double t) const = 0<br> |
+| virtual  | [**~IncidentWave**](#function-incidentwave) () = default<br> |
 
 
 
@@ -128,6 +129,19 @@ virtual double IncidentWave::eta (
     double y,
     double t
 ) const = 0
+```
+
+
+
+
+<hr>
+
+
+
+### function ~IncidentWave 
+
+```C++
+virtual IncidentWave::~IncidentWave () = default
 ```
 
 

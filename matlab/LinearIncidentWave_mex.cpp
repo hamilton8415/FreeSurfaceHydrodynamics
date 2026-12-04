@@ -5,6 +5,7 @@
 
 class MexFunction : public matlab::mex::Function
 {
+
 public:
   void operator()(matlab::mex::ArgumentList outputs, matlab::mex::ArgumentList inputs) override
   {
@@ -355,6 +356,26 @@ public:
 
       // Clean up heap memory safely
       delete obj;
+    }
+
+    else if (action == "display")
+    {
+      std::cout << "Implement display " << std::endl;
+    }
+
+    else if (action == "toString")
+    {
+      std::cout << "In toString " << std::endl;
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+
+      // 2. Capture the << operator output
+      std::ostringstream oss;
+      oss << *obj;
+
+      // 3. Return as a MATLAB char array
+      matlab::data::ArrayFactory factory;
+      outputs[0] = factory.createCharArray(oss.str());
     }
 
     else

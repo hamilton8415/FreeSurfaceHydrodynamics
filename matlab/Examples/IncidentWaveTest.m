@@ -4,6 +4,7 @@ clear mex
 
 addpath('../../build');
 
+
 H = 2.2;
 T = 12;
 beta = 30 * pi / 180.0;  % Wave-direction in meterological convention (specify compass heading waves are coming from).

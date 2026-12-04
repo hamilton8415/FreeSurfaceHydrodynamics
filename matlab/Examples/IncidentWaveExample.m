@@ -28,7 +28,7 @@ Inc.SetDepth(1000);
 %Inc.SetToBretschneiderSpectrum(2*A,T,beta,5);
 Inc.SetToBretschneiderSpectrumWithCos2Spreading(2*A,T,beta, 50, 20.0, 10);
 
-Inc.PrintWaveInfo()
+display(Inc)
 
 x = 0; 
 y = 0; 

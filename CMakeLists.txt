@@ -92,6 +92,9 @@ if(BUILD_MATLAB_BINDINGS)
 
     message(STATUS "Found MATLAB root: ${Matlab_ROOT_DIR}")
 
+file(COPY ${PROJECT_SOURCE_DIR}/matlab/LinearIncidentWave.m
+  DESTINATION ${CMAKE_CURRENT_BINARY_DIR})
+
     matlab_add_mex(
         NAME LinearIncidentWave_mex
         SRC matlab/LinearIncidentWave_mex.cpp

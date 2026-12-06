@@ -46,10 +46,16 @@ TEST(MonoChrome, CheckElevations)
   LinearIncidentWave Inc_Cart;
   LinearIncidentWave Inc_Met;
 
-  double A = 1.1;
-  double T = 11.1;
-  double phase = 33 * M_PI / 180.0;
-  double beta_Cart = 22 * M_PI / 180.0;
+  std::uniform_real_distribution<double> Amp_dist(0.0, 10.0);
+  std::uniform_real_distribution<double> Period_dist(2.0, 20.0);
+  std::uniform_real_distribution<double> Angle_dist(0.0, 360.0);
+
+
+  double A = Amp_dist(gen);
+  double T = Period_dist(gen);
+  double phase = Angle_dist(gen) * M_PI / 180.0;
+
+  double beta_Cart = Angle_dist(gen) * M_PI / 180.0;
   double beta_Met = 3*M_PI/2 - beta_Cart;
   while(beta_Met < 0)
     beta_Met += 2*M_PI;
@@ -61,12 +67,14 @@ TEST(MonoChrome, CheckElevations)
   Inc_Met.SetToMonoChromatic(A, T, phase, beta_Met);
   double w = 2.0 * M_PI / T;
   double k = Inc_Cart.m_k[0](0);
-  std::uniform_real_distribution<double> dist(-100, 100);
-  for (int i = 0; i < 10; i++)
+  std::uniform_real_distribution<double> space_dist(-300, 300);
+  std::uniform_real_distribution<double> time_dist(-100, 100);
+  for (int i = 0; i < 100; i++)
   {
-    double x = dist(gen);
-    double y = dist(gen);
-    double t = dist(gen);
+    double x = space_dist(gen);
+    double y = space_dist(gen);
+    double t = time_dist(gen);
+   // std::cout << x << "  " << y << "  " << t << std::endl;
     Inc_Cart.SetCoordSysType(CoordSysType::ENU);
     Inc_Met.SetCoordSysType(CoordSysType::ENU);
     double eta_Cart_ENU = Inc_Cart.eta(x,y,t);
@@ -135,5 +143,20 @@ TEST(MonoChrome, CheckElevations)
     EXPECT_NEAR(u_Met_ENU, v_Met_NED,1e-12);
     EXPECT_NEAR(v_Met_ENU, u_Met_NED,1e-12);
 
+/*
+    double vel_x_Cart_ENU,vel_y_Cart_ENU,vel_z_CART_ENU;
+    Inc_Cart.SetCoordSysType(CoordSysType::ENU);
+    Inc_Met.SetCoordSysType(CoordSysType::ENU);
+    double etadot_Cart_ENU = Inc_Cart.etadot(x, y, t);
+    Inc_Cart.vel(x, y, 0, t,&vel_x, &vel_y, &vel_z);
+    eta_Cart_NED = Inc_Cart.eta(y, x, t, &deta_dx_Cart_NED, &deta_dy_Cart_NED, &u_Cart_NED, &v_Cart_NED);
+
+    eta_Met_ENU = Inc_Met.eta(x, y, t, &deta_dx_Met_ENU, &deta_dy_Met_ENU, &u_Met_ENU, &v_Met_ENU);
+    eta0_ENU = confirm_eta_ENU(A, w, k, phase, beta_Cart, x, y, t);
+    double deta0_dx_ENU = confirm_deta_dx_ENU(A, w, k, phase, beta_Cart, x, y, t);
+    double deta0_dy_ENU = confirm_deta_dy_ENU(A, w, k, phase, beta_Cart, x, y, t);
+    double u0_ENU = confirm_u_ENU(A, w, k, phase, beta_Cart, Inc_Cart.m_grav, x, y, t);
+    double v0_ENU = confirm_v_ENU(A, w, k, phase, beta_Cart, Inc_Cart.m_grav, x, y, t);
+*/
   }
 }

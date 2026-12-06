@@ -15,6 +15,11 @@
 #ifndef FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_
 #define FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_
 
+/**
+ * @file LinearIncidentWave.hpp
+ * @brief Defines LinearIncidentWave code and associated classes. 
+ */
+
 #include <Eigen/Dense>
 #include <vector>
 #include "IncidentWave.hpp"
@@ -22,18 +27,34 @@
 #define DEFAULT_N_PHASES 750
 #define MAX_FREQ .5 // Hz
 
-enum class WaveSpectrumType
+
+/**
+ * @brief Describes a wave-spectrum type
+ */
+enum class WaveSpectrumType 
 {
-  MonoChromatic,
-  Bretschneider,
-  PiersonMoskowitz,
-  Custom
+  MonoChromatic,  ///< Single frequency wave, specified by amplitude, period, and phase.
+  Bretschneider,  ///< Bretschneider spectrum, specified by significant wave height and peak period.
+  PiersonMoskowitz,  ///< PiersonMoskowitz spectrum, specified by significant wave height.
+  Custom  ///< Two-Dimensional Spectra, speciefied by total energy versus frequency, and directional spreading
 };
 
+/**
+ * @brief Describes the convention by which wave-direction is specified.
+ */
+enum class WaveDirectionConvention
+{
+  Meteorological,  ///< Wave direction specified as from a direction that is specified clockwise from North, looking down.
+  Cartessian       ///< Wave direction ispecified as towards a direction that is specified counterclockwise from East, looking down.
+};
+
+/**
+ * @brief Specifies the coordinate system in which wave-measurements are reported in. 
+ */
 enum class CoordSysType
 {
-  ENU,
-  NED 
+  ENU,  ///< East-North-Up.  x-axis points East, y-axis points North, z-axis points Up.  Wave-elevation above mean-water level is reported as positive.
+  NED   ///< North-East-Down.  x-axis points North, y-axis points East, z-axis points Down.  Wave-elevation above mean-water level is reported as negative.
 };
 
 /**
@@ -57,6 +78,7 @@ public:
   void SetToMonoChromatic(double A, double T, double phase, double beta);
   void SetDepth(double h);
   void SetCoordSysType(CoordSysType CS);
+  void SetWaveDirConvention(WaveDirectionConvention Conv);
   void SetToPiersonMoskowitzSpectrum(double Hs, double beta);
   void SetToPiersonMoskowitzSpectrum(double Hs, double beta, int n_phases);
   void SetToPiersonMoskowitzSpectrum(double Hs, double UnusedTp, double beta);
@@ -78,10 +100,10 @@ public:
 
   double eta(double x, double y, double t,
              double *deta_dx, double *deta_dy,
-             double *u_east, double *v_north, int n) const; // includes Eulerian surface velocities
+             double *u, double *v, int n) const; // includes Eulerian surface velocities
   double eta(double x, double y, double t,
              double *deta_dx, double *deta_dy,
-             double *u_east, double *v_north) const; // includes Eulerian surface velocities
+             double *u, double *v) const; // includes Eulerian surface velocities
 
   double etadot(double x, double y, double t, int n) const;
   double etadot(double x, double y, double t) const;
@@ -100,7 +122,7 @@ public:
   double m_depth{-1.0};
   int NumWaveComponents{0};
   CoordSysType m_CoordSys{CoordSysType::ENU};
-  //CoordSysType m_CoordSys{CoordSysType::NED};
+  WaveDirectionConvention m_WaveDirConv{WaveDirectionConvention::Cartessian};
   std::vector<WaveSpectrumType> m_SpectrumType;
   std::vector<Eigen::VectorXd> m_Spectrum;
   std::vector<Eigen::VectorXd> m_A;
@@ -114,6 +136,11 @@ public:
 private:
   double WaveNumber(double w);
   double ComputeDistanceFromOriginAlongWaveDir(double x, double y, int n) const;
+  double ConvertToCartessianDirection(double beta_0);
+
+public:
+
+
 };
 
 #endif // FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_

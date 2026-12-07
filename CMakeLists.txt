@@ -1,5 +1,8 @@
 cmake_minimum_required(VERSION 3.28)
-project(FreeSurfaceHydrodynamics VERSION 1.4.2 LANGUAGES CXX)
+project(FreeSurfaceHydrodynamics VERSION 1.5.0 LANGUAGES CXX)
+
+#Enable CTest
+enable_testing()
 
 configure_file(${PROJECT_SOURCE_DIR}/include/FreeSurfaceHydrodynamics/config.h.in
                ${PROJECT_BINARY_DIR}/include/FreeSurfaceHydrodynamics/config.h)
@@ -54,13 +57,14 @@ set(BOOST_USE_MULTITHREADED ON)
 set(BOOST_USE_STATIC_RUNTIME OFF)
 find_package(Boost 1.83.0 REQUIRED CONFIG COMPONENTS system iostreams filesystem)
 
+
 set(CMAKE_INSTALL_PREFIX  /opt/${PROJECT_NAME}/)
 include(GNUInstallDirs)
 
 set(LIB_SOURCE_FILES src/FS_Hydrodynamics.cpp src/LinearIncidentWave.cpp src/interp1d.cpp)
 
 add_library(${PROJECT_NAME} SHARED ${LIB_SOURCE_FILES})
-target_link_libraries(FreeSurfaceHydrodynamics PUBLIC Eigen3::Eigen Boost::system Boost::iostreams Boost::filesystem)
+target_link_libraries(FreeSurfaceHydrodynamics PUBLIC Eigen3::Eigen Boost::iostreams Boost::filesystem)
 
 target_include_directories(${PROJECT_NAME}
     PUBLIC
@@ -75,7 +79,26 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION 1)
 
-#option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" ON)
+option(BUILD_MATLAB_BINDINGS "Build MATLAB MEX bindings" OFF)
+
+if(BUILD_MATLAB_BINDINGS)
+    if(APPLE)
+      #Replace R2025a with your target MATLAB version
+      set(Matlab_ROOT_DIR "/Applications/MATLAB_R2025a.app" CACHE PATH "Path to MATLAB installation" FORCE)
+    endif()
+    find_package(Matlab REQUIRED COMPONENTS MX_LIBRARY MEX_COMPILER)
+
+    message(STATUS "Found MATLAB root: ${Matlab_ROOT_DIR}")
+
+file(COPY ${PROJECT_SOURCE_DIR}/matlab/LinearIncidentWave.m
+  DESTINATION ${CMAKE_CURRENT_BINARY_DIR})
+
+    matlab_add_mex(
+        NAME LinearIncidentWave_mex
+        SRC matlab/LinearIncidentWave_mex.cpp
+        LINK_TO ${PROJECT_NAME})
+endif()
+
 option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" OFF)
 if(BUILD_PYTHON_BINDINGS)
   find_package(Python REQUIRED COMPONENTS Interpreter Development)
@@ -96,6 +119,34 @@ if(BUILD_PYTHON_BINDINGS)
     )
   ENDIF()
 ENDIF()
+
+option(BUILD_DOCS "Enable MkDoxy documentation targets" OFF)
+
+if(BUILD_DOCS)
+    find_package(Doxygen REQUIRED)
+    find_program(MKDOCS_EXECUTABLE mkdocs)
+
+    if(MKDOCS_EXECUTABLE)
+        add_custom_target(docs ALL
+            COMMAND ${MKDOCS_EXECUTABLE} build
+                    --config-file ${CMAKE_SOURCE_DIR}/mkdocs.yml
+                    --site-dir ${CMAKE_BINARY_DIR}/site
+            WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+            COMMENT "Building documentation with MkDocs and MkDoxy"
+            VERBATIM
+        )
+
+        add_custom_target(docs_serve
+            COMMAND ${MKDOCS_EXECUTABLE} serve
+                    --config-file ${CMAKE_SOURCE_DIR}/mkdocs.yml
+            WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+            COMMENT "Serving MkDoxy documentation locally"
+            VERBATIM
+        )
+    else()
+        message(WARNING "mkdocs not found; documentation targets will not be available.")
+    endif()
+endif()
 
 if(CMAKE_CURRENT_SOURCE_DIR STREQUAL CMAKE_SOURCE_DIR)  # In Root, include targets for developers
   add_executable(IncidentWaveExample examples/IncidentWaveExample.cpp)
@@ -160,8 +211,9 @@ if(CMAKE_CURRENT_SOURCE_DIR STREQUAL CMAKE_SOURCE_DIR)  # In Root, include targe
 
   export(TARGETS ${PROJECT_NAME} FILE FreeSurfaceHydrodynamicsConfig.cmake)
 
-
   set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+
+  add_subdirectory(tests)
 
   include(Packing)
 endif()

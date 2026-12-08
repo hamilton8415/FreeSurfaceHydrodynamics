@@ -97,7 +97,7 @@ void LinearIncidentWave::SetToMonoChromatic(double A, double T, double phase, do
   m_Hs.push_back(2 * A);
   m_Tp.push_back(T);
   m_beta.push_back(beta);
-  Eigen::VectorXd tmp_array(1); // Create array and push a copy and put a copy in each relevant std::vector
+  Eigen::VectorXd tmp_array(1);  // Create array and push a copy and put a copy in each relevant std::vector
   m_omega.push_back(tmp_array);
   m_k.push_back(tmp_array);
   m_phases.push_back(tmp_array);
@@ -107,7 +107,7 @@ void LinearIncidentWave::SetToMonoChromatic(double A, double T, double phase, do
   m_omega[NumWaveComponents](0) = 2 * M_PI / T;
   m_k[NumWaveComponents](0) = WaveNumber(m_omega[NumWaveComponents](0));
   m_A[NumWaveComponents](0) = A;
-  NumWaveComponents++; // Adding a wave component
+  NumWaveComponents++;  // Adding a wave component
 }
 
 void LinearIncidentWave::SetToBretschneiderSpectrum(double Hs, double Tp, double beta)
@@ -129,6 +129,7 @@ void LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading(double Hs, 
     double D = std::pow(cos((beta - beta_0) / 2), 2 * spreading_factor) * std::tgamma(1.0 + spreading_factor) / (2 * sqrt(M_PI) * std::tgamma(0.5 + spreading_factor));
     SetToBretschneiderSpectrum(Hs * sqrt(D * d_beta), Tp, beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D*d_beta) introduces a factor of D into the Spectrum
   }
+  NumWaveComponents++;  // Adding a wave component
 }
 
 void LinearIncidentWave::SetToBretschneiderSpectrum(
@@ -429,7 +430,6 @@ double LinearIncidentWave::eta(double x, double y, double t,
       *v += u_along * cos(m_beta[n]);
     break;
   }
-
   return eta;
 }
 
@@ -453,7 +453,25 @@ double LinearIncidentWave::eta(double x, double y, double t,
   double u_sum = 0;
   double v_sum = 0;
 
-  for (int n = 0; n < NumWaveComponents; n++)
+  // zero out the variables passed in
+  if (deta_dx) *deta_dx = 0;
+  if (deta_dy) *deta_dy = 0;
+  if (u_east) *u_east = 0;
+  if (v_north) *v_north = 0;
+
+  // local copies for individual components
+  double deta_dx_n = 0;
+  double deta_dy_n = 0;
+  double u_east_n = 0;
+  double v_north_n = 0;
+
+  // init or null if input is null
+  double *loc_deta_dx = deta_dx ? &deta_dx_n : nullptr;
+  double *loc_deta_dy = deta_dy ? &deta_dy_n : nullptr;
+  double *loc_u_east = u_east ? &u_east_n : nullptr;
+  double *loc_v_north = v_north ? &v_north_n : nullptr;
+
+  for(int n = 0; n< NumWaveComponents; n++)
   {
     eta_sum += eta(x, y, t, deta_dx, deta_dy, u, v, n);
     if (deta_dx)

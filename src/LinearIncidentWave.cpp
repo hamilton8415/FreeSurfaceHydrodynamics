@@ -34,9 +34,6 @@ struct DispersionFunctor
   // Compute the residual vector fvec given x
   int operator()(const Eigen::VectorXd &x, Eigen::VectorXd &fvec) const
   {
-    // Example system:
-    // f1(x1, x2) = x1^2 + x2^2 - 2 = 0
-    // f2(x1, x2) = x1 - x2 = 0
     fvec(0) = x(0) * tanh(x(0) * h) - w * w / g;
     return 0;
   }
@@ -50,7 +47,7 @@ private:
 /// \brief Constructor, defaults to monotchromatic wave and default gravity and density
 LinearIncidentWave::LinearIncidentWave() : m_grav(9.81), m_rho(1025), m_depth(-1.0)
 {
-  std::srand(time(0));
+  std::srand(time(0)); // TODO:  Objects created within the same second have the same random phase patterns
 }
 
 /// \brief Constructor, sets seed and defaults to monotchromatic wave and default gravity and density
@@ -89,12 +86,12 @@ void LinearIncidentWave::SetWaveDirConvention(WaveDirectionConvention Conv)
 /// \brief Select single frequency wave
 void LinearIncidentWave::SetToMonoChromatic(double A, double T, double phase, double beta)
 {
-  beta = ConvertToCartessianDirection(beta);  //Adjust wave-direction depending on selected convention.
+  beta = ConvertToCartessianDirection(beta); // Adjust wave-direction depending on selected convention.
   m_SpectrumType.push_back(WaveSpectrumType::MonoChromatic);
   m_Hs.push_back(2 * A);
   m_Tp.push_back(T);
   m_beta.push_back(beta);
-  Eigen::VectorXd tmp_array(1);  // Create array and push a copy and put a copy in each relevant std::vector
+  Eigen::VectorXd tmp_array(1); // Create array and push a copy and put a copy in each relevant std::vector
   m_omega.push_back(tmp_array);
   m_k.push_back(tmp_array);
   m_phases.push_back(tmp_array);
@@ -104,7 +101,7 @@ void LinearIncidentWave::SetToMonoChromatic(double A, double T, double phase, do
   m_omega[NumWaveComponents](0) = 2 * M_PI / T;
   m_k[NumWaveComponents](0) = WaveNumber(m_omega[NumWaveComponents](0));
   m_A[NumWaveComponents](0) = A;
-  NumWaveComponents++;  // Adding a wave component
+  NumWaveComponents++; // Adding a wave component
 }
 
 /// \brief Select PM-Spectrum (default num of phases)
@@ -127,7 +124,6 @@ void LinearIncidentWave::SetToBretschneiderSpectrumWithCos2Spreading(double Hs, 
     double D = std::pow(cos((beta - beta_0) / 2), 2 * spreading_factor) * std::tgamma(1.0 + spreading_factor) / (2 * sqrt(M_PI) * std::tgamma(0.5 + spreading_factor));
     SetToBretschneiderSpectrum(Hs * sqrt(D * d_beta), Tp, beta, n_phases); // Spectrum energy scales as the square of Hs, so sqrt(D*d_beta) introduces a factor of D into the Spectrum
   }
-  NumWaveComponents++;  // Adding a wave component
 }
 
 /// \brief Select Bretschneider Spectrum (set num of phases)
@@ -135,7 +131,7 @@ void LinearIncidentWave::SetToBretschneiderSpectrum(
     double Hs, double Tp, double beta,
     int n_phases)
 {
-  beta = ConvertToCartessianDirection(beta);  //Adjust wave-direction depending on selected convention.
+  beta = ConvertToCartessianDirection(beta); // Adjust wave-direction depending on selected convention.
   m_SpectrumType.push_back(WaveSpectrumType::Bretschneider);
   m_Hs.push_back(Hs);
   m_Tp.push_back(Tp);
@@ -205,7 +201,7 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(double Hs, double beta)
 void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(
     double Hs, double beta, int n_phases)
 {
-  beta = ConvertToCartessianDirection(beta);  //Adjust wave-direction depending on selected convention.
+  beta = ConvertToCartessianDirection(beta); // Adjust wave-direction depending on selected convention.
   m_SpectrumType.push_back(WaveSpectrumType::PiersonMoskowitz);
   m_Hs.push_back(Hs);
   m_Tp.push_back(2 * M_PI * sqrt(Hs / m_grav) / 0.4019);
@@ -249,7 +245,7 @@ void LinearIncidentWave::SetToCustomSpectrum(std::vector<double> freq, std::vect
 /// freq[Hz], S[m^2/Hz]
 void LinearIncidentWave::SetToCustomSpectrum(std::vector<double> freq, std::vector<double> S, double beta, int n_phases)
 {
-  beta = ConvertToCartessianDirection(beta);  //Adjust wave-direction depending on selected convention.
+  beta = ConvertToCartessianDirection(beta);       // Adjust wave-direction depending on selected convention.
   simple_interp::Interp1d CustomSpectrum(freq, S); // Subsequent calculations are done in ang freq
 
   m_SpectrumType.push_back(WaveSpectrumType::Custom);
@@ -344,7 +340,7 @@ double LinearIncidentWave::ComputeDistanceFromOriginAlongWaveDir(double x, doubl
   {
   case CoordSysType::ENU:
     xx = x * cos(m_beta[n]) + y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
-                                                   //   xx = x * cos(m_beta[n]) + y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
+                                                  //   xx = x * cos(m_beta[n]) + y * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
     break;
   case CoordSysType::NED:
     xx = y * cos(m_beta[n]) + x * sin(m_beta[n]); // Distance From Origin, component in the direction the wave is traveling.
@@ -462,10 +458,14 @@ double LinearIncidentWave::eta(double x, double y, double t,
   double v_sum = 0;
 
   // zero out the variables passed in
-  if (deta_dx) *deta_dx = 0;
-  if (deta_dy) *deta_dy = 0;
-  if (u) *u = 0;
-  if (v) *v = 0;
+  if (deta_dx)
+    *deta_dx = 0;
+  if (deta_dy)
+    *deta_dy = 0;
+  if (u)
+    *u = 0;
+  if (v)
+    *v = 0;
 
   // local copies for individual components
   double deta_dx_n = 0;
@@ -479,7 +479,7 @@ double LinearIncidentWave::eta(double x, double y, double t,
   double *loc_u = u ? &u_n : nullptr;
   double *loc_v = v ? &v_n : nullptr;
 
-  for(int n = 0; n< NumWaveComponents; n++)
+  for (int n = 0; n < NumWaveComponents; n++)
   {
     eta_sum += eta(x, y, t, deta_dx, deta_dy, u, v, n);
     if (deta_dx)
@@ -517,24 +517,10 @@ double LinearIncidentWave::etadot(double x, double y, double t, int n) const
 {
   double etadot = 0;
 
-  if ((n < 0) || (n >= NumWaveComponents)) // Test to be sure wave component argument is valid, return zero otherwise
-    return etadot;
-
-  double xx = ComputeDistanceFromOriginAlongWaveDir(x, y, n);
-
-  for (int i = 0; i < m_A[n].size(); i++)
-  {
-    etadot += m_omega[n](i) * m_A[n](i) * sin(m_k[n](i) * xx - m_omega[n](i) * t + m_phases[n](i));
-  }
-
-  switch (m_CoordSys)
-  {
-  case CoordSysType::NED:
-    etadot = -etadot;
-  break;
-  }
-
-  return etadot;
+  double z = 0;
+  double vel_x, vel_y, vel_z;
+  vel(x,y,z,t,&vel_x,&vel_y,&vel_z);
+  return vel_z;
 }
 
 double LinearIncidentWave::etadot(double x, double y, double t) const
@@ -580,36 +566,43 @@ void LinearIncidentWave::vel(double x, double y, double z, double t, double *vel
   }
 
   double xx = ComputeDistanceFromOriginAlongWaveDir(x, y, n);
+  double zz = z;
+  double depth = m_depth;
+  if (m_CoordSys == CoordSysType::NED)
+  {
+    zz = -z;
+    depth = -m_depth;
+  }
 
   for (int i = 0; i < m_A[n].size(); i++)
   {
     double arg = m_k[n](i) * xx - m_omega[n](i) * t + m_phases[n](i);
     double sinarg = sin(arg);
     double cosarg = cos(arg);
-    if (m_depth < 0) // Infinite depth
+    if (m_depth <= 0) // Infinite depth
     {
-      v_z += m_omega[n](i) * m_A[n](i) * exp(m_k[n](i) * z) * sinarg;
-      v_along += m_omega[n](i) * m_A[n](i) * exp(m_k[n](i) * z) * cosarg;
+      v_z += m_omega[n](i) * m_A[n](i) * exp(m_k[n](i) * zz) * sinarg;
+      v_along += m_omega[n](i) * m_A[n](i) * exp(m_k[n](i) * zz) * cosarg;
     }
     else
     {
-      v_z += m_grav * m_A[n](i) * m_k[n](i) * (sinh(m_k[n](i) * (z + m_depth)) / cosh(m_k[n](i) * m_depth)) * sinarg / m_omega[n](i);
-      v_along += m_grav * m_A[n](i) * m_k[n](i) * (cosh(m_k[n](i) * (z + m_depth)) / cosh(m_k[n](i) * m_depth)) * cosarg / m_omega[n](i);
+      v_z += m_grav * m_A[n](i) * m_k[n](i) * (sinh(m_k[n](i) * (zz + m_depth)) / cosh(m_k[n](i) * m_depth)) * sinarg / m_omega[n](i);
+      v_along += m_grav * m_A[n](i) * m_k[n](i) * (cosh(m_k[n](i) * (zz + m_depth)) / cosh(m_k[n](i) * m_depth)) * cosarg / m_omega[n](i);
     }
   }
 
   switch (m_CoordSys)
   {
   case CoordSysType::ENU:
-     *vel_x = v_along * cos(m_beta[n]);
-     *vel_y = v_along * sin(m_beta[n]);
-     *vel_z = v_z;
+    *vel_x = v_along * cos(m_beta[n]);
+    *vel_y = v_along * sin(m_beta[n]);
+    *vel_z = v_z;
     break;
 
   case CoordSysType::NED:
-     *vel_x = v_along * sin(m_beta[n]);
-     *vel_y = v_along * cos(m_beta[n]);
-     *vel_z = -v_z;
+    *vel_x = v_along * sin(m_beta[n]);
+    *vel_y = v_along * cos(m_beta[n]);
+    *vel_z = -v_z;
     break;
   }
 
@@ -619,20 +612,20 @@ void LinearIncidentWave::vel(double x, double y, double z, double t, double *vel
 double LinearIncidentWave::WaveNumber(double w)
 {
   DispersionFunctor functor(w, m_depth, m_grav);
-  // HybridNonLinearSolver uses Powell's hybrid method
   Eigen::HybridNonLinearSolver<DispersionFunctor> solver(functor);
 
   Eigen::VectorXd k(1);
   k(0) = w * w / m_grav; // Infinite depth result, used as initial guess if needed
-  if (m_depth >= 0)
+  if (m_depth > 0)
   {
-    int status = solver.hybrd1(k); // Solve using hybrd1 (numerical differentiation)
-    // std::cout << "status = " << status << "  k = " << k(0) <<  "  sqrt(g*k*tanh(kh) = " << sqrt(m_grav*k(0)*tanh(k(0)*m_depth)) << std::endl;
+    int status = solver.solveNumericalDiff(k); // Solve using numerical differentiation and Newton's method
+    if (status != 1)
+      std::cout << "WARNING:  Numerical Solution for WaveNumber failed.  Status = " << status << std::endl;
   }
   return k(0);
 }
 
-double  LinearIncidentWave::ConvertToCartessianDirection(double beta_0)
+double LinearIncidentWave::ConvertToCartessianDirection(double beta_0)
 {
   double beta;
   switch (m_WaveDirConv)
@@ -641,9 +634,9 @@ double  LinearIncidentWave::ConvertToCartessianDirection(double beta_0)
     beta = beta_0;
     break;
   case WaveDirectionConvention::Meteorological:
-    beta =  3*M_PI/2 - beta_0;
-    while(beta < 0.0)
-      beta += 2*M_PI;
+    beta = 3 * M_PI / 2 - beta_0;
+    while (beta < 0.0)
+      beta += 2 * M_PI;
     break;
   }
   return beta;

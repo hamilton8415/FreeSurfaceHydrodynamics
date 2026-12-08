@@ -26,8 +26,6 @@ public:
     if (action == "New")
     {
 
-      // int initVal = (inputs.size() > 1) ? inputs[1][0] : 0.0;
-
       // Instantiate the C++ class on the heap
       switch (inputs.size())
       {
@@ -41,7 +39,7 @@ public:
       }
       case 2: // One additional argument
       {
-        unsigned int newVal = inputs[2][0];
+        unsigned int newVal = inputs[1][0];
         LinearIncidentWave *obj = new LinearIncidentWave(newVal);
         // Cast the pointer to a uint64 to pass safely to MATLAB
         matlab::data::TypedArray<uint64_t> handle = factory.createScalar<uint64_t>(reinterpret_cast<uint64_t>(obj));
@@ -65,7 +63,7 @@ public:
     else if (action == "SetDepth")
     {
       uint64_t handle = inputs[1][0];
-      unsigned int newVal = inputs[2][0];
+      double newVal = inputs[2][0];
 
       LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
       obj->SetDepth(newVal);

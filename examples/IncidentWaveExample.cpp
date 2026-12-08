@@ -89,7 +89,7 @@ int main(int argc, char **argv) {
       return 0;
       break;
       case 'q':
-        make_plots = false; 
+        make_plots = false;
       break;
     }
   }
@@ -126,8 +126,7 @@ switch (SpectrumType) {
     break;
 }
 
-
-std::cout << Inc << std::endl;
+  std::cout << Inc << std::endl;
 
   double k = pow(2 * M_PI / T, 2) / 9.81;
 
@@ -145,10 +144,10 @@ std::cout << Inc << std::endl;
 
   if(make_plots)
   {
-//double sum = std::accumulate(pts_eta.begin(), pts_eta.end(), 0.0);
-//double mean = sum / pts_eta.size();
-//double sq_sum = std::inner_product(pts_eta.begin(), pts_eta.end(), pts_eta.begin(), 0.0);
-  double stddev_w = 0; //std::sqrt(sq_sum / pts_eta.size() - mean * mean);
+    //double sum = std::accumulate(pts_eta.begin(), pts_eta.end(), 0.0);
+    //double mean = sum / pts_eta.size();
+    //double sq_sum = std::inner_product(pts_eta.begin(), pts_eta.end(), pts_eta.begin(), 0.0);
+    double stddev_w = 0; //std::sqrt(sq_sum / pts_eta.size() - mean * mean);
     for(int i = 1;i< Inc.m_omega.size();i++)
       stddev_w += (pts_w[i]-pts_w[i-1])*(pts_Sw[i]+pts_Sw[i-1])/2;
     stddev_w = sqrt(stddev_w);
@@ -161,7 +160,7 @@ std::cout << Inc << std::endl;
        << 4*stddev_w  << "'" << "\n";
     gp_w.send1d(boost::make_tuple(pts_w, pts_Sw));
 
-  double stddev_f = 0; //std::sqrt(sq_sum / pts_eta.size() - mean * mean);
+    double stddev_f = 0; //std::sqrt(sq_sum / pts_eta.size() - mean * mean);
     for(int i = 1;i< Inc.m_omega.size();i++)
       stddev_f += (pts_f[i]-pts_f[i-1])*(pts_Sf[i]+pts_Sf[i-1])/2;
     stddev_f = sqrt(stddev_f);
@@ -190,26 +189,26 @@ std::cout << Inc << std::endl;
 
     //for(int i = 0; i<pts_t.size();i++)
     //  std::cout <<  pts_t[i] << " " <<  pts_eta[i] << std::endl;
-       
-if(make_plots)
-{
-  double sum = std::accumulate(pts_eta.begin(), pts_eta.end(), 0.0);
-  double mean = sum / pts_eta.size();
 
-  double sq_sum = std::inner_product(pts_eta.begin(), pts_eta.end(), pts_eta.begin(), 0.0);
-  double stdev = std::sqrt(sq_sum / pts_eta.size() - mean * mean);
-    Gnuplot gp;
-    gp << "set term qt title  'Incident Wave Elevation at Origin'\n";
-    gp << "set grid\n";
-    gp << "set xlabel 'time (s)'\n";
-    gp << "set ylabel '(m)'\n";
-    gp << "plot '-' w l title 'eta, Hs = "
-       << 4*stdev  << "'"
-  //     << ",'-' w l title 'eta\\_true'"
-    << "\n";
-    gp.send1d(boost::make_tuple(pts_t, pts_eta));
-  //  gp.send1d(boost::make_tuple(pts_t, pts_eta_true));
-}
+    if(make_plots)
+    {
+      double sum = std::accumulate(pts_eta.begin(), pts_eta.end(), 0.0);
+      double mean = sum / pts_eta.size();
+
+      double sq_sum = std::inner_product(pts_eta.begin(), pts_eta.end(), pts_eta.begin(), 0.0);
+      double stdev = std::sqrt(sq_sum / pts_eta.size() - mean * mean);
+        Gnuplot gp;
+        gp << "set term qt title  'Incident Wave Elevation at Origin'\n";
+        gp << "set grid\n";
+        gp << "set xlabel 'time (s)'\n";
+        gp << "set ylabel '(m)'\n";
+        gp << "plot '-' w l title 'eta, Hs = "
+           << 4*stdev  << "'"
+      //     << ",'-' w l title 'eta\\_true'"
+        << "\n";
+        gp.send1d(boost::make_tuple(pts_t, pts_eta));
+      //  gp.send1d(boost::make_tuple(pts_t, pts_eta_true));
+    }
   }
 
   double dt = .05 * T;
@@ -249,11 +248,12 @@ if(make_plots)
     gp.send1d(boost::make_tuple(pts_x, pts_deta_dx));
     }
   }
+
   if(make_plots)
   {
-  std::cout << "Enter Ctrl-C to quit.  (Enter 'pkill gnuplot_qt' to clear "
-               "plots if necessary)"
-            << std::endl;
-  while (1);
+    std::cout << "Enter Ctrl-C to quit.  (Enter 'pkill gnuplot_qt' to clear "
+                 "plots if necessary)"
+              << std::endl;
+    while (1);
   }
 }

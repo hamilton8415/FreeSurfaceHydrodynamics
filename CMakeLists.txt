@@ -4,7 +4,6 @@ project(FreeSurfaceHydrodynamics VERSION 1.5.0 LANGUAGES CXX)
 #Enable CTest
 enable_testing()
 
-
 configure_file(${PROJECT_SOURCE_DIR}/include/FreeSurfaceHydrodynamics/config.h.in
                ${PROJECT_BINARY_DIR}/include/FreeSurfaceHydrodynamics/config.h)
 
@@ -80,7 +79,6 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
     VERSION ${PROJECT_VERSION}
     SOVERSION 1)
 
-
 option(BUILD_MATLAB_BINDINGS "Build MATLAB MEX bindings" OFF)
 
 if(BUILD_MATLAB_BINDINGS)
@@ -100,7 +98,6 @@ file(COPY ${PROJECT_SOURCE_DIR}/matlab/LinearIncidentWave.m
         SRC matlab/LinearIncidentWave_mex.cpp
         LINK_TO ${PROJECT_NAME})
 endif()
-
 
 option(BUILD_PYTHON_BINDINGS "build FreeSurfaceHydrodynamics (fshd) python module" OFF)
 if(BUILD_PYTHON_BINDINGS)
@@ -211,10 +208,8 @@ if(CMAKE_CURRENT_SOURCE_DIR STREQUAL CMAKE_SOURCE_DIR)  # In Root, include targe
   )
 
   install(FILES cmake/etc/ld.so.conf.d/${PROJECT_NAME}.conf DESTINATION /etc/ld.so.conf.d/)
-  
 
   export(TARGETS ${PROJECT_NAME} FILE FreeSurfaceHydrodynamicsConfig.cmake)
-
 
   set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 

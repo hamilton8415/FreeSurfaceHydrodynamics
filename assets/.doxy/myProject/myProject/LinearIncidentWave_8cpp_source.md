@@ -456,20 +456,20 @@ double LinearIncidentWave::eta(double x, double y, double t,
   // zero out the variables passed in
   if (deta_dx) *deta_dx = 0;
   if (deta_dy) *deta_dy = 0;
-  if (u_east) *u_east = 0;
-  if (v_north) *v_north = 0;
+  if (u) *u = 0;
+  if (v) *v = 0;
 
   // local copies for individual components
   double deta_dx_n = 0;
   double deta_dy_n = 0;
-  double u_east_n = 0;
-  double v_north_n = 0;
+  double u_n = 0;
+  double v_n = 0;
 
   // init or null if input is null
   double *loc_deta_dx = deta_dx ? &deta_dx_n : nullptr;
   double *loc_deta_dy = deta_dy ? &deta_dy_n : nullptr;
-  double *loc_u_east = u_east ? &u_east_n : nullptr;
-  double *loc_v_north = v_north ? &v_north_n : nullptr;
+  double *loc_u = u ? &u_n : nullptr;
+  double *loc_v = v ? &v_n : nullptr;
 
   for(int n = 0; n< NumWaveComponents; n++)
   {

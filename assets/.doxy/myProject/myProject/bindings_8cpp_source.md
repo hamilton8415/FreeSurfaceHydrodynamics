@@ -123,7 +123,7 @@ PYBIND11_MODULE(fshd, m) {
                 std::optional<int> n)
              {
                  double etadot = n ? self.etadot(x, y, t, *n)
-                                   : self.etadot(x, y, y);
+                                   : self.etadot(x, y, t);
                  return etadot;
              },
              py::arg("x"), py::arg("y"), py::arg("t"),

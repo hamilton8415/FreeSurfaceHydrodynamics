@@ -580,6 +580,7 @@
 <span class="cp">#ifndef FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_</span>
 <span class="cp">#define FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_</span>
 
+
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;Eigen/Dense&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">"IncidentWave.hpp"</span>
@@ -587,18 +588,25 @@
 <span class="cp">#define DEFAULT_N_PHASES 750</span>
 <span class="cp">#define MAX_FREQ .5 </span><span class="c1">// Hz</span>
 
-<span class="k">enum</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">WaveSpectrumType</span>
+
+<span class="k">enum</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">WaveSpectrumType</span><span class="w"> </span>
 <span class="p">{</span>
-<span class="w">  </span><span class="n">MonoChromatic</span><span class="p">,</span>
-<span class="w">  </span><span class="n">Bretschneider</span><span class="p">,</span>
-<span class="w">  </span><span class="n">PiersonMoskowitz</span><span class="p">,</span>
-<span class="w">  </span><span class="n">Custom</span>
+<span class="w">  </span><span class="n">MonoChromatic</span><span class="p">,</span><span class="w">  </span>
+<span class="w">  </span><span class="n">Bretschneider</span><span class="p">,</span><span class="w">  </span>
+<span class="w">  </span><span class="n">PiersonMoskowitz</span><span class="p">,</span><span class="w">  </span>
+<span class="w">  </span><span class="n">Custom</span><span class="w">  </span>
+<span class="p">};</span>
+
+<span class="k">enum</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">WaveDirectionConvention</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">Meteorological</span><span class="p">,</span><span class="w">  </span>
+<span class="w">  </span><span class="n">Cartessian</span><span class="w">       </span>
 <span class="p">};</span>
 
 <span class="k">enum</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">CoordSysType</span>
 <span class="p">{</span>
-<span class="w">  </span><span class="n">ENU</span><span class="p">,</span>
-<span class="w">  </span><span class="n">NED</span><span class="w"> </span>
+<span class="w">  </span><span class="n">ENU</span><span class="p">,</span><span class="w">  </span>
+<span class="w">  </span><span class="n">NED</span><span class="w">   </span>
 <span class="p">};</span>
 
 
@@ -611,6 +619,7 @@
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetToMonoChromatic</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">T</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">phase</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetDepth</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">h</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetCoordSysType</span><span class="p">(</span><span class="n">CoordSysType</span><span class="w"> </span><span class="n">CS</span><span class="p">);</span>
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetWaveDirConvention</span><span class="p">(</span><span class="n">WaveDirectionConvention</span><span class="w"> </span><span class="n">Conv</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetToPiersonMoskowitzSpectrum</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetToPiersonMoskowitzSpectrum</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n_phases</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">SetToPiersonMoskowitzSpectrum</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">Hs</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">UnusedTp</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">beta</span><span class="p">);</span>
@@ -632,10 +641,10 @@
 
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">eta</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
 <span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">deta_dx</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">deta_dy</span><span class="p">,</span>
-<span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">u_east</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">v_north</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span><span class="w"> </span><span class="c1">// includes Eulerian surface velocities</span>
+<span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">u</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">v</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span><span class="w"> </span><span class="c1">// includes Eulerian surface velocities</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">eta</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
 <span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">deta_dx</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">deta_dy</span><span class="p">,</span>
-<span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">u_east</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">v_north</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span><span class="w"> </span><span class="c1">// includes Eulerian surface velocities</span>
+<span class="w">             </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">u</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="n">v</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span><span class="w"> </span><span class="c1">// includes Eulerian surface velocities</span>
 
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">etadot</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">etadot</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
@@ -654,7 +663,7 @@
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="n">m_depth</span><span class="p">{</span><span class="mf">-1.0</span><span class="p">};</span>
 <span class="w">  </span><span class="kt">int</span><span class="w"> </span><span class="n">NumWaveComponents</span><span class="p">{</span><span class="mi">0</span><span class="p">};</span>
 <span class="w">  </span><span class="n">CoordSysType</span><span class="w"> </span><span class="n">m_CoordSys</span><span class="p">{</span><span class="n">CoordSysType</span><span class="o">::</span><span class="n">ENU</span><span class="p">};</span>
-<span class="w">  </span><span class="c1">//CoordSysType m_CoordSys{CoordSysType::NED};</span>
+<span class="w">  </span><span class="n">WaveDirectionConvention</span><span class="w"> </span><span class="n">m_WaveDirConv</span><span class="p">{</span><span class="n">WaveDirectionConvention</span><span class="o">::</span><span class="n">Cartessian</span><span class="p">};</span>
 <span class="w">  </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">WaveSpectrumType</span><span class="o">&gt;</span><span class="w"> </span><span class="n">m_SpectrumType</span><span class="p">;</span>
 <span class="w">  </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">m_Spectrum</span><span class="p">;</span>
 <span class="w">  </span><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="o">&gt;</span><span class="w"> </span><span class="n">m_A</span><span class="p">;</span>
@@ -668,6 +677,11 @@
 <span class="k">private</span><span class="o">:</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="n">WaveNumber</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">w</span><span class="p">);</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">ComputeDistanceFromOriginAlongWaveDir</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="nf">ConvertToCartessianDirection</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">beta_0</span><span class="p">);</span>
+
+<span class="k">public</span><span class="o">:</span>
+
+
 <span class="p">};</span>
 
 <span class="cp">#endif </span><span class="c1">// FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_</span>

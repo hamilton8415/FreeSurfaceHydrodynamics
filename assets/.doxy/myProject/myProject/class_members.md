@@ -22,6 +22,7 @@
 * **Compute\_cij** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
 * **c** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
 * **ComputeDistanceFromOriginAlongWaveDir** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **ConvertToCartessianDirection** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
 ## d
@@ -111,6 +112,7 @@
 * **m\_Spectrum** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_SpectrumType** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_Tp** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **m\_WaveDirConv** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_beta** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_depth** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_k** ([**LinearIncidentWave**](classLinearIncidentWave.md))
@@ -172,6 +174,7 @@
 * **SetToMonoChromatic** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **SetToPiersonMoskowitzSpectrum** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **SetToPiersonMoskowitzSpectrumWithCos2Spreading** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **SetWaveDirConvention** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
 ## t

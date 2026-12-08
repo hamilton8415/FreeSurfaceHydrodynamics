@@ -25,6 +25,7 @@
 #ifndef FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_
 #define FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_
 
+
 #include <Eigen/Dense>
 #include <vector>
 #include "IncidentWave.hpp"
@@ -32,18 +33,25 @@
 #define DEFAULT_N_PHASES 750
 #define MAX_FREQ .5 // Hz
 
-enum class WaveSpectrumType
+
+enum class WaveSpectrumType 
 {
-  MonoChromatic,
-  Bretschneider,
-  PiersonMoskowitz,
-  Custom
+  MonoChromatic,  
+  Bretschneider,  
+  PiersonMoskowitz,  
+  Custom  
+};
+
+enum class WaveDirectionConvention
+{
+  Meteorological,  
+  Cartessian       
 };
 
 enum class CoordSysType
 {
-  ENU,
-  NED 
+  ENU,  
+  NED   
 };
 
 
@@ -56,6 +64,7 @@ public:
   void SetToMonoChromatic(double A, double T, double phase, double beta);
   void SetDepth(double h);
   void SetCoordSysType(CoordSysType CS);
+  void SetWaveDirConvention(WaveDirectionConvention Conv);
   void SetToPiersonMoskowitzSpectrum(double Hs, double beta);
   void SetToPiersonMoskowitzSpectrum(double Hs, double beta, int n_phases);
   void SetToPiersonMoskowitzSpectrum(double Hs, double UnusedTp, double beta);
@@ -77,10 +86,10 @@ public:
 
   double eta(double x, double y, double t,
              double *deta_dx, double *deta_dy,
-             double *u_east, double *v_north, int n) const; // includes Eulerian surface velocities
+             double *u, double *v, int n) const; // includes Eulerian surface velocities
   double eta(double x, double y, double t,
              double *deta_dx, double *deta_dy,
-             double *u_east, double *v_north) const; // includes Eulerian surface velocities
+             double *u, double *v) const; // includes Eulerian surface velocities
 
   double etadot(double x, double y, double t, int n) const;
   double etadot(double x, double y, double t) const;
@@ -99,7 +108,7 @@ public:
   double m_depth{-1.0};
   int NumWaveComponents{0};
   CoordSysType m_CoordSys{CoordSysType::ENU};
-  //CoordSysType m_CoordSys{CoordSysType::NED};
+  WaveDirectionConvention m_WaveDirConv{WaveDirectionConvention::Cartessian};
   std::vector<WaveSpectrumType> m_SpectrumType;
   std::vector<Eigen::VectorXd> m_Spectrum;
   std::vector<Eigen::VectorXd> m_A;
@@ -113,6 +122,11 @@ public:
 private:
   double WaveNumber(double w);
   double ComputeDistanceFromOriginAlongWaveDir(double x, double y, int n) const;
+  double ConvertToCartessianDirection(double beta_0);
+
+public:
+
+
 };
 
 #endif // FREESURFACEHYDRODYNAMICS__LIB__LINEARINCIDENTWAVE_HPP_

@@ -71,6 +71,7 @@
 * **m\_Spectrum** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_SpectrumType** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_Tp** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **m\_WaveDirConv** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_beta** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_depth** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_k** ([**LinearIncidentWave**](classLinearIncidentWave.md))

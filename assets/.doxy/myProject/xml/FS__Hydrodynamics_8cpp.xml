@@ -36,7 +36,7 @@
       </node>
       <node id="13">
         <label>FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</label>
-        <link refid="LinearIncidentWave_8hpp_source"/>
+        <link refid="LinearIncidentWave_8hpp"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="7" relation="include">
@@ -219,7 +219,7 @@
 <codeline lineno="24"><highlight class="normal"></highlight></codeline>
 <codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/config.h&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/LinearIncidentWave.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="LinearIncidentWave_8hpp" kindref="compound">FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/interp1d.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/mlinterp.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="30"><highlight class="normal"></highlight></codeline>

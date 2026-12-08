@@ -43,11 +43,12 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 | ---: | :--- |
 |  int | [**NumWaveComponents**](#variable-numwavecomponents)   = `{0}`<br> |
 |  std::vector&lt; Eigen::VectorXd &gt; | [**m\_A**](#variable-m_a)  <br> |
-|  CoordSysType | [**m\_CoordSys**](#variable-m_coordsys)   = `{CoordSysType::ENU}`<br> |
+|  [**CoordSysType**](LinearIncidentWave_8hpp.md#enum-coordsystype) | [**m\_CoordSys**](#variable-m_coordsys)   = `{CoordSysType::ENU}`<br> |
 |  std::vector&lt; double &gt; | [**m\_Hs**](#variable-m_hs)  <br> |
 |  std::vector&lt; Eigen::VectorXd &gt; | [**m\_Spectrum**](#variable-m_spectrum)  <br> |
-|  std::vector&lt; WaveSpectrumType &gt; | [**m\_SpectrumType**](#variable-m_spectrumtype)  <br> |
+|  std::vector&lt; [**WaveSpectrumType**](LinearIncidentWave_8hpp.md#enum-wavespectrumtype) &gt; | [**m\_SpectrumType**](#variable-m_spectrumtype)  <br> |
 |  std::vector&lt; double &gt; | [**m\_Tp**](#variable-m_tp)  <br> |
+|  [**WaveDirectionConvention**](LinearIncidentWave_8hpp.md#enum-wavedirectionconvention) | [**m\_WaveDirConv**](#variable-m_wavedirconv)   = `{WaveDirectionConvention::Cartessian}`<br> |
 |  std::vector&lt; double &gt; | [**m\_beta**](#variable-m_beta)  <br> |
 |  double | [**m\_depth**](#variable-m_depth)   = `{-1.0}`<br> |
 |  double | [**m\_grav**](#variable-m_grav)   = `{9.81}`<br> |
@@ -96,7 +97,7 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 |  int | [**MajorVersionNumber**](#function-majorversionnumber) () <br>_Returns Major Version Number._  |
 |  int | [**MinorVersionNumber**](#function-minorversionnumber) () <br>_Returns Minor Version Number._  |
 |  int | [**PatchVersionNumber**](#function-patchversionnumber) () <br>_Returns Major Version Number._  |
-|  void | [**SetCoordSysType**](#function-setcoordsystype) (CoordSysType CS) <br>_Sets coordinate system type, ENU or NED._  |
+|  void | [**SetCoordSysType**](#function-setcoordsystype) ([**CoordSysType**](LinearIncidentWave_8hpp.md#enum-coordsystype) CS) <br>_Set output coordinate system type, ENU or NED._  |
 |  void | [**SetDepth**](#function-setdepth) (double h) <br>_Sets depth, negative values indicate infinite depth._  |
 |  void | [**SetSeed**](#function-setseed) (unsigned int seed) <br>_Sets seed to specified value._  |
 |  void | [**SetToBretschneiderSpectrum**](#function-settobretschneiderspectrum-12) (double Hs, double Tp, double beta) <br>_Select PM-Spectrum (default num of phases)._  |
@@ -112,13 +113,14 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 |  void | [**SetToPiersonMoskowitzSpectrum**](#function-settopiersonmoskowitzspectrum-44) (double Hs, double UnusedTp, double beta, int n\_phases) <br>_Select PM-Spectrum (set num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future]._  |
 |  void | [**SetToPiersonMoskowitzSpectrumWithCos2Spreading**](#function-settopiersonmoskowitzspectrumwithcos2spreading-12) (double Hs, double beta, int n\_phases, int spreading\_factor, int n\_sectors) <br> |
 |  void | [**SetToPiersonMoskowitzSpectrumWithCos2Spreading**](#function-settopiersonmoskowitzspectrumwithcos2spreading-22) (double Hs, double beta, int spreading\_factor, int n\_sectors) <br> |
+|  void | [**SetWaveDirConvention**](#function-setwavedirconvention) ([**WaveDirectionConvention**](LinearIncidentWave_8hpp.md#enum-wavedirectionconvention) Conv) <br>_Set Wave Direction Specificatoin Convention._  |
 |  std::string | [**Version**](#function-version) () <br>_Returns Version String._  |
 | virtual double | [**eta**](#function-eta-16) (double x, double y, double t, int n) const<br> |
 | virtual double | [**eta**](#function-eta-26) (double x, double y, double t) const<br> |
 |  double | [**eta**](#function-eta-36) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy, int n) const<br> |
 |  double | [**eta**](#function-eta-46) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy) const<br> |
-|  double | [**eta**](#function-eta-56) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy, double \* u\_east, double \* v\_north, int n) const<br> |
-|  double | [**eta**](#function-eta-66) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy, double \* u\_east, double \* v\_north) const<br> |
+|  double | [**eta**](#function-eta-56) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy, double \* u, double \* v, int n) const<br> |
+|  double | [**eta**](#function-eta-66) (double x, double y, double t, double \* deta\_dx, double \* deta\_dy, double \* u, double \* v) const<br> |
 |  double | [**etadot**](#function-etadot-12) (double x, double y, double t, int n) const<br> |
 |  double | [**etadot**](#function-etadot-22) (double x, double y, double t) const<br> |
 |  void | [**vel**](#function-vel-12) (double x, double y, double z, double t, double \* vel\_x, double \* vel\_y, double \* vel\_z, int n) const<br> |
@@ -301,6 +303,19 @@ std::vector<double> LinearIncidentWave::m_Tp;
 
 
 
+### variable m\_WaveDirConv 
+
+```C++
+WaveDirectionConvention LinearIncidentWave::m_WaveDirConv;
+```
+
+
+
+
+<hr>
+
+
+
 ### variable m\_beta 
 
 ```C++
@@ -468,7 +483,7 @@ int LinearIncidentWave::PatchVersionNumber ()
 
 ### function SetCoordSysType 
 
-_Sets coordinate system type, ENU or NED._ 
+_Set output coordinate system type, ENU or NED._ 
 ```C++
 void LinearIncidentWave::SetCoordSysType (
     CoordSysType CS
@@ -755,6 +770,22 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading (
 
 
 
+### function SetWaveDirConvention 
+
+_Set Wave Direction Specificatoin Convention._ 
+```C++
+void LinearIncidentWave::SetWaveDirConvention (
+    WaveDirectionConvention Conv
+) 
+```
+
+
+
+
+<hr>
+
+
+
 ### function Version 
 
 _Returns Version String._ 
@@ -856,8 +887,8 @@ double LinearIncidentWave::eta (
     double t,
     double * deta_dx,
     double * deta_dy,
-    double * u_east,
-    double * v_north,
+    double * u,
+    double * v,
     int n
 ) const
 ```
@@ -878,8 +909,8 @@ double LinearIncidentWave::eta (
     double t,
     double * deta_dx,
     double * deta_dy,
-    double * u_east,
-    double * v_north
+    double * u,
+    double * v
 ) const
 ```
 

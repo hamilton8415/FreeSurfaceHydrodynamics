@@ -19,7 +19,7 @@
       </node>
       <node id="3">
         <label>include/FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</label>
-        <link refid="LinearIncidentWave_8hpp_source"/>
+        <link refid="LinearIncidentWave_8hpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="classIncidentWave" prot="public">IncidentWave</innerclass>

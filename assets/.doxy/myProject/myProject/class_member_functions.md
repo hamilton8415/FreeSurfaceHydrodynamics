@@ -19,6 +19,7 @@
 * **ComplexAmplitude** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
 * **Compute\_cij** ([**FS\_HydroDynamics**](classFS__HydroDynamics.md))
 * **ComputeDistanceFromOriginAlongWaveDir** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **ConvertToCartessianDirection** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
 ## d
@@ -108,6 +109,7 @@
 * **SetToMonoChromatic** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **SetToPiersonMoskowitzSpectrum** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **SetToPiersonMoskowitzSpectrumWithCos2Spreading** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **SetWaveDirConvention** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
 ## u

@@ -685,6 +685,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#variable-m_wavedirconv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        variable m_WaveDirConv
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#variable-m_beta" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1010,6 +1021,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#function-setwavedirconvention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function SetWaveDirConvention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#function-version" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1205,7 +1227,7 @@
 <td style="text-align: left;"><a href="#variable-m_a"><strong>m_A</strong></a>  <br></td>
 </tr>
 <tr>
-<td style="text-align: right;">CoordSysType</td>
+<td style="text-align: right;"><a href="../LinearIncidentWave_8hpp/#enum-coordsystype"><strong>CoordSysType</strong></a></td>
 <td style="text-align: left;"><a href="#variable-m_coordsys"><strong>m_CoordSys</strong></a>   = <code>{CoordSysType::ENU}</code><br></td>
 </tr>
 <tr>
@@ -1217,12 +1239,16 @@
 <td style="text-align: left;"><a href="#variable-m_spectrum"><strong>m_Spectrum</strong></a>  <br></td>
 </tr>
 <tr>
-<td style="text-align: right;">std::vector&lt; WaveSpectrumType &gt;</td>
+<td style="text-align: right;">std::vector&lt; <a href="../LinearIncidentWave_8hpp/#enum-wavespectrumtype"><strong>WaveSpectrumType</strong></a> &gt;</td>
 <td style="text-align: left;"><a href="#variable-m_spectrumtype"><strong>m_SpectrumType</strong></a>  <br></td>
 </tr>
 <tr>
 <td style="text-align: right;">std::vector&lt; double &gt;</td>
 <td style="text-align: left;"><a href="#variable-m_tp"><strong>m_Tp</strong></a>  <br></td>
+</tr>
+<tr>
+<td style="text-align: right;"><a href="../LinearIncidentWave_8hpp/#enum-wavedirectionconvention"><strong>WaveDirectionConvention</strong></a></td>
+<td style="text-align: left;"><a href="#variable-m_wavedirconv"><strong>m_WaveDirConv</strong></a>   = <code>{WaveDirectionConvention::Cartessian}</code><br></td>
 </tr>
 <tr>
 <td style="text-align: right;">std::vector&lt; double &gt;</td>
@@ -1285,7 +1311,7 @@
 </tr>
 <tr>
 <td style="text-align: right;">void</td>
-<td style="text-align: left;"><a href="#function-setcoordsystype"><strong>SetCoordSysType</strong></a> (CoordSysType CS) <br><em>Sets coordinate system type, ENU or NED.</em></td>
+<td style="text-align: left;"><a href="#function-setcoordsystype"><strong>SetCoordSysType</strong></a> (<a href="../LinearIncidentWave_8hpp/#enum-coordsystype"><strong>CoordSysType</strong></a> CS) <br><em>Set output coordinate system type, ENU or NED.</em></td>
 </tr>
 <tr>
 <td style="text-align: right;">void</td>
@@ -1348,6 +1374,10 @@
 <td style="text-align: left;"><a href="#function-settopiersonmoskowitzspectrumwithcos2spreading-22"><strong>SetToPiersonMoskowitzSpectrumWithCos2Spreading</strong></a> (double Hs, double beta, int spreading_factor, int n_sectors) <br></td>
 </tr>
 <tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-setwavedirconvention"><strong>SetWaveDirConvention</strong></a> (<a href="../LinearIncidentWave_8hpp/#enum-wavedirectionconvention"><strong>WaveDirectionConvention</strong></a> Conv) <br><em>Set Wave Direction Specificatoin Convention.</em></td>
+</tr>
+<tr>
 <td style="text-align: right;">std::string</td>
 <td style="text-align: left;"><a href="#function-version"><strong>Version</strong></a> () <br><em>Returns Version String.</em></td>
 </tr>
@@ -1369,11 +1399,11 @@
 </tr>
 <tr>
 <td style="text-align: right;">double</td>
-<td style="text-align: left;"><a href="#function-eta-56"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u_east, double * v_north, int n) const<br></td>
+<td style="text-align: left;"><a href="#function-eta-56"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u, double * v, int n) const<br></td>
 </tr>
 <tr>
 <td style="text-align: right;">double</td>
-<td style="text-align: left;"><a href="#function-eta-66"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u_east, double * v_north) const<br></td>
+<td style="text-align: left;"><a href="#function-eta-66"><strong>eta</strong></a> (double x, double y, double t, double * deta_dx, double * deta_dy, double * u, double * v) const<br></td>
 </tr>
 <tr>
 <td style="text-align: right;">double</td>
@@ -1457,6 +1487,11 @@
 </code></pre></div>
 <hr>
 
+<h3 id="variable-m_wavedirconv">variable m_WaveDirConv<a class="headerlink" href="#variable-m_wavedirconv" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">WaveDirectionConvention</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_WaveDirConv</span><span class="p">;</span>
+</code></pre></div>
+<hr>
+
 <h3 id="variable-m_beta">variable m_beta<a class="headerlink" href="#variable-m_beta" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">double</span><span class="o">&gt;</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">m_beta</span><span class="p">;</span>
 </code></pre></div>
@@ -1525,7 +1560,7 @@
 <hr>
 
 <h3 id="function-setcoordsystype">function SetCoordSysType<a class="headerlink" href="#function-setcoordsystype" title="Permanent link">&para;</a></h3>
-<p><em>Sets coordinate system type, ENU or NED.</em> 
+<p><em>Set output coordinate system type, ENU or NED.</em> 
 <div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetCoordSysType</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="n">CoordSysType</span><span class="w"> </span><span class="n">CS</span>
 <span class="p">)</span><span class="w"> </span>
@@ -1685,6 +1720,14 @@
 </code></pre></div>
 <hr>
 
+<h3 id="function-setwavedirconvention">function SetWaveDirConvention<a class="headerlink" href="#function-setwavedirconvention" title="Permanent link">&para;</a></h3>
+<p><em>Set Wave Direction Specificatoin Convention.</em> 
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetWaveDirConvention</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">WaveDirectionConvention</span><span class="w"> </span><span class="n">Conv</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div></p>
+<hr>
+
 <h3 id="function-version">function Version<a class="headerlink" href="#function-version" title="Permanent link">&para;</a></h3>
 <p><em>Returns Version String.</em> 
 <div class="highlight"><pre><span></span><code><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">Version</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
@@ -1742,8 +1785,8 @@
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span><span class="p">,</span>
-<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u_east</span><span class="p">,</span>
-<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v_north</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
 <span class="p">)</span><span class="w"> </span><span class="k">const</span>
 </code></pre></div>
@@ -1756,8 +1799,8 @@
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dx</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">deta_dy</span><span class="p">,</span>
-<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u_east</span><span class="p">,</span>
-<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v_north</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">u</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v</span>
 <span class="p">)</span><span class="w"> </span><span class="k">const</span>
 </code></pre></div>
 <hr>

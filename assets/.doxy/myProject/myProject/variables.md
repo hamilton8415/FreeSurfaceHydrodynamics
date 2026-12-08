@@ -15,6 +15,7 @@
 
 ## w
 
+* **WaveDirectionConvention** ([**LinearIncidentWave.hpp**](LinearIncidentWave_8hpp.md))
 * **WaveSpectrumType** ([**LinearIncidentWave.hpp**](LinearIncidentWave_8hpp.md))
 
 

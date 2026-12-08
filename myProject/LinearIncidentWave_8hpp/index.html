@@ -608,6 +608,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#enum-wavedirectionconvention" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        enum WaveDirectionConvention
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#enum-wavespectrumtype" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -682,6 +693,7 @@
 <h1 id="file-linearincidentwavehpp">File LinearIncidentWave.hpp<a class="headerlink" href="#file-linearincidentwavehpp" title="Permanent link">&para;</a></h1>
 <p><a href="../files/"><strong>FileList</strong></a> <strong>&gt;</strong> <a href="../dir_122706b2fe752b87fde9d63254d1af08/"><strong>FreeSurfaceHydrodynamics</strong></a> <strong>&gt;</strong> <a href="./"><strong>LinearIncidentWave.hpp</strong></a></p>
 <p><a href="../LinearIncidentWave_8hpp_source/">Go to the source code of this file</a></p>
+<p><em>Defines</em> <a href="../classLinearIncidentWave/"><em><strong>LinearIncidentWave</strong></em></a> <em>code and associated classes.</em></p>
 <ul>
 <li><code>#include &lt;Eigen/Dense&gt;</code></li>
 <li><code>#include &lt;vector&gt;</code></li>
@@ -713,11 +725,15 @@
 <tbody>
 <tr>
 <td style="text-align: right;">enum</td>
-<td style="text-align: left;"><a href="#enum-coordsystype"><strong>CoordSysType</strong></a>  <br></td>
+<td style="text-align: left;"><a href="#enum-coordsystype"><strong>CoordSysType</strong></a>  <br><em>Specifies the coordinate system in which wave-measurements are reported in.</em></td>
 </tr>
 <tr>
 <td style="text-align: right;">enum</td>
-<td style="text-align: left;"><a href="#enum-wavespectrumtype"><strong>WaveSpectrumType</strong></a>  <br></td>
+<td style="text-align: left;"><a href="#enum-wavedirectionconvention"><strong>WaveDirectionConvention</strong></a>  <br><em>Describes the convention by which wave-direction is specified.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">enum</td>
+<td style="text-align: left;"><a href="#enum-wavespectrumtype"><strong>WaveSpectrumType</strong></a>  <br><em>Describes a wave-spectrum type.</em></td>
 </tr>
 </tbody>
 </table>
@@ -742,21 +758,32 @@
 </table>
 <h2 id="public-types-documentation">Public Types Documentation<a class="headerlink" href="#public-types-documentation" title="Permanent link">&para;</a></h2>
 <h3 id="enum-coordsystype">enum CoordSysType<a class="headerlink" href="#enum-coordsystype" title="Permanent link">&para;</a></h3>
+<p><em>Specifies the coordinate system in which wave-measurements are reported in.</em> 
 <div class="highlight"><pre><span></span><code><span class="k">enum</span><span class="w"> </span><span class="nc">CoordSysType</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="n">ENU</span><span class="p">,</span>
 <span class="w">    </span><span class="n">NED</span>
 <span class="p">};</span>
-</code></pre></div>
+</code></pre></div></p>
+<hr>
+
+<h3 id="enum-wavedirectionconvention">enum WaveDirectionConvention<a class="headerlink" href="#enum-wavedirectionconvention" title="Permanent link">&para;</a></h3>
+<p><em>Describes the convention by which wave-direction is specified.</em> 
+<div class="highlight"><pre><span></span><code><span class="k">enum</span><span class="w"> </span><span class="nc">WaveDirectionConvention</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">Meteorological</span><span class="p">,</span>
+<span class="w">    </span><span class="n">Cartessian</span>
+<span class="p">};</span>
+</code></pre></div></p>
 <hr>
 
 <h3 id="enum-wavespectrumtype">enum WaveSpectrumType<a class="headerlink" href="#enum-wavespectrumtype" title="Permanent link">&para;</a></h3>
+<p><em>Describes a wave-spectrum type.</em> 
 <div class="highlight"><pre><span></span><code><span class="k">enum</span><span class="w"> </span><span class="nc">WaveSpectrumType</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="n">MonoChromatic</span><span class="p">,</span>
 <span class="w">    </span><span class="n">Bretschneider</span><span class="p">,</span>
 <span class="w">    </span><span class="n">PiersonMoskowitz</span><span class="p">,</span>
 <span class="w">    </span><span class="n">Custom</span>
 <span class="p">};</span>
-</code></pre></div>
+</code></pre></div></p>
 <hr>
 <h2 id="macro-definition-documentation">Macro Definition Documentation<a class="headerlink" href="#macro-definition-documentation" title="Permanent link">&para;</a></h2>
 <h3 id="define-default_n_phases">define DEFAULT_N_PHASES<a class="headerlink" href="#define-default_n_phases" title="Permanent link">&para;</a></h3>

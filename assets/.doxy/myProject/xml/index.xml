@@ -126,6 +126,7 @@
     <member refid="classLinearIncidentWave_1ac09b5c68294963e7b6f084a288d5755f" kind="variable"><name>m_depth</name></member>
     <member refid="classLinearIncidentWave_1a1650a8642cae15759281229bd9a91006" kind="variable"><name>NumWaveComponents</name></member>
     <member refid="classLinearIncidentWave_1a8f3279e28034a1cb2812cf8fe1fd49bb" kind="variable"><name>m_CoordSys</name></member>
+    <member refid="classLinearIncidentWave_1af37904b928f53fc5bbbcc18fc7518e1c" kind="variable"><name>m_WaveDirConv</name></member>
     <member refid="classLinearIncidentWave_1ad7fb1903057c383d7decfd3197c6acaa" kind="variable"><name>m_SpectrumType</name></member>
     <member refid="classLinearIncidentWave_1acec721e5285259602bbfa304fad43bc3" kind="variable"><name>m_Spectrum</name></member>
     <member refid="classLinearIncidentWave_1a62bf754bb2519146dbecf984269853fa" kind="variable"><name>m_A</name></member>
@@ -141,6 +142,7 @@
     <member refid="classLinearIncidentWave_1afc96485352777032608375a2bce1445f" kind="function"><name>SetToMonoChromatic</name></member>
     <member refid="classLinearIncidentWave_1a39db8b37b08e8c2adf606f273d5868bf" kind="function"><name>SetDepth</name></member>
     <member refid="classLinearIncidentWave_1ad3292086775e15f38e70ed243cb20d23" kind="function"><name>SetCoordSysType</name></member>
+    <member refid="classLinearIncidentWave_1a651b6d51c889b2656b1fcd6c1d7f3478" kind="function"><name>SetWaveDirConvention</name></member>
     <member refid="classLinearIncidentWave_1add0bb1925bfb46ce7385fcd151838d73" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
     <member refid="classLinearIncidentWave_1ae583dde3e40c40b9c319baefa8202db5" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
     <member refid="classLinearIncidentWave_1a994686d23dcffa3d1b42f444e71c3f44" kind="function"><name>SetToPiersonMoskowitzSpectrum</name></member>
@@ -157,8 +159,8 @@
     <member refid="classLinearIncidentWave_1a059f203a3d69d95a552ddf0edec3a11a" kind="function"><name>eta</name></member>
     <member refid="classLinearIncidentWave_1a74c36819244bdef1a3917b223994352f" kind="function"><name>eta</name></member>
     <member refid="classLinearIncidentWave_1a09ac48bd6ae8be435f0db1e9b70fa7b0" kind="function"><name>eta</name></member>
-    <member refid="classLinearIncidentWave_1a7068231e7bebe5cf95d3d240470f8f1d" kind="function"><name>eta</name></member>
-    <member refid="classLinearIncidentWave_1a84b324f5e988b2df100ca992730bb4fc" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1ad6dbb7aaedc7ecfe619d6aa21c1079e8" kind="function"><name>eta</name></member>
+    <member refid="classLinearIncidentWave_1a45dbee74575ea587b3ca8ea83b74c0e0" kind="function"><name>eta</name></member>
     <member refid="classLinearIncidentWave_1a8b4393f8cf2eb829a063b667e5dbc5b4" kind="function"><name>etadot</name></member>
     <member refid="classLinearIncidentWave_1a397903dab3438d89a36e37fcc3c11fde" kind="function"><name>etadot</name></member>
     <member refid="classLinearIncidentWave_1a86836ab7eb1bb7cf94b4eb61dd8703fe" kind="function"><name>vel</name></member>
@@ -170,6 +172,7 @@
     <member refid="classLinearIncidentWave_1aca2f8baf50f68113d26cfe27f747d56d" kind="friend"><name>operator&lt;&lt;</name></member>
     <member refid="classLinearIncidentWave_1aae17b8cbb895b6812f19a81bedfa4e09" kind="function"><name>WaveNumber</name></member>
     <member refid="classLinearIncidentWave_1acef0543a93f7e31b87d6ead17331fe6c" kind="function"><name>ComputeDistanceFromOriginAlongWaveDir</name></member>
+    <member refid="classLinearIncidentWave_1aae7955004dc1af8883649995faa94569" kind="function"><name>ConvertToCartessianDirection</name></member>
   </compound>
   <compound refid="structmlinterp_1_1natord" kind="struct"><name>mlinterp::natord</name>
     <member refid="structmlinterp_1_1natord_1a86ce43545d35aaf2c5cb2fccd60cc3a7" kind="function"><name>mux</name></member>
@@ -199,6 +202,9 @@
     <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a8ce4f1adf400259ca76ab9f0dc943807" kind="enumvalue"><name>Bretschneider</name></member>
     <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62abe44565995a080b680fa3fbaac72519d" kind="enumvalue"><name>PiersonMoskowitz</name></member>
     <member refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a90589c47f06eb971d548591f23c285af" kind="enumvalue"><name>Custom</name></member>
+    <member refid="LinearIncidentWave_8hpp_1ab085b3c8537fd2ffd867d02e7db53884" kind="enum"><name>WaveDirectionConvention</name></member>
+    <member refid="LinearIncidentWave_8hpp_1ab085b3c8537fd2ffd867d02e7db53884a6dcdeb4a91d4e52859a45ab5d291b7e5" kind="enumvalue"><name>Meteorological</name></member>
+    <member refid="LinearIncidentWave_8hpp_1ab085b3c8537fd2ffd867d02e7db53884a6b36c3feb79c4c26f1933e27d647bced" kind="enumvalue"><name>Cartessian</name></member>
     <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100af" kind="enum"><name>CoordSysType</name></member>
     <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100afa392b810f865591aa5ec210e849ae769f" kind="enumvalue"><name>ENU</name></member>
     <member refid="LinearIncidentWave_8hpp_1a3baadbef6a282df6b53a9046f96100afacd3459b28418fa8fa75ffaba4f3e7c74" kind="enumvalue"><name>NED</name></member>

@@ -8,7 +8,7 @@ Here is a list of all files with brief descriptions:
     * **dir** [**FreeSurfaceHydrodynamics**](dir_122706b2fe752b87fde9d63254d1af08.md)     
         * **file** [**FS\_Hydrodynamics.hpp**](FS__Hydrodynamics_8hpp.md)     
         * **file** [**IncidentWave.hpp**](IncidentWave_8hpp.md)     
-        * **file** [**LinearIncidentWave.hpp**](LinearIncidentWave_8hpp.md)     
+        * **file** [**LinearIncidentWave.hpp**](LinearIncidentWave_8hpp.md) _Defines_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _code and associated classes._    
         * **file** [**interp1d.hpp**](interp1d_8hpp.md)     
         * **file** [**mlinterp.hpp**](mlinterp_8hpp.md)     
 * **dir** [**src**](dir_68267d1309a1af8e8297ef4c3efbcdba.md)     

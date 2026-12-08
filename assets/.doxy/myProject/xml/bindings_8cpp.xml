@@ -30,7 +30,7 @@
       </node>
       <node id="13">
         <label>FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</label>
-        <link refid="LinearIncidentWave_8hpp_source"/>
+        <link refid="LinearIncidentWave_8hpp"/>
         <childnode refid="8" relation="include">
         </childnode>
         <childnode refid="9" relation="include">
@@ -119,7 +119,7 @@
 <codeline lineno="7"><highlight class="normal"></highlight></codeline>
 <codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/config.h&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;FreeSurfaceHydrodynamics/LinearIncidentWave.hpp&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="LinearIncidentWave_8hpp" kindref="compound">FreeSurfaceHydrodynamics/LinearIncidentWave.hpp</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="11"><highlight class="normal"></highlight></codeline>
 <codeline lineno="12"><highlight class="normal"></highlight></codeline>
 <codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">py<sp/>=<sp/>pybind11;</highlight></codeline>
@@ -129,10 +129,10 @@
 <codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>m.attr(</highlight><highlight class="stringliteral">&quot;version&quot;</highlight><highlight class="normal">)<sp/>=<sp/>PROJECT_VER;</highlight></codeline>
 <codeline lineno="18"><highlight class="normal"></highlight></codeline>
 <codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>py::enum_&lt;WaveSpectrumType&gt;(m,<sp/></highlight><highlight class="stringliteral">&quot;WaveSpectrumType&quot;</highlight><highlight class="normal">)</highlight></codeline>
-<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;MonoChromatic&quot;</highlight><highlight class="normal">,<sp/>WaveSpectrumType::MonoChromatic)</highlight></codeline>
-<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;Bretschneider&quot;</highlight><highlight class="normal">,<sp/>WaveSpectrumType::Bretschneider)</highlight></codeline>
-<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;PiersonMoskowitz&quot;</highlight><highlight class="normal">,<sp/>WaveSpectrumType::PiersonMoskowitz)</highlight></codeline>
-<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;Custom&quot;</highlight><highlight class="normal">,<sp/>WaveSpectrumType::Custom)</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;MonoChromatic&quot;</highlight><highlight class="normal">,<sp/><ref refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62ab4775d8c42b8bfeda5bb5680e76b9443" kindref="member">WaveSpectrumType::MonoChromatic</ref>)</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;Bretschneider&quot;</highlight><highlight class="normal">,<sp/><ref refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a8ce4f1adf400259ca76ab9f0dc943807" kindref="member">WaveSpectrumType::Bretschneider</ref>)</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;PiersonMoskowitz&quot;</highlight><highlight class="normal">,<sp/><ref refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62abe44565995a080b680fa3fbaac72519d" kindref="member">WaveSpectrumType::PiersonMoskowitz</ref>)</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.value(</highlight><highlight class="stringliteral">&quot;Custom&quot;</highlight><highlight class="normal">,<sp/><ref refid="LinearIncidentWave_8hpp_1a22b0284cd7a82d78adf14fcd1db2fd62a90589c47f06eb971d548591f23c285af" kindref="member">WaveSpectrumType::Custom</ref>)</highlight></codeline>
 <codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.export_values();</highlight></codeline>
 <codeline lineno="25"><highlight class="normal"></highlight></codeline>
 <codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>IncidentWave<sp/>Base*/</highlight><highlight class="normal"></highlight></codeline>

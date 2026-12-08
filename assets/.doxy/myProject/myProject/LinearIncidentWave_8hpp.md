@@ -8,7 +8,7 @@
 
 [Go to the source code of this file](LinearIncidentWave_8hpp_source.md)
 
-
+_Defines_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _code and associated classes._
 
 * `#include <Eigen/Dense>`
 * `#include <vector>`
@@ -39,8 +39,9 @@
 
 | Type | Name |
 | ---: | :--- |
-| enum  | [**CoordSysType**](#enum-coordsystype)  <br> |
-| enum  | [**WaveSpectrumType**](#enum-wavespectrumtype)  <br> |
+| enum  | [**CoordSysType**](#enum-coordsystype)  <br>_Specifies the coordinate system in which wave-measurements are reported in._  |
+| enum  | [**WaveDirectionConvention**](#enum-wavedirectionconvention)  <br>_Describes the convention by which wave-direction is specified._  |
+| enum  | [**WaveSpectrumType**](#enum-wavespectrumtype)  <br>_Describes a wave-spectrum type._  |
 
 
 
@@ -102,6 +103,7 @@
 
 ### enum CoordSysType 
 
+_Specifies the coordinate system in which wave-measurements are reported in._ 
 ```C++
 enum CoordSysType {
     ENU,
@@ -116,8 +118,26 @@ enum CoordSysType {
 
 
 
+### enum WaveDirectionConvention 
+
+_Describes the convention by which wave-direction is specified._ 
+```C++
+enum WaveDirectionConvention {
+    Meteorological,
+    Cartessian
+};
+```
+
+
+
+
+<hr>
+
+
+
 ### enum WaveSpectrumType 
 
+_Describes a wave-spectrum type._ 
 ```C++
 enum WaveSpectrumType {
     MonoChromatic,

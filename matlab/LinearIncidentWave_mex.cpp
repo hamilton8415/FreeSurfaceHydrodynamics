@@ -1,7 +1,53 @@
 #include <iostream>
+#include <sstream>
 #include "mex.hpp"
 #include "mexAdapter.hpp"
 #include "FreeSurfaceHydrodynamics/LinearIncidentWave.hpp"
+
+static std::string toUpper(std::string s)
+{
+  std::transform(s.begin(), s.end(), s.begin(),
+                 [](unsigned char c)
+                 { return static_cast<char>(std::toupper(c)); });
+  return s;
+}
+
+// Raise a MATLAB error (does not return).
+static void throwError(const std::shared_ptr<matlab::engine::MATLABEngine> &matlabPtr,
+                       matlab::data::ArrayFactory &factory, const std::string &msg)
+{
+  matlabPtr->feval(u"error", 0,
+                   std::vector<matlab::data::Array>({factory.createScalar("LinearIncidentWave: " + msg)}));
+}
+
+static void issueWarning(const std::shared_ptr<matlab::engine::MATLABEngine> &matlabPtr,
+                         matlab::data::ArrayFactory &factory, const std::string &msg)
+{
+  matlabPtr->feval(u"warning", 0,
+                   std::vector<matlab::data::Array>({factory.createScalar("LinearIncidentWave: " + msg)}));
+}
+
+// Convert a std::vector<Eigen::VectorXd> member (one vector per wave component)
+// into a 1xN MATLAB cell array of column vectors.
+static matlab::data::CellArray toCellArray(matlab::data::ArrayFactory &factory,
+                                           const std::vector<Eigen::VectorXd> &vecs)
+{
+  matlab::data::CellArray cell = factory.createCellArray({1, vecs.size()});
+  for (size_t i = 0; i < vecs.size(); i++)
+  {
+    const Eigen::VectorXd &v = vecs[i];
+    cell[0][i] = factory.createArray<double>({static_cast<size_t>(v.size()), 1},
+                                             v.data(), v.data() + v.size());
+  }
+  return cell;
+}
+
+// Convert a std::vector<double> (one value per wave component) into a 1xN MATLAB row vector.
+static matlab::data::TypedArray<double> toRowVector(matlab::data::ArrayFactory &factory,
+                                                    const std::vector<double> &v)
+{
+  return factory.createArray<double>({1, v.size()}, v.data(), v.data() + v.size());
+}
 
 class MexFunction : public matlab::mex::Function
 {
@@ -67,6 +113,51 @@ public:
 
       LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
       obj->SetDepth(newVal);
+    }
+
+    // ----------------- SetCoordSysType(CoordSysType CS) -----------------
+    // MATLAB usage: LinearIncidentWave_mex('SetCoordSysType', handle, 'ENU' | 'NED')
+    else if (action == "SetCoordSysType")
+    {
+      if (inputs.size() != 3 || inputs[2].getType() != matlab::data::ArrayType::CHAR)
+        throwError(matlabPtr, factory, "SetCoordSysType: expected a char argument, 'ENU' or 'NED'.");
+
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      std::string cs = toUpper(matlab::data::CharArray(inputs[2]).toAscii());
+
+      if (cs == "ENU")
+        obj->SetCoordSysType(CoordSysType::ENU);
+      else if (cs == "NED")
+        obj->SetCoordSysType(CoordSysType::NED);
+      else
+        throwError(matlabPtr, factory, "SetCoordSysType: unknown coordinate system '" + cs + "'. Use 'ENU' or 'NED'.");
+    }
+
+    // ----------------- SetWaveDirConvention(WaveDirectionConvention Conv) -----------------
+    // MATLAB usage: LinearIncidentWave_mex('SetWaveDirConvention', handle, 'Cartesian' | 'Meteorological')
+    else if (action == "SetWaveDirConvention")
+    {
+      if (inputs.size() != 3 || inputs[2].getType() != matlab::data::ArrayType::CHAR)
+        throwError(matlabPtr, factory, "SetWaveDirConvention: expected a char argument, 'Cartesian' or 'Meteorological'.");
+
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      std::string conv = toUpper(matlab::data::CharArray(inputs[2]).toAscii());
+
+      // The convention is applied when components are added (SetTo* methods),
+      // so it does not affect components that already exist.
+      if (obj->NumWaveComponents > 0)
+        issueWarning(matlabPtr, factory,
+                     "SetWaveDirConvention called after wave components were added; "
+                     "it only applies to components added from now on.");
+
+      if (conv == "CARTESIAN" || conv == "CARTESSIAN")
+        obj->SetWaveDirConvention(WaveDirectionConvention::Cartessian);
+      else if (conv == "METEOROLOGICAL")
+        obj->SetWaveDirConvention(WaveDirectionConvention::Meteorological);
+      else
+        throwError(matlabPtr, factory, "SetWaveDirConvention: unknown convention '" + conv + "'. Use 'Cartesian' or 'Meteorological'.");
     }
 
     // ----------------- SetToMonoChromatic -----------------
@@ -356,14 +447,8 @@ public:
       delete obj;
     }
 
-    else if (action == "display")
-    {
-      std::cout << "Implement display " << std::endl;
-    }
-
     else if (action == "toString")
     {
-      std::cout << "In toString " << std::endl;
       uint64_t handle = inputs[1][0];
       LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
 
@@ -376,9 +461,72 @@ public:
       outputs[0] = factory.createCharArray(oss.str());
     }
 
+    // ----------------- m_Spectrum -----------------
+    else if (action == "m_Spectrum")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toCellArray(factory, obj->m_Spectrum);
+    }
+
+    // ----------------- m_A -----------------
+    else if (action == "m_A")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toCellArray(factory, obj->m_A);
+    }
+    // ----------------- m_omega -----------------
+    else if (action == "m_omega")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toCellArray(factory, obj->m_omega);
+    }
+
+    // ----------------- m_k -----------------
+    else if (action == "m_k")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toCellArray(factory, obj->m_k);
+    }
+
+    // ----------------- m_phases -----------------
+    else if (action == "m_omega")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toCellArray(factory, obj->m_phases);
+    }
+
+    // ----------------- m_beta -----------------
+    else if (action == "m_beta")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toRowVector(factory, obj->m_beta);
+    }
+
+    // ----------------- m_Hs -----------------
+    else if (action == "m_Hs")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toRowVector(factory, obj->m_Hs);
+    }
+
+    // ----------------- m_Tp -----------------
+    else if (action == "m_Tp")
+    {
+      uint64_t handle = inputs[1][0];
+      LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);
+      outputs[0] = toRowVector(factory, obj->m_Tp);
+    }
+
     else
     {
-      // matlabPtr->error("Unknown action string provided.");
+      throwError(matlabPtr, factory, "Unknown action '" + action + "'.");
     }
   }
 };

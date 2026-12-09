@@ -22,11 +22,11 @@ Inc.SetDepth(1000);
 %Inc.SetToMonoChromatic(A,T,phase,beta);
 %Inc.SetToMonoChromatic(A,.3*T,phase,beta);
 
-%Inc.SetToPiersonMoskowitzSpectrum(2*A,beta,5);
+Inc.SetToPiersonMoskowitzSpectrum(2*A,beta,50);
 %Inc.SetToPiersonMoskowitzSpectrumWithCos2Spreading(2*A,beta, 20.0, 20);
 
 %Inc.SetToBretschneiderSpectrum(2*A,T,beta,5);
-Inc.SetToBretschneiderSpectrumWithCos2Spreading(2*A,T,beta, 50, 20.0, 10);
+%Inc.SetToBretschneiderSpectrumWithCos2Spreading(2*A,T,beta, 50, 20.0, 10);
 
 display(Inc)
 
@@ -48,7 +48,7 @@ vel_y = NaN(size(t));
 vel_z = NaN(size(t));
 
 
-for i = 1:length(t)
+for i = 1:length(t)Inc
   [eta(i) deta_dx(i) deta_dy(i)] = Inc.eta(x,y,t(i));
   eta_0(i) = Inc.eta(x,y,t(i),0);
   eta_1(i) = Inc.eta(x,y,t(i),1);

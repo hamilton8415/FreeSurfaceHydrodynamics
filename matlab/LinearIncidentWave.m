@@ -1,9 +1,9 @@
-%obj = LINEARINCIDENTWAVE() 
+%obj = LINEARINCIDENTWAVE()
 %LinearIncidentWave Matlab interface to the LinearIncidentWave Class from the FreeSurfaceHydrodynamics Libarry
 %https://github.com/hamilton8415/FreeSurfaceHydrodynamics
 %
 % Constructor:
-%   [obj] = LinearIncidentWave();   
+%   [obj] = LinearIncidentWave();
 %      Newly constructed object has no wave components added.
 %
 % Methods:
@@ -14,37 +14,37 @@
 %      Sets the seed value for random number generator, useful if one wants the same wave phases for each run of the program.
 %
 %   obj.SetToMonoChromatic(Amplitude, Period, Phase, Direction)
-%      Adds the specified single-frequency wave to the wave-field.  
+%      Adds the specified single-frequency wave to the wave-field.
 %           Amplitude = Wave Amplitude in meters.
 %           Period = Wave Period in seconds.
 %           Direction = Wave-Direction in radians
-%      This can be called repeatedly to build up a wave-field with the desired characteristics 
+%      This can be called repeatedly to build up a wave-field with the desired characteristics
 %
 %   obj.SetToPiersonMoskowitzSpectrum(SigWaveHeight, Direction)
 %   obj.SetToPiersonMoskowitzSpectrum(SigWaveHeight, Direction, NumPhases)
-%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.  
+%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.
 %           SigWaveHeight = Significant Wave Height in meters.
 %           Direction = Wave-Direction in radians
 %           NumPhases (optional) = The number of phases to use to create a time-domain representation of the spectrum.  Default = 750 if not specified.
-%      This can be called repeatedly to build up a wave-field with the desired characteristics 
+%      This can be called repeatedly to build up a wave-field with the desired characteristics
 %
 %   obj.SetToPiersonMoskowitzSpectrum(SigWaveHeight, Direction)
 %   obj.SetToPiersonMoskowitzSpectrum(SigWaveHeight, Direction, NumPhases)
-%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.  
+%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.
 %           SigWaveHeight = Significant Wave Height in meters.
 %           Direction = Wave-Direction in radians
 %           NumPhases (optional) = The number of phases to use to create a time-domain representation of the spectrum.  Default = 750 if not specified.
-%      This can be called repeatedly to build up a wave-field with the desired characteristics 
+%      This can be called repeatedly to build up a wave-field with the desired characteristics
 %
 %    obj.SetToPiersonMoskowitzSpectrumWithCos2Spreading(SigWaveHeight, Direction, SpreadingFactor, NumSectors)
 %    obj.SetToPiersonMoskowitzSpectrumWithCos2Spreading(SigWaveHeight, Direction, NumPhases,SpreadingFactor, NumSectors)
-%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.  
+%      Adds a wave with the specified Pierson Moskowitz spectrum to the wave-field.
 %           SigWaveHeight = Significant Wave Height in meters.
 %           Direction = Center of Wave-Direction in radians.
 %           NumPhases (optional) = The number of phases to use to create a time-domain representation of the spectrum.  Default = 750 if not specified.
 %           SpreadingFactor = Amount of wave-spreading around primary direction.
 %           NumSectors = The number of wave-trains that make up the directional wave-field.
-%      This can be called repeatedly to build up a wave-field with the desired characteristics 
+%      This can be called repeatedly to build up a wave-field with the desired characteristics
 %
 %    This is a help-file for the interface to a compiled MEX-file.
 
@@ -236,9 +236,52 @@ classdef LinearIncidentWave < handle
                 builtin('disp', obj);
                 return;
             end
-            str = LinearIncidentWave_mex('toString', obj.ObjectHandle);
-            disp(str);
+            fprintf('%s', LinearIncidentWave_mex('toString', obj.ObjectHandle)); 
         end
+
+        function SetCoordSysType(obj, cs)
+            cs = validatestring(char(cs), {'ENU', 'NED'}, 'SetCoordSysType', 'CoordSys');
+            LinearIncidentWave_mex('SetCoordSysType', obj.ObjectHandle, cs);
+        end
+
+        function SetWaveDirConvention(obj, conv)
+            conv = validatestring(char(conv), {'Cartesian', 'Meteorological'}, ...
+                'SetWaveDirConvention', 'Convention');
+            LinearIncidentWave_mex('SetWaveDirConvention', obj.ObjectHandle, conv);
+        end
+
+        function ret = m_Spectrum(obj)
+            ret = LinearIncidentWave_mex('m_Spectrum', obj.ObjectHandle);
+        end
+
+        function ret = m_A(obj)
+            ret = LinearIncidentWave_mex('m_A', obj.ObjectHandle);
+        end
+        
+        function ret = m_omega(obj)
+            ret = LinearIncidentWave_mex('m_omega', obj.ObjectHandle);
+        end
+        
+        function ret = m_k(obj)
+            ret = LinearIncidentWave_mex('m_k', obj.ObjectHandle);
+        end
+
+        function ret = m_phases(obj)
+            ret = LinearIncidentWave_mex('m_phases', obj.ObjectHandle);
+        end
+
+        function ret = m_beta(obj)
+            ret = LinearIncidentWave_mex('m_beta', obj.ObjectHandle);
+        end
+
+        function ret = m_Hs(obj)
+            ret = LinearIncidentWave_mex('m_Hs', obj.ObjectHandle);
+        end
+
+        function ret = m_Tp(obj)
+            ret = LinearIncidentWave_mex('m_Tp', obj.ObjectHandle);
+        end
+
 
         % Destructor (triggers automatically when MATLAB clears the object)
         function delete(obj)

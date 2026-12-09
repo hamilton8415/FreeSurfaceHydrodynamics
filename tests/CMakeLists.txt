@@ -11,6 +11,10 @@ target_link_libraries(ConstantsAndRelations_tests PRIVATE FreeSurfaceHydrodynami
 add_executable(Cos2_tests CheckCos2SpreadingBehavior.cpp)
 target_link_libraries(Cos2_tests PRIVATE FreeSurfaceHydrodynamics GTest::gtest_main)
 
+add_executable(MultiComponentWaves_tests MultiComponentWaves.cpp)
+target_link_libraries(MultiComponentWaves_tests PRIVATE FreeSurfaceHydrodynamics GTest::gtest_main)
+
 gtest_discover_tests(ConstantsAndRelations_tests)
 gtest_discover_tests(MonoChromeWaves_tests)
 gtest_discover_tests(Cos2_tests)
+gtest_discover_tests(MultiComponentWaves_tests)

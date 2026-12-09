@@ -62,8 +62,7 @@ double confirm_w_ENU(double A, double w, double k, double phi, double beta, doub
 
 TEST(MonoChrome, CheckElevations)
 {
-  std::random_device rd;
-  std::mt19937 gen(rd());
+  std::mt19937 gen(42); // Use specific seed so the tests run the same each time.
 
   std::uniform_real_distribution<double> Amp_dist(0.0, 10.0);
   std::uniform_real_distribution<double> Period_dist(2.0, 20.0);

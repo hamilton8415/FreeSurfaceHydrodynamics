@@ -47,7 +47,8 @@ private:
 /// \brief Constructor, defaults to monotchromatic wave and default gravity and density
 LinearIncidentWave::LinearIncidentWave() : m_grav(9.81), m_rho(1025), m_depth(-1.0)
 {
-  std::srand(time(0)); // TODO:  Objects created within the same second have the same random phase patterns
+  // std::srand(time(0)); // TODO:  Objects created within the same second have the same random phase patterns
+  SetSeed(0);
 }
 
 /// \brief Constructor, sets seed and defaults to monotchromatic wave and default gravity and density
@@ -56,19 +57,25 @@ LinearIncidentWave::LinearIncidentWave(unsigned int seed) : m_grav(9.81), m_rho(
   SetSeed(seed);
 }
 
-/// \brief Sets seed to specified value
+/// \brief Sets seed of this instance's random number generator.
+/// A seed of 0 selects a non-deterministic seed from std::random_device.
+/// Each LinearIncidentWave owns its own generator, so instances do not affect each other.
 void LinearIncidentWave::SetSeed(unsigned int seed)
 {
   if (seed == 0)
-    std::srand(time(0));
+    m_rng.seed(std::random_device{}());
   else
-    std::srand(seed);
+    m_rng.seed(seed);
 }
+
 
 /// \brief Sets depth, negative values indicate infinite depth
 void LinearIncidentWave::SetDepth(double h)
 {
   m_depth = h;
+  for (int n = 0; n < NumWaveComponents; n++)
+    for (int i = 0; i < m_k[n].size(); i++)
+      m_k[n](i) = WaveNumber(m_omega[n](i));
 }
 
 /// \brief Set output coordinate system type, ENU or NED
@@ -77,7 +84,7 @@ void LinearIncidentWave::SetCoordSysType(CoordSysType CS)
   m_CoordSys = CS;
 }
 
-/// \brief Set Wave Direction Specificatoin Convention
+/// \brief Set Wave Direction Specification Convention
 void LinearIncidentWave::SetWaveDirConvention(WaveDirectionConvention Conv)
 {
   m_WaveDirConv = Conv;
@@ -148,14 +155,14 @@ void LinearIncidentWave::SetToBretschneiderSpectrum(
 
   for (int i = 0; i < m_k[NumWaveComponents].size(); i++)
   {
-    m_omega[NumWaveComponents](i) = d_omega * (i + 1) + (0.25 * d_omega * (std::rand() - RAND_MAX / 2)) / (RAND_MAX / 2);
+    m_omega[NumWaveComponents](i) = d_omega * (i + 1) + d_omega * std::uniform_real_distribution<double>(-0.25, 0.25)(m_rng);
     m_k[NumWaveComponents](i) = WaveNumber(m_omega[NumWaveComponents](i));
     m_Spectrum[NumWaveComponents](i) = 5.0 * Hs * Hs * pow(wp, 4) * exp(-1.25 * pow(wp / m_omega[NumWaveComponents](i), 4)) / (16.0 * pow(m_omega[NumWaveComponents](i), 5));
     if (i == 0)
       m_A[NumWaveComponents](i) = sqrt(2.0 * m_omega[NumWaveComponents](0) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
     else
       m_A[NumWaveComponents](i) = sqrt(2.0 * (m_omega[NumWaveComponents](i) - m_omega[NumWaveComponents](i - 1)) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
-    m_phases[NumWaveComponents](i) = (2 * M_PI * std::rand()) / RAND_MAX;
+    m_phases[NumWaveComponents](i) = std::uniform_real_distribution<double>(0.0, 2 * M_PI)(m_rng);
   }
   NumWaveComponents++; // Adding a wave component
 }
@@ -222,7 +229,7 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(
 
   for (int i = 0; i < m_k[NumWaveComponents].size(); i++)
   {
-    m_omega[NumWaveComponents](i) = d_omega * (i + 1) + (0.25 * d_omega * (std::rand() - RAND_MAX / 2)) / (RAND_MAX / 2);
+    m_omega[NumWaveComponents](i) = d_omega * (i + 1) + d_omega * std::uniform_real_distribution<double>(-0.25, 0.25)(m_rng);
     m_k[NumWaveComponents](i) = WaveNumber(m_omega[NumWaveComponents](i));
     // m_Spectrum[NumWaveComponents](i) = (a * m_grav * m_grav / pow(m_omega[NumWaveComponents](i), 5)) * exp(-b * pow(w0 / m_omega[NumWaveComponents](i), 4));
     m_Spectrum[NumWaveComponents](i) = (a * m_grav * m_grav / pow(m_omega[NumWaveComponents](i), 5)) * exp(-b / pow(m_omega[NumWaveComponents](i), 4));
@@ -230,7 +237,7 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrum(
       m_A[NumWaveComponents](i) = sqrt(2.0 * m_omega[NumWaveComponents](0) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
     else
       m_A[NumWaveComponents](i) = sqrt(2.0 * (m_omega[NumWaveComponents](i) - m_omega[NumWaveComponents](i - 1)) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
-    m_phases[NumWaveComponents](i) = (2 * M_PI * std::rand()) / RAND_MAX;
+    m_phases[NumWaveComponents](i) = std::uniform_real_distribution<double>(0.0, 2 * M_PI)(m_rng);
   }
   NumWaveComponents++; // Adding a wave component
 }
@@ -259,21 +266,21 @@ void LinearIncidentWave::SetToCustomSpectrum(std::vector<double> freq, std::vect
   m_Spectrum.push_back(tmp_array);
   m_A.push_back(tmp_array);
 
-  double d_freq = MAX_FREQ / n_phases;
+  double d_omega = MAX_FREQ * 2 * M_PI / n_phases;
   Eigen::VectorXd f;
   f.resize(n_phases);
 
   for (int i = 0; i < m_k[NumWaveComponents].size(); i++)
   {
-    f(i) = d_freq * (i + 1) + (0.25 * d_freq * (std::rand() - RAND_MAX / 2)) / (RAND_MAX / 2);
-    m_omega[NumWaveComponents](i) = 2 * M_PI * f(i);
+    m_omega[NumWaveComponents](i) = d_omega * (i + 1) + d_omega * std::uniform_real_distribution<double>(-0.25, 0.25)(m_rng);
+    f(i) = m_omega[NumWaveComponents](i) / (2 * M_PI);
     m_k[NumWaveComponents](i) = WaveNumber(m_omega[NumWaveComponents](i));
     m_Spectrum[NumWaveComponents](i) = CustomSpectrum(f(i)); // Interpolate from supplied spectrum
     if (i == 0)
       m_A[NumWaveComponents](i) = sqrt(2.0 * f(0) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
     else
       m_A[NumWaveComponents](i) = sqrt(2.0 * (f(i) - f(i - 1)) * m_Spectrum[NumWaveComponents](i)); // Precompute components once here.
-    m_phases[NumWaveComponents](i) = (2 * M_PI * std::rand()) / RAND_MAX;
+    m_phases[NumWaveComponents](i) = std::uniform_real_distribution<double>(0.0, 2 * M_PI)(m_rng);
   }
   NumWaveComponents++; // Adding a wave component
 }
@@ -481,24 +488,15 @@ double LinearIncidentWave::eta(double x, double y, double t,
 
   for (int n = 0; n < NumWaveComponents; n++)
   {
-    eta_sum += eta(x, y, t, deta_dx, deta_dy, u, v, n);
+    eta_sum += eta(x, y, t, loc_deta_dx, loc_deta_dy, loc_u, loc_v, n);
     if (deta_dx)
-      deta_dx_sum += *deta_dx;
+      *deta_dx += deta_dx_n;
     if (deta_dy)
-      deta_dy_sum += *deta_dy;
+      *deta_dy += deta_dy_n;
     if (u)
-      u_sum += *u;
+      *u += u_n;
     if (v)
-      v_sum += *v;
-
-    if (deta_dx)
-      *deta_dx = deta_dx_sum;
-    if (deta_dy)
-      *deta_dy = deta_dy_sum;
-    if (u)
-      *u = u_sum;
-    if (v)
-      *v = v_sum;
+      *v += v_n;
   }
   return eta_sum;
 }
@@ -515,11 +513,12 @@ double LinearIncidentWave::eta(double x, double y, double t) const
 
 double LinearIncidentWave::etadot(double x, double y, double t, int n) const
 {
-  double etadot = 0;
+  if ((n < 0) || (n >= NumWaveComponents)) // Test to be sure wave component argument is valid, return zero otherwise
+    return 0.0;
 
   double z = 0;
   double vel_x, vel_y, vel_z;
-  vel(x,y,z,t,&vel_x,&vel_y,&vel_z);
+  vel(x, y, z, t, &vel_x, &vel_y, &vel_z, n);
   return vel_z;
 }
 
@@ -566,13 +565,8 @@ void LinearIncidentWave::vel(double x, double y, double z, double t, double *vel
   }
 
   double xx = ComputeDistanceFromOriginAlongWaveDir(x, y, n);
-  double zz = z;
-  double depth = m_depth;
-  if (m_CoordSys == CoordSysType::NED)
-  {
-    zz = -z;
-    depth = -m_depth;
-  }
+  double zz = (m_CoordSys == CoordSysType::NED) ? -z : z; // vertical coordinate, positive down 
+  double depth = (m_CoordSys == CoordSysType::NED) ? -m_depth : m_depth; // vertical coordinate, positive down
 
   for (int i = 0; i < m_A[n].size(); i++)
   {

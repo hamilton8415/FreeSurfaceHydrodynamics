@@ -20,7 +20,7 @@ TEST(CheckConstantsAndRelations, CheckDispersionRelations)
 {
 
   std::random_device rd;
-  std::mt19937 gen(rd());
+  std::mt19937 gen(42);
 
   std::uniform_real_distribution<double> ddist(.1,4);
   double beta = 0;

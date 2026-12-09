@@ -10,10 +10,12 @@ addpath('../../build');  % Add path the .mex file and LinearIncidentWave.m file
 A = 1;
 T = 8;
 phase = 0 * pi / 180.0;
-beta = 280 * pi / 180.0;
+beta = 90 * pi / 180.0;
 seed = 0;
 
 Inc = LinearIncidentWave();
+%Inc.SetWaveDirConvention('Meteorological');
+Inc.SetCoordSysType('ENU');
 
 Inc.SetSeed(seed);
 
@@ -110,9 +112,9 @@ xx = -40:1:40;
 yy = -40:1:40;
 dt = .2;
 
-[X, Y] = meshgrid(-xx, yy);
+[E, N] = meshgrid(-xx, yy);
 
-Z = NaN(size(X));
+Z = NaN(size(N));
 
 t = 15;
 
@@ -123,22 +125,22 @@ for i = 0:t/dt
 
     for m = 1:length(xx)
         for n = 1:length(yy)
-            Z(m,n) = Inc.eta(X(m,n),Y(m,n),t);
+            Z(m,n) = Inc.eta(E(m,n),N(m,n),t);
         end
     end
  titlestr = ['Beta = ' num2str(beta*180/pi,3) ' deg   time = ' num2str(t)];
 
     if(i==1)
 figure
-s = surf(X, Y, Z);
+s = surf(E, N, Z);
 s.EdgeColor = "none";
 axis equal;
 title(titlestr);
 
 %NED
-xlabel('N');
-ylabel('E');
-view(90,-90);
+xlabel('E');
+ylabel('N');
+%view(90,-90);
 %ENU
     else
         s.ZData = Z; 

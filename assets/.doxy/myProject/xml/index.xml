@@ -136,6 +136,7 @@
     <member refid="classLinearIncidentWave_1a1bf1583b7d096d151b3212d3a6bba83b" kind="variable"><name>m_beta</name></member>
     <member refid="classLinearIncidentWave_1ad74073d39576b6156b778dc554641b8e" kind="variable"><name>m_Hs</name></member>
     <member refid="classLinearIncidentWave_1a2696aaec7e31356976e333090e277cd7" kind="variable"><name>m_Tp</name></member>
+    <member refid="classLinearIncidentWave_1a68a642ea0d5b329e66fad91e63ae5340" kind="variable"><name>m_rng</name></member>
     <member refid="classLinearIncidentWave_1a1cdd7da2d9e798d5980c72d0759a263d" kind="function"><name>LinearIncidentWave</name></member>
     <member refid="classLinearIncidentWave_1ad88d6ae4b17d1a18717be41a3e73540a" kind="function"><name>LinearIncidentWave</name></member>
     <member refid="classLinearIncidentWave_1a5c892ac1252f6f97a4bca326f480052d" kind="function"><name>SetSeed</name></member>

@@ -12,6 +12,9 @@ _Defines_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _code and assoc
 
 * `#include <Eigen/Dense>`
 * `#include <vector>`
+* `#include <random>`
+* `#include <string>`
+* `#include <ostream>`
 * `#include "IncidentWave.hpp"`
 
 
@@ -94,7 +97,7 @@ _Defines_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _code and assoc
 | Type | Name |
 | ---: | :--- |
 | define  | [**DEFAULT\_N\_PHASES**](LinearIncidentWave_8hpp.md#define-default_n_phases)  `750`<br> |
-| define  | [**MAX\_FREQ**](LinearIncidentWave_8hpp.md#define-max_freq)  `.5`<br> |
+| define  | [**MAX\_FREQ**](LinearIncidentWave_8hpp.md#define-max_freq)  `0.5`<br> |
 
 ## Public Types Documentation
 
@@ -173,7 +176,7 @@ enum WaveSpectrumType {
 ### define MAX\_FREQ 
 
 ```C++
-#define MAX_FREQ `.5`
+#define MAX_FREQ `0.5`
 ```
 
 

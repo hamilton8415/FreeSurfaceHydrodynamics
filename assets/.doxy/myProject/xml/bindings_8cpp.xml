@@ -35,6 +35,12 @@
         </childnode>
         <childnode refid="9" relation="include">
         </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
         <childnode refid="12" relation="include">
         </childnode>
       </node>
@@ -65,6 +71,9 @@
       <node id="11">
         <label>memory</label>
       </node>
+      <node id="15">
+        <label>ostream</label>
+      </node>
       <node id="3">
         <label>pybind11/eigen.h</label>
       </node>
@@ -73,6 +82,9 @@
       </node>
       <node id="4">
         <label>pybind11/stl.h</label>
+      </node>
+      <node id="14">
+        <label>random</label>
       </node>
       <node id="5">
         <label>sstream</label>

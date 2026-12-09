@@ -118,6 +118,7 @@
 * **m\_k** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_omega** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_phases** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **m\_rng** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **mux** ([**mlinterp::natord**](structmlinterp_1_1natord.md), [**mlinterp::rnatord**](structmlinterp_1_1rnatord.md))
 * **make\_table** ([**simple\_interp::Interp1d**](classsimple__interp_1_1Interp1d.md))
 

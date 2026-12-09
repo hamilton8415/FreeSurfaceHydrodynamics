@@ -77,6 +77,7 @@
 * **m\_k** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_omega** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 * **m\_phases** ([**LinearIncidentWave**](classLinearIncidentWave.md))
+* **m\_rng** ([**LinearIncidentWave**](classLinearIncidentWave.md))
 
 
 ## n

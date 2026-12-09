@@ -99,7 +99,7 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 |  int | [**PatchVersionNumber**](#function-patchversionnumber) () <br>_Returns Major Version Number._  |
 |  void | [**SetCoordSysType**](#function-setcoordsystype) ([**CoordSysType**](LinearIncidentWave_8hpp.md#enum-coordsystype) CS) <br>_Set output coordinate system type, ENU or NED._  |
 |  void | [**SetDepth**](#function-setdepth) (double h) <br>_Sets depth, negative values indicate infinite depth._  |
-|  void | [**SetSeed**](#function-setseed) (unsigned int seed) <br>_Sets seed to specified value._  |
+|  void | [**SetSeed**](#function-setseed) (unsigned int seed) <br>_Sets seed of this instance's random number generator. A seed of 0 selects a non-deterministic seed from std::random\_device. Each_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _owns its own generator, so instances do not affect each other._ |
 |  void | [**SetToBretschneiderSpectrum**](#function-settobretschneiderspectrum-12) (double Hs, double Tp, double beta) <br>_Select PM-Spectrum (default num of phases)._  |
 |  void | [**SetToBretschneiderSpectrum**](#function-settobretschneiderspectrum-22) (double Hs, double Tp, double beta, int n\_phases) <br>_Select Bretschneider Spectrum (set num of phases)._  |
 |  void | [**SetToBretschneiderSpectrumWithCos2Spreading**](#function-settobretschneiderspectrumwithcos2spreading-12) (double Hs, double Tp, double beta, int spreading\_factor, int n\_sectors) <br> |
@@ -113,7 +113,7 @@ Inherits the following classes: [IncidentWave](classIncidentWave.md)
 |  void | [**SetToPiersonMoskowitzSpectrum**](#function-settopiersonmoskowitzspectrum-44) (double Hs, double UnusedTp, double beta, int n\_phases) <br>_Select PM-Spectrum (set num of phases) [DEPRECATED - This version including the unused Tp specificatoin may be removed in the future]._  |
 |  void | [**SetToPiersonMoskowitzSpectrumWithCos2Spreading**](#function-settopiersonmoskowitzspectrumwithcos2spreading-12) (double Hs, double beta, int n\_phases, int spreading\_factor, int n\_sectors) <br> |
 |  void | [**SetToPiersonMoskowitzSpectrumWithCos2Spreading**](#function-settopiersonmoskowitzspectrumwithcos2spreading-22) (double Hs, double beta, int spreading\_factor, int n\_sectors) <br> |
-|  void | [**SetWaveDirConvention**](#function-setwavedirconvention) ([**WaveDirectionConvention**](LinearIncidentWave_8hpp.md#enum-wavedirectionconvention) Conv) <br>_Set Wave Direction Specificatoin Convention._  |
+|  void | [**SetWaveDirConvention**](#function-setwavedirconvention) ([**WaveDirectionConvention**](LinearIncidentWave_8hpp.md#enum-wavedirectionconvention) Conv) <br>_Set Wave Direction Specification Convention._  |
 |  std::string | [**Version**](#function-version) () <br>_Returns Version String._  |
 | virtual double | [**eta**](#function-eta-16) (double x, double y, double t, int n) const<br> |
 | virtual double | [**eta**](#function-eta-26) (double x, double y, double t) const<br> |
@@ -515,7 +515,7 @@ void LinearIncidentWave::SetDepth (
 
 ### function SetSeed 
 
-_Sets seed to specified value._ 
+_Sets seed of this instance's random number generator. A seed of 0 selects a non-deterministic seed from std::random\_device. Each_ [_**LinearIncidentWave**_](classLinearIncidentWave.md) _owns its own generator, so instances do not affect each other._
 ```C++
 void LinearIncidentWave::SetSeed (
     unsigned int seed
@@ -772,7 +772,7 @@ void LinearIncidentWave::SetToPiersonMoskowitzSpectrumWithCos2Spreading (
 
 ### function SetWaveDirConvention 
 
-_Set Wave Direction Specificatoin Convention._ 
+_Set Wave Direction Specification Convention._ 
 ```C++
 void LinearIncidentWave::SetWaveDirConvention (
     WaveDirectionConvention Conv

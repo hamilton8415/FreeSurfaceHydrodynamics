@@ -28,10 +28,13 @@
 
 #include <Eigen/Dense>
 #include <vector>
+#include <random>
+#include <string>
+#include <ostream>
 #include "IncidentWave.hpp"
 
 #define DEFAULT_N_PHASES 750
-#define MAX_FREQ .5 // Hz
+#define MAX_FREQ 0.5 // Hz
 
 
 enum class WaveSpectrumType 
@@ -120,6 +123,7 @@ public:
   std::vector<double> m_Tp;
 
 private:
+  std::mt19937 m_rng; 
   double WaveNumber(double w);
   double ComputeDistanceFromOriginAlongWaveDir(double x, double y, int n) const;
   double ConvertToCartessianDirection(double beta_0);

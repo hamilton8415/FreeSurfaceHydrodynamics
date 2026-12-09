@@ -1319,7 +1319,7 @@
 </tr>
 <tr>
 <td style="text-align: right;">void</td>
-<td style="text-align: left;"><a href="#function-setseed"><strong>SetSeed</strong></a> (unsigned int seed) <br><em>Sets seed to specified value.</em></td>
+<td style="text-align: left;"><a href="#function-setseed"><strong>SetSeed</strong></a> (unsigned int seed) <br><em>Sets seed of this instance's random number generator. A seed of 0 selects a non-deterministic seed from std::random_device. Each</em> <a href="./"><em><strong>LinearIncidentWave</strong></em></a> <em>owns its own generator, so instances do not affect each other.</em></td>
 </tr>
 <tr>
 <td style="text-align: right;">void</td>
@@ -1375,7 +1375,7 @@
 </tr>
 <tr>
 <td style="text-align: right;">void</td>
-<td style="text-align: left;"><a href="#function-setwavedirconvention"><strong>SetWaveDirConvention</strong></a> (<a href="../LinearIncidentWave_8hpp/#enum-wavedirectionconvention"><strong>WaveDirectionConvention</strong></a> Conv) <br><em>Set Wave Direction Specificatoin Convention.</em></td>
+<td style="text-align: left;"><a href="#function-setwavedirconvention"><strong>SetWaveDirConvention</strong></a> (<a href="../LinearIncidentWave_8hpp/#enum-wavedirectionconvention"><strong>WaveDirectionConvention</strong></a> Conv) <br><em>Set Wave Direction Specification Convention.</em></td>
 </tr>
 <tr>
 <td style="text-align: right;">std::string</td>
@@ -1576,7 +1576,7 @@
 <hr>
 
 <h3 id="function-setseed">function SetSeed<a class="headerlink" href="#function-setseed" title="Permanent link">&para;</a></h3>
-<p><em>Sets seed to specified value.</em> 
+<p><em>Sets seed of this instance's random number generator. A seed of 0 selects a non-deterministic seed from std::random_device. Each</em> <a href="./"><em><strong>LinearIncidentWave</strong></em></a> <em>owns its own generator, so instances do not affect each other.</em>
 <div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetSeed</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">seed</span>
 <span class="p">)</span><span class="w"> </span>
@@ -1721,7 +1721,7 @@
 <hr>
 
 <h3 id="function-setwavedirconvention">function SetWaveDirConvention<a class="headerlink" href="#function-setwavedirconvention" title="Permanent link">&para;</a></h3>
-<p><em>Set Wave Direction Specificatoin Convention.</em> 
+<p><em>Set Wave Direction Specification Convention.</em> 
 <div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="n">LinearIncidentWave</span><span class="o">::</span><span class="n">SetWaveDirConvention</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="n">WaveDirectionConvention</span><span class="w"> </span><span class="n">Conv</span>
 <span class="p">)</span><span class="w"> </span>

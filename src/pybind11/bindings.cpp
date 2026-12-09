@@ -40,11 +40,31 @@ PYBIND11_MODULE(fshd, m) {
                      double, double, double, int
                  >(&LinearIncidentWave::SetToBretschneiderSpectrum),
              py::arg("Hs"), py::arg("Tp"), py::arg("beta"), py::arg("n_phases")=DEFAULT_N_PHASES)
+        .def("SetToBretschneiderSpectrumWithCos2Spreading",
+             [](LinearIncidentWave& self,
+                double Hs, double Tp, double beta,
+                int spreading_factor, int n_sectors, int n_phases) {
+                 return self.SetToBretschneiderSpectrumWithCos2Spreading(
+                     Hs, Tp, beta, n_phases, spreading_factor, n_sectors);
+             },
+             py::arg("Hs"), py::arg("Tp"), py::arg("beta"),
+             py::arg("spreading_factor"), py::arg("n_sectors"),
+             py::arg("n_phases") = DEFAULT_N_PHASES)
         .def("SetToPiersonMoskowitzSpectrum",
              py::overload_cast<
                      double, double, int
                  >(&LinearIncidentWave::SetToPiersonMoskowitzSpectrum),
              py::arg("Hs"), py::arg("beta"), py::arg("n_phases")=DEFAULT_N_PHASES)
+        .def("SetToPiersonMoskowitzSpectrumWithCos2Spreading",
+             [](LinearIncidentWave& self,
+                double Hs, double beta,
+                int spreading_factor, int n_sectors, int n_phases) {
+                 return self.SetToPiersonMoskowitzSpectrumWithCos2Spreading(
+                     Hs, beta, n_phases, spreading_factor, n_sectors);
+             },
+             py::arg("Hs"), py::arg("beta"),
+             py::arg("spreading_factor"), py::arg("n_sectors"),
+             py::arg("n_phases") = DEFAULT_N_PHASES)
         .def("SetToCustomSpectrum",
              py::overload_cast<
                      std::vector<double>, std::vector<double>, double, int
@@ -54,56 +74,50 @@ PYBIND11_MODULE(fshd, m) {
         .def("eta",
              [](LinearIncidentWave & self,
                 const double & x, const double & y, const double & t,
+                std::optional<int> n,
                 bool compute_deta, bool compute_uv)
              {
-                 double deta_dx = 0.0;
-                 double deta_dy = 0.0;
-                 double u_east = 0.0;
-                 double v_north = 0.0;
+                 double deta_dx = 0.0, deta_dy = 0.0, u_east = 0.0, v_north = 0.0;
                  int mask = (compute_deta ? 1 : 0) | (compute_uv ? 2 : 0);
                  switch (mask) {
-                   // return eta (default)
-                   case 0:  // false, false
+                   case 0:
                    default:
-                     return std::variant<std::vector<double>, double>(self.eta(x, y, t));
-                   // return eta and waterplane slope
-                   case 1:  // true, false
-                   {
-                     double eta = self.eta(x, y, t, &deta_dx, &deta_dy);
                      return std::variant<std::vector<double>, double>(
-                         std::vector<double>{eta, deta_dx, deta_dy}
-                     );
+                         n ? self.eta(x, y, t, *n) : self.eta(x, y, t));
+                   case 1: {
+                     double eta = n ? self.eta(x, y, t, &deta_dx, &deta_dy, *n)
+                                    : self.eta(x, y, t, &deta_dx, &deta_dy);
+                     return std::variant<std::vector<double>, double>(
+                         std::vector<double>{eta, deta_dx, deta_dy});
                    }
-                   // return eta and Eulerian surface velocities
-                   case 2:  // false, true
-                   {
-                     double eta = self.eta(x, y, t,
-                                           nullptr, nullptr,
-                                           &u_east, &v_north);
+                   case 2: {
+                     double eta = n ? self.eta(x, y, t, nullptr, nullptr, &u_east, &v_north, *n)
+                                    : self.eta(x, y, t, nullptr, nullptr, &u_east, &v_north);
                      return std::variant<std::vector<double>, double>(
-                         std::vector<double>{eta, u_east, v_north}
-                     );
+                         std::vector<double>{eta, u_east, v_north});
                    }
-                   // return eta, waterplane slope, and surface velocities
-                   case 3:  // true, true
-                   {
-                     double eta = self.eta(x, y, t,
-                                           &deta_dx, &deta_dy,
-                                           &u_east, &v_north);
+                   case 3: {
+                     double eta = n ? self.eta(x, y, t, &deta_dx, &deta_dy, &u_east, &v_north, *n)
+                                    : self.eta(x, y, t, &deta_dx, &deta_dy, &u_east, &v_north);
                      return std::variant<std::vector<double>, double>(
-                         std::vector<double>{eta, deta_dx, deta_dy,
-                                             u_east, v_north}
-                     );
+                         std::vector<double>{eta, deta_dx, deta_dy, u_east, v_north});
                    }
                  }
              },
              py::arg("x"), py::arg("y"), py::arg("t"),
-             py::arg("compute_deta")=false, py::arg("compute_uv")=false)
+             py::arg("n") = py::none(),
+             py::arg("compute_deta") = false, py::arg("compute_uv") = false)
         .def("etadot",
-             py::overload_cast<
-                     double, double, double
-                 >(&LinearIncidentWave::etadot, py::const_),
-             py::arg("x"), py::arg("y"), py::arg("t"))
+             [](LinearIncidentWave & self,
+                const double & x, const double & y, const double & t,
+                std::optional<int> n)
+             {
+                 double etadot = n ? self.etadot(x, y, t, *n)
+                                   : self.etadot(x, y, t);
+                 return etadot;
+             },
+             py::arg("x"), py::arg("y"), py::arg("t"),
+             py::arg("n") = py::none())
 
         .def("Version", &LinearIncidentWave::Version)
         .def("MajorVersionNumber", &LinearIncidentWave::MajorVersionNumber)
@@ -118,6 +132,7 @@ PYBIND11_MODULE(fshd, m) {
              })
 
         .def_readonly("m_Tp", &LinearIncidentWave::m_Tp)
+        .def_readonly("m_Hs", &LinearIncidentWave::m_Hs)
         .def_readonly("m_omega", &LinearIncidentWave::m_omega)
         .def_readonly("m_A", &LinearIncidentWave::m_A);
 
@@ -211,7 +226,12 @@ PYBIND11_MODULE(fshd, m) {
              py::arg("x"))
         .def("RadiationForce", &FS_HydroDynamics::RadiationForce,
              py::arg("last_xddot"))
-        .def("ExcitingForce", &FS_HydroDynamics::ExcitingForce)
+        .def("ExcitingForce", py::overload_cast<>(&FS_HydroDynamics::ExcitingForce))
+        .def("ExcitingForce",
+             py::overload_cast<
+                     int
+                 >(&FS_HydroDynamics::ExcitingForce),
+             py::arg("n"))
 
         .def("ComplexAmplitude",
              py::overload_cast<

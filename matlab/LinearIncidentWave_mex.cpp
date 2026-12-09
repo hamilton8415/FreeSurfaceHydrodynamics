@@ -493,7 +493,7 @@ public:
     }
 
     // ----------------- m_phases -----------------
-    else if (action == "m_omega")
+    else if (action == "m_phases")
     {
       uint64_t handle = inputs[1][0];
       LinearIncidentWave *obj = reinterpret_cast<LinearIncidentWave *>(handle);

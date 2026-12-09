@@ -22,10 +22,10 @@ Inc.SetDepth(1000);
 %Inc.SetToMonoChromatic(A,T,phase,beta);
 %Inc.SetToMonoChromatic(A,.3*T,phase,beta);
 
-Inc.SetToPiersonMoskowitzSpectrum(2*A,beta,50);
+%Inc.SetToPiersonMoskowitzSpectrum(2*A,beta,50);
 %Inc.SetToPiersonMoskowitzSpectrumWithCos2Spreading(2*A,beta, 20.0, 20);
 
-%Inc.SetToBretschneiderSpectrum(2*A,T,beta,5);
+Inc.SetToBretschneiderSpectrum(2*A,T,beta,50);
 %Inc.SetToBretschneiderSpectrumWithCos2Spreading(2*A,T,beta, 50, 20.0, 10);
 
 display(Inc)

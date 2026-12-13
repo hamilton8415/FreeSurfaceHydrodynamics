@@ -136,94 +136,96 @@
 <codeline lineno="74"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>RadiationForce(Eigen::VectorXd<sp/>last_xddot);</highlight></codeline>
 <codeline lineno="75"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>ExcitingForce();</highlight></codeline>
 <codeline lineno="76"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>ExcitingForce(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
-<codeline lineno="77"><highlight class="normal"></highlight></codeline>
-<codeline lineno="78"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>1&gt;<sp/>ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega);</highlight></codeline>
-<codeline lineno="79"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>mode);</highlight></codeline>
-<codeline lineno="80"><highlight class="normal"></highlight></codeline>
-<codeline lineno="81"><highlight class="normal"><sp/><sp/>std::string<sp/><ref refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kindref="member">Version</ref>();</highlight></codeline>
-<codeline lineno="82"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" kindref="member">MajorVersionNumber</ref>();</highlight></codeline>
-<codeline lineno="83"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" kindref="member">MinorVersionNumber</ref>();</highlight></codeline>
-<codeline lineno="84"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" kindref="member">PatchVersionNumber</ref>();</highlight></codeline>
-<codeline lineno="85"><highlight class="normal"></highlight></codeline>
-<codeline lineno="86"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">friend</highlight><highlight class="normal"><sp/>std::ostream<sp/>&amp;</highlight></codeline>
-<codeline lineno="87"><highlight class="normal"><sp/><sp/>operator&lt;&lt;(std::ostream<sp/>&amp;<sp/>out,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FS_HydroDynamics<sp/>&amp;<sp/>f);</highlight></codeline>
-<codeline lineno="88"><highlight class="normal"><sp/><sp/>std::string<sp/>m_fd_filename;</highlight></codeline>
-<codeline lineno="89"><highlight class="normal"><sp/><sp/>std::string<sp/>m_td_filename;</highlight></codeline>
-<codeline lineno="90"><highlight class="normal"><sp/><sp/>std::shared_ptr&lt;IncidentWave&gt;<sp/>_IncWave;</highlight></codeline>
-<codeline lineno="91"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_L{1.0};</highlight></codeline>
-<codeline lineno="92"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_grav{9.81};</highlight></codeline>
-<codeline lineno="93"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_rho{1025};</highlight></codeline>
-<codeline lineno="94"><highlight class="normal"></highlight></codeline>
-<codeline lineno="95"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//Linear<sp/>and<sp/>Viscous<sp/>Damping<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="96"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_b;</highlight></codeline>
-<codeline lineno="97"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_Cd;</highlight></codeline>
-<codeline lineno="98"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_Area;</highlight></codeline>
-<codeline lineno="99"><highlight class="normal"></highlight></codeline>
-<codeline lineno="100"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Frequency<sp/>domain<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="101"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_am_dmp_tps;</highlight></codeline>
-<codeline lineno="102"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_am_dmp_omega;</highlight></codeline>
-<codeline lineno="103"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;&gt;<sp/>fd_A;<sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>fd_A<sp/>is<sp/>a_ij<sp/>in<sp/>Newman<sp/>pp<sp/>295,<sp/>eqn<sp/>152</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="104"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;&gt;<sp/>fd_B;<sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>fd_B<sp/>is<sp/>b_ij<sp/>in<sp/>Newman<sp/>pp<sp/>295,<sp/>eqn<sp/>152</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="105"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>fd_A_inf_freq;</highlight></codeline>
-<codeline lineno="106"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>fd_B_inf_freq;</highlight></codeline>
-<codeline lineno="107"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_tps;</highlight></codeline>
-<codeline lineno="108"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_omega;</highlight></codeline>
-<codeline lineno="109"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_beta;</highlight></codeline>
-<codeline lineno="110"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Mod_Chi;</highlight></codeline>
-<codeline lineno="111"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Pha_Chi;</highlight></codeline>
-<codeline lineno="112"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Re_Chi;</highlight></codeline>
-<codeline lineno="113"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Im_Chi;</highlight></codeline>
-<codeline lineno="114"><highlight class="normal"></highlight></codeline>
-<codeline lineno="115"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>c;<sp/><sp/></highlight><highlight class="comment">//<sp/>Hydrostatics<sp/>that<sp/>depend<sp/>upon<sp/>body<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>ExcitingForce(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>x,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>y,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>yaw_angle);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>ExcitingForce(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>x,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>y,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>yaw_angle,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>1&gt;<sp/>ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>mode);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/>std::string<sp/><ref refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kindref="member">Version</ref>();</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" kindref="member">MajorVersionNumber</ref>();</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" kindref="member">MinorVersionNumber</ref>();</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" kindref="member">PatchVersionNumber</ref>();</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">friend</highlight><highlight class="normal"><sp/>std::ostream<sp/>&amp;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/>operator&lt;&lt;(std::ostream<sp/>&amp;<sp/>out,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FS_HydroDynamics<sp/>&amp;<sp/>f);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/>std::string<sp/>m_fd_filename;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/>std::string<sp/>m_td_filename;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/>std::shared_ptr&lt;IncidentWave&gt;<sp/>_IncWave;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_L{1.0};</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_grav{9.81};</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_rho{1025};</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//Linear<sp/>and<sp/>Viscous<sp/>Damping<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_b;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_Cd;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_Area;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Frequency<sp/>domain<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_am_dmp_tps;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_am_dmp_omega;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;&gt;<sp/>fd_A;<sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>fd_A<sp/>is<sp/>a_ij<sp/>in<sp/>Newman<sp/>pp<sp/>295,<sp/>eqn<sp/>152</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;&gt;<sp/>fd_B;<sp/><sp/></highlight><highlight class="comment">//<sp/>Note:<sp/>fd_B<sp/>is<sp/>b_ij<sp/>in<sp/>Newman<sp/>pp<sp/>295,<sp/>eqn<sp/>152</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>fd_A_inf_freq;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>fd_B_inf_freq;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_tps;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_omega;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>fd_ext_beta;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Mod_Chi;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Pha_Chi;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Re_Chi;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::Matrix&lt;double,<sp/>Eigen::Dynamic,<sp/>1&gt;&gt;<sp/>fd_Im_Chi;</highlight></codeline>
 <codeline lineno="116"><highlight class="normal"></highlight></codeline>
-<codeline lineno="117"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Time<sp/>domain<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="118"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_tau_rad;</highlight></codeline>
-<codeline lineno="119"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_IR_cosint;</highlight></codeline>
-<codeline lineno="120"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_IR_sinint;</highlight></codeline>
-<codeline lineno="121"><highlight class="normal"></highlight></codeline>
-<codeline lineno="122"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_dtau_exc;</highlight></codeline>
-<codeline lineno="123"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_tau_exc;</highlight></codeline>
-<codeline lineno="124"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_IR_exc;</highlight></codeline>
-<codeline lineno="125"><highlight class="normal"></highlight></codeline>
-<codeline lineno="126"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Vectors<sp/>for<sp/>numerical<sp/>integration</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="127"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_dt<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="128"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Eigen::Matrix&lt;Eigen::VectorXd,<sp/>6,<sp/>6&gt;<sp/>m_L_rad;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="129"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_L_rad;</highlight></codeline>
-<codeline lineno="130"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_L_exc;</highlight></codeline>
-<codeline lineno="131"><highlight class="normal"></highlight></codeline>
-<codeline lineno="132"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Storage<sp/>for<sp/>accelerations<sp/>for<sp/>each<sp/>of<sp/>6<sp/>DOF</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="133"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_xddot;</highlight></codeline>
-<codeline lineno="134"><highlight class="normal"></highlight></codeline>
-<codeline lineno="135"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Storage<sp/>for<sp/>wave-elevation<sp/>at<sp/>origin;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="136"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::VectorXd&gt;<sp/>_eta0;</highlight></codeline>
-<codeline lineno="137"><highlight class="normal"></highlight></codeline>
-<codeline lineno="138"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_rad_tstep_index<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="139"><highlight class="normal"><sp/><sp/>std::vector&lt;int&gt;<sp/>_exc_tstep_index;</highlight></codeline>
-<codeline lineno="140"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_n_rad_intpts<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="141"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_n_exc_intpts<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="142"><highlight class="normal"></highlight></codeline>
-<codeline lineno="143"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>wave-elevation<sp/>evaluation<sp/>time;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="144"><highlight class="normal"><sp/><sp/>std::vector&lt;double&gt;<sp/>_t_eta;</highlight></codeline>
-<codeline lineno="145"><highlight class="normal"></highlight></codeline>
-<codeline lineno="147" refid="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" kindref="member">S</ref>;</highlight></codeline>
-<codeline lineno="148"><highlight class="normal"></highlight></codeline>
-<codeline lineno="150" refid="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" kindref="member">S11</ref>;</highlight></codeline>
-<codeline lineno="151"><highlight class="normal"></highlight></codeline>
-<codeline lineno="153" refid="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" kindref="member">S22</ref>;</highlight></codeline>
-<codeline lineno="154"><highlight class="normal"></highlight></codeline>
-<codeline lineno="156" refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref>;</highlight></codeline>
-<codeline lineno="157"><highlight class="normal"></highlight></codeline>
-<codeline lineno="159" refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Vector3d<sp/><ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>;</highlight></codeline>
-<codeline lineno="160"><highlight class="normal"></highlight></codeline>
-<codeline lineno="162" refid="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Vector3d<sp/><ref refid="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" kindref="member">COG</ref>;</highlight></codeline>
-<codeline lineno="163"><highlight class="normal"></highlight></codeline>
-<codeline lineno="165" refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/><ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>;</highlight></codeline>
-<codeline lineno="166"><highlight class="normal"></highlight></codeline>
-<codeline lineno="167"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="168"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>Compute_cij(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
-<codeline lineno="169"><highlight class="normal">};</highlight></codeline>
-<codeline lineno="170"><highlight class="normal"></highlight></codeline>
-<codeline lineno="171"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>FREESURFACEHYDRODYNAMICS__LIB__FS_HYDRODYNAMICS_HPP_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/>c;<sp/><sp/></highlight><highlight class="comment">//<sp/>Hydrostatics<sp/>that<sp/>depend<sp/>upon<sp/>body<sp/>position</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Time<sp/>domain<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_tau_rad;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_IR_cosint;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_IR_sinint;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_dtau_exc;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>m_tau_exc;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_IR_exc;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Vectors<sp/>for<sp/>numerical<sp/>integration</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>m_dt<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Eigen::Matrix&lt;Eigen::VectorXd,<sp/>6,<sp/>6&gt;<sp/>m_L_rad;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/>std::array&lt;std::array&lt;Eigen::VectorXd,<sp/>6&gt;,<sp/>6&gt;<sp/>m_L_rad;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_L_exc;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Storage<sp/>for<sp/>accelerations<sp/>for<sp/>each<sp/>of<sp/>6<sp/>DOF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/>std::array&lt;Eigen::VectorXd,<sp/>6&gt;<sp/>m_xddot;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Storage<sp/>for<sp/>wave-elevation<sp/>at<sp/>origin;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/>std::vector&lt;Eigen::VectorXd&gt;<sp/>_eta0;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_rad_tstep_index<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/>std::vector&lt;int&gt;<sp/>_exc_tstep_index;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_n_rad_intpts<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_n_exc_intpts<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>wave-elevation<sp/>evaluation<sp/>time;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/>std::vector&lt;double&gt;<sp/>_t_eta;</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" kindref="member">S</ref>;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" kindref="member">S11</ref>;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" kindref="member">S22</ref>;</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref>;</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Vector3d<sp/><ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Vector3d<sp/><ref refid="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" kindref="member">COG</ref>;</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167" refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" refkind="member"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;double,<sp/>6,<sp/>6&gt;<sp/><ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>;</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>Compute_cij(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>FREESURFACEHYDRODYNAMICS__LIB__FS_HYDRODYNAMICS_HPP_</highlight><highlight class="normal"></highlight></codeline>
     </programlisting>
     <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp"/>
   </compounddef>

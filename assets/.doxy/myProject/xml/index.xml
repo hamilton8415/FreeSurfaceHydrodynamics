@@ -91,6 +91,8 @@
     <member refid="classFS__HydroDynamics_1ab517028c40747625295c58cd7696daf2" kind="function"><name>RadiationForce</name></member>
     <member refid="classFS__HydroDynamics_1a41401010cd00eb94f48f79d766414e81" kind="function"><name>ExcitingForce</name></member>
     <member refid="classFS__HydroDynamics_1a1f580cb5b7e2530811c43b93b0caa4a0" kind="function"><name>ExcitingForce</name></member>
+    <member refid="classFS__HydroDynamics_1a24a1c884435352507bdebfaf1cba6528" kind="function"><name>ExcitingForce</name></member>
+    <member refid="classFS__HydroDynamics_1a6f9a708928aa4f850d3e11814a0804c6" kind="function"><name>ExcitingForce</name></member>
     <member refid="classFS__HydroDynamics_1a07df8aa13354de57455db17dcbeb6d16" kind="function"><name>ComplexAmplitude</name></member>
     <member refid="classFS__HydroDynamics_1a582e3f62b2452f8b24a23a389375283b" kind="function"><name>ComplexAmplitude</name></member>
     <member refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kind="function"><name>Version</name></member>

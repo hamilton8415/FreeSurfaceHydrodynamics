@@ -108,8 +108,10 @@
 |  Eigen::VectorXd | [**BuoyancyForce**](#function-buoyancyforce) (Eigen::VectorXd x) <br> |
 |  Eigen::Matrix&lt; std::complex&lt; double &gt;, 6, 1 &gt; | [**ComplexAmplitude**](#function-complexamplitude-12) (double omega) <br> |
 |  std::complex&lt; double &gt; | [**ComplexAmplitude**](#function-complexamplitude-22) (double omega, int mode) <br> |
-|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-12) () <br> |
-|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-22) (int n) <br> |
+|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-14) () <br> |
+|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-24) (int n) <br> |
+|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-34) (double x, double y, double yaw\_angle) <br> |
+|  Eigen::VectorXd | [**ExcitingForce**](#function-excitingforce-44) (double x, double y, double yaw\_angle, int n) <br> |
 |   | [**FS\_HydroDynamics**](#function-fs_hydrodynamics-12) () <br> |
 |   | [**FS\_HydroDynamics**](#function-fs_hydrodynamics-22) (double L, double g, double rho) <br> |
 |  double | [**GetTimestepSize**](#function-gettimestepsize) () <br> |
@@ -889,7 +891,7 @@ std::complex< double > FS_HydroDynamics::ComplexAmplitude (
 
 
 
-### function ExcitingForce [1/2]
+### function ExcitingForce [1/4]
 
 ```C++
 Eigen::VectorXd FS_HydroDynamics::ExcitingForce () 
@@ -902,10 +904,45 @@ Eigen::VectorXd FS_HydroDynamics::ExcitingForce ()
 
 
 
-### function ExcitingForce [2/2]
+### function ExcitingForce [2/4]
 
 ```C++
 Eigen::VectorXd FS_HydroDynamics::ExcitingForce (
+    int n
+) 
+```
+
+
+
+
+<hr>
+
+
+
+### function ExcitingForce [3/4]
+
+```C++
+Eigen::VectorXd FS_HydroDynamics::ExcitingForce (
+    double x,
+    double y,
+    double yaw_angle
+) 
+```
+
+
+
+
+<hr>
+
+
+
+### function ExcitingForce [4/4]
+
+```C++
+Eigen::VectorXd FS_HydroDynamics::ExcitingForce (
+    double x,
+    double y,
+    double yaw_angle,
     int n
 ) 
 ```

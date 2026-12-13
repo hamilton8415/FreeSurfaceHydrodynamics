@@ -30,7 +30,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="88" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="88" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="90" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1af7254e9e3b95791cd4157c7665764f73" prot="public" static="no" mutable="no">
         <type>std::string</type>
@@ -44,7 +44,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="89" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="89" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="91" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="91" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ab27a62bc512e6cf3d9b96f0ce27fed14" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classIncidentWave" kindref="compound">IncidentWave</ref> &gt;</type>
@@ -58,7 +58,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="90" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="90" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="92" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="92" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad7fb9180591d7cdaabe8d5c3e73314f8" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -73,7 +73,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="91" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="91" bodyend="91"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="93" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="93" bodyend="93"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1add5775eded1d3c7996b1399e0fca310c" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -88,7 +88,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="92" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="92" bodyend="92"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="94" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="94" bodyend="94"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1af03ed7f7055e6ed0410954ce2a4a6365" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -103,7 +103,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="93" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="93" bodyend="93"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="95" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="95" bodyend="95"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a192562062c153648c9f9de57cf6a2e8a" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -117,7 +117,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="96" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="96" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="98" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="98" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a89f2b9c12fe5db7652a014d9165c773e" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -131,7 +131,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="97" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="97" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="99" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="99" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad3c181cf1a2ec4f897a0c546b154cb91" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -145,7 +145,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="98" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="98" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="100" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ab2f654a207faae7dfcd5098801ae237e" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -159,7 +159,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="101" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="101" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="103" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="103" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad2257b368051b6ee9701e35132a9916a" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -173,7 +173,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="102" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="102" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="104" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="104" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1aba73d0280829cabb077270886cd97e58" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, 6, 6 &gt; &gt;</type>
@@ -187,7 +187,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="103" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="103" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="105" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1aab03e01707b28f6ef3fe0c46ad66ed6b" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, 6, 6 &gt; &gt;</type>
@@ -201,7 +201,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="104" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="104" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="106" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="106" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a9b3136e8e886ba65bb7343feeba4df96" prot="public" static="no" mutable="no">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -215,7 +215,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="105" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="105" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="107" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a481616164afce5bead1f18b80703c1cc" prot="public" static="no" mutable="no">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -229,7 +229,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="106" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="106" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="108" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="108" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a1efb0d257cc3eb332a64632ce571856d" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -243,7 +243,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="107" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="107" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="109" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="109" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1acb5456c897bc39f24ef47eefe20d1f14" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -257,7 +257,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="108" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="108" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="110" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="110" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad15d9ff218944d236f18baf2385d6182" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -271,7 +271,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="109" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="109" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="111" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="111" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ab17160c40f96977b28f95e8f71f32443" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, 1 &gt; &gt;</type>
@@ -285,7 +285,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="110" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="110" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="112" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="112" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad4065ca93071d029639b307ba46c1599" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, 1 &gt; &gt;</type>
@@ -299,7 +299,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="111" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="111" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="113" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="113" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a7e0f6062f6a53ddd0a21b098128e7f52" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, 1 &gt; &gt;</type>
@@ -313,7 +313,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="112" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="112" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="114" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="114" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1af1cda1e1475f78ba5d8cd3c563ae5a14" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, 1 &gt; &gt;</type>
@@ -327,7 +327,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="113" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="113" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="115" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="115" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a3caf89d0bd16d0f2cad9df1867a22616" prot="public" static="no" mutable="no">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -341,7 +341,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="115" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="115" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="117" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="117" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a0350df4d0b210ea80a9a699f833780a7" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -355,7 +355,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="118" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="118" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="120" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="120" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a36911f5bacca17f542c2158989456fcd" prot="public" static="no" mutable="no">
         <type>std::array&lt; std::array&lt; Eigen::VectorXd, 6 &gt;, 6 &gt;</type>
@@ -369,7 +369,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="119" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="119" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="121" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="121" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1aae40a1b36618fb137f78809f77ead3d9" prot="public" static="no" mutable="no">
         <type>std::array&lt; std::array&lt; Eigen::VectorXd, 6 &gt;, 6 &gt;</type>
@@ -383,7 +383,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="120" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="120" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="122" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="122" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a81ec3b8bee9160fc7d40e8ad640d0800" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -397,7 +397,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="122" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="122" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="124" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="124" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1afea5c1d862874faabf00ffad4badd429" prot="public" static="no" mutable="no">
         <type>Eigen::VectorXd</type>
@@ -411,7 +411,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="123" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="123" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="125" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="125" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a6286b21d6bd016bbf2cd13ef4e669a44" prot="public" static="no" mutable="no">
         <type>std::array&lt; Eigen::VectorXd, 6 &gt;</type>
@@ -425,7 +425,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="124" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="124" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="126" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="126" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a2924bf30a112993dbcdad5b86cfdc005" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -440,7 +440,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="127" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="127" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="129" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="129" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a3ecc75708f01c30ac6e0b582a4b67621" prot="public" static="no" mutable="no">
         <type>std::array&lt; std::array&lt; Eigen::VectorXd, 6 &gt;, 6 &gt;</type>
@@ -454,7 +454,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="129" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="129" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="131" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="131" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a3444aff99cb7a3f8967be7d4ff23619b" prot="public" static="no" mutable="no">
         <type>std::array&lt; Eigen::VectorXd, 6 &gt;</type>
@@ -468,7 +468,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="130" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="130" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="132" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="132" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a9114b8ab3360f9adc94d28fcd4fdcc49" prot="public" static="no" mutable="no">
         <type>std::array&lt; Eigen::VectorXd, 6 &gt;</type>
@@ -482,7 +482,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="133" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="133" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="135" column="14" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="135" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1aeb6afa6c797ba29eef09c42fcacad9d7" prot="public" static="no" mutable="no">
         <type>std::vector&lt; Eigen::VectorXd &gt;</type>
@@ -496,7 +496,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="136" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="136" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="138" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="138" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a7908e13512119f15d11160c9a9c8e9c4" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -511,7 +511,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="138" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="138" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="140" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="140" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a14266b90ced9dc94cebb8dff141e42e8" prot="public" static="no" mutable="no">
         <type>std::vector&lt; int &gt;</type>
@@ -525,7 +525,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="139" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="139" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="141" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="141" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a6033f3bfbea1374b3417ebe418904460" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -540,7 +540,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="140" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="140" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="142" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="142" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a1bc260389cb761d9e3f7e5a17a49cc10" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -555,7 +555,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="141" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="141" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="143" column="7" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="143" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a096b2061b90fba54d9523b6f4ca2dc3d" prot="public" static="no" mutable="no">
         <type>std::vector&lt; double &gt;</type>
@@ -569,7 +569,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="144" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="144" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="146" column="15" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="146" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a713864c893135dd6b28a135ca95f15b0" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -584,7 +584,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="147" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="147" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="149" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="149" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1acb38a9876f820860272e1fea66a0360b" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -599,7 +599,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="150" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="150" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="152" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="152" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1ad1b1a5882b2f1397a8aedbd0315cce4e" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -614,7 +614,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="153" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="153" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="155" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="155" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" prot="public" static="no" mutable="no">
         <type>double</type>
@@ -629,7 +629,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="156" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="156" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="158" column="10" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="158" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" prot="public" static="no" mutable="no">
         <type>Eigen::Vector3d</type>
@@ -644,7 +644,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="159" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="159" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="161" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="161" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a37eed84e5768cd8a7cf7eec06018e92b" prot="public" static="no" mutable="no">
         <type>Eigen::Vector3d</type>
@@ -659,7 +659,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="162" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="162" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="164" column="19" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="164" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" prot="public" static="no" mutable="no">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -674,7 +674,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="165" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="165" bodyend="-1"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="167" column="17" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="167" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -690,7 +690,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="32" column="3" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="53" bodyend="61"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="32" column="3" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="56" bodyend="64"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ae16e068749f4c6a0869f5740f353b8a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -716,7 +716,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="33" column="3" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="64" bodyend="73"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="33" column="3" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="66" bodyend="75"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a5bdee5f0c381d55b761248fd113b45df" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -734,7 +734,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="35" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="76" bodyend="79"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="35" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="77" bodyend="80"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1afb76ee35fbddd9c863d7a27d78733ff3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -752,7 +752,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="36" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="81" bodyend="84"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="36" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="82" bodyend="85"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ab4e7dc3813ff6c24326ecca76bec9b63" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -770,7 +770,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="38" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="86" bodyend="89"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="38" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="87" bodyend="90"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ae8b2c141c2da01da430c82560f18084a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -791,7 +791,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="40" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="96" bodyend="214"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="40" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="97" bodyend="237"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ae5ffba00fa8f4e412bf3cba008ee8bc0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -812,7 +812,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="41" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="221" bodyend="297"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="41" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="244" bodyend="337"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a667d88624ba5fe02b551fac27b98030b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -826,7 +826,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="42" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="299" bodyend="410"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="42" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="339" bodyend="450"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1aa9859ef8a11c56193ff24d1b536bfc98" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -840,7 +840,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="43" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="412" bodyend="474"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="43" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="452" bodyend="519"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -867,7 +867,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="45" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="478" bodyend="497"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="45" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="523" bodyend="542"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a1a559c336ca4e223da7886289ab706f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -885,7 +885,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="46" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="499" bodyend="509"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="46" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="544" bodyend="556"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -912,7 +912,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="48" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="515" bodyend="535"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="48" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="561" bodyend="581"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a0eb89826e81034da424b272eb49620dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::Matrix&lt; double, 6, 6 &gt;</type>
@@ -931,7 +931,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="49" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="540" bodyend="551"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="49" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="586" bodyend="599"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::complex&lt; double &gt;</type>
@@ -954,7 +954,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="51" column="16" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="557" bodyend="579"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="51" column="16" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="604" bodyend="628"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a9d336f34b7e9c55b844dbbd8a33a345e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::Matrix&lt; std::complex&lt; double &gt;, 6, 1 &gt;</type>
@@ -973,7 +973,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="52" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="585" bodyend="595"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="52" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="633" bodyend="644"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ab542b453c38c5ae0fee55f9ee33d1e16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -991,7 +991,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="54" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="679" bodyend="758"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="54" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="726" bodyend="809"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1aa6faef81cb6d3fb889e01060a5b2c2d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>double</type>
@@ -1005,7 +1005,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="55" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="674" bodyend="677"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="55" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="721" bodyend="724"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ab5cf74fabb74b96b31643b94685e96ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1023,7 +1023,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="57" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="648" bodyend="654"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="57" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="697" bodyend="703"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a2f7cfd1aa02d0b86e9fc03021e2b4641" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1041,7 +1041,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="58" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="656" bodyend="662"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="58" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="705" bodyend="711"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a3c3a05e8cd729a1cbdc2a54e7db1cb12" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1059,7 +1059,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="59" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="664" bodyend="670"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="59" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="713" bodyend="719"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a8f2131f867bf61643a7a3da94ae1fac8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1085,7 +1085,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="61" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="607" bodyend="613"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="61" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="656" bodyend="662"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a6837bc18136cb73d9255310347454e2d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1111,7 +1111,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="62" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="621" bodyend="627"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="62" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="670" bodyend="676"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1afadd7974f75da9c35514d8b3011fd024" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1137,7 +1137,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="63" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="629" bodyend="634"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="63" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="678" bodyend="683"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a751a61613790cb510278fc5b8a86f297" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1155,7 +1155,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="64" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="615" bodyend="619"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="64" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="664" bodyend="668"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ac1efaded0f357e20bdc8fcbf4ca4bdf0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1173,7 +1173,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="65" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="636" bodyend="641"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="65" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="685" bodyend="690"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1aade32d919eb4d8f29fd3263a4f416786" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1191,7 +1191,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="66" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="643" bodyend="646"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="66" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="692" bodyend="695"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1adc45698f69cba0e122e8520d3b956ca5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1216,7 +1216,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="68" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="978" bodyend="984"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="68" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1076" bodyend="1082"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1af7f4f503950c37daaabed33149f1b0e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1234,7 +1234,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="70" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="842" bodyend="847"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="70" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="931" bodyend="936"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a31d62c2388a60fde5c58f419a4b298f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1252,7 +1252,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="71" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="833" bodyend="838"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="71" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="922" bodyend="927"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a52d14a7572f1944bb217f0216befa017" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1270,7 +1270,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="72" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="851" bodyend="859"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="72" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="940" bodyend="948"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1adac38d7951fda11b11e8867c21a9cd67" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1288,7 +1288,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="73" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="875" bodyend="884"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="73" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="964" bodyend="973"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ab517028c40747625295c58cd7696daf2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1306,7 +1306,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="74" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="886" bodyend="933"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="74" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="975" bodyend="1031"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a41401010cd00eb94f48f79d766414e81" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1320,7 +1320,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="75" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="760" bodyend="782"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="75" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="811" bodyend="814"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a1f580cb5b7e2530811c43b93b0caa4a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::VectorXd</type>
@@ -1338,7 +1338,63 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="76" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="784" bodyend="828"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="76" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="842" bodyend="845"/>
+      </memberdef>
+      <memberdef kind="function" id="classFS__HydroDynamics_1a24a1c884435352507bdebfaf1cba6528" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::VectorXd</type>
+        <definition>Eigen::VectorXd FS_HydroDynamics::ExcitingForce</definition>
+        <argsstring>(double x, double y, double yaw_angle)</argsstring>
+        <name>ExcitingForce</name>
+        <qualifiedname>FS_HydroDynamics::ExcitingForce</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>yaw_angle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="77" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="816" bodyend="840"/>
+      </memberdef>
+      <memberdef kind="function" id="classFS__HydroDynamics_1a6f9a708928aa4f850d3e11814a0804c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::VectorXd</type>
+        <definition>Eigen::VectorXd FS_HydroDynamics::ExcitingForce</definition>
+        <argsstring>(double x, double y, double yaw_angle, int n)</argsstring>
+        <name>ExcitingForce</name>
+        <qualifiedname>FS_HydroDynamics::ExcitingForce</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>yaw_angle</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="78" column="19" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="847" bodyend="918"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a07df8aa13354de57455db17dcbeb6d16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Eigen::Matrix&lt; std::complex&lt; double &gt;, 6, 1 &gt;</type>
@@ -1356,7 +1412,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="78" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="935" bodyend="946"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="80" column="17" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1033" bodyend="1044"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a582e3f62b2452f8b24a23a389375283b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::complex&lt; double &gt;</type>
@@ -1378,7 +1434,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="79" column="16" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="948" bodyend="958"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="81" column="16" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1046" bodyend="1056"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1393,7 +1449,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="81" column="15" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="987" bodyend="987"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="83" column="15" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1085" bodyend="1085"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1408,7 +1464,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="82" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="990" bodyend="990"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="84" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1088" bodyend="1088"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1423,7 +1479,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="83" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="993" bodyend="993"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="85" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1091" bodyend="1091"/>
       </memberdef>
       <memberdef kind="function" id="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -1438,7 +1494,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="84" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="996" bodyend="996"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="86" column="7" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1094" bodyend="1094"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="friend">
@@ -1462,7 +1518,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="86" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="960" bodyend="975"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="88" column="10" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1058" bodyend="1074"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -1481,14 +1537,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="168" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="597" bodyend="605"/>
+        <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="170" column="8" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="646" bodyend="654"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="28" column="1" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="29" bodyend="169"/>
+    <location file="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" line="28" column="1" bodyfile="include/FreeSurfaceHydrodynamics/FS_Hydrodynamics.hpp" bodystart="29" bodyend="171"/>
     <listofallmembers>
       <member refid="classFS__HydroDynamics_1aeb6afa6c797ba29eef09c42fcacad9d7" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>_eta0</name></member>
       <member refid="classFS__HydroDynamics_1a14266b90ced9dc94cebb8dff141e42e8" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>_exc_tstep_index</name></member>
@@ -1509,6 +1565,8 @@
       <member refid="classFS__HydroDynamics_1a96f2dee01d71b5605869a8dffb04edd3" prot="private" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>Compute_cij</name></member>
       <member refid="classFS__HydroDynamics_1a41401010cd00eb94f48f79d766414e81" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>ExcitingForce</name></member>
       <member refid="classFS__HydroDynamics_1a1f580cb5b7e2530811c43b93b0caa4a0" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>ExcitingForce</name></member>
+      <member refid="classFS__HydroDynamics_1a24a1c884435352507bdebfaf1cba6528" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>ExcitingForce</name></member>
+      <member refid="classFS__HydroDynamics_1a6f9a708928aa4f850d3e11814a0804c6" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>ExcitingForce</name></member>
       <member refid="classFS__HydroDynamics_1aba73d0280829cabb077270886cd97e58" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>fd_A</name></member>
       <member refid="classFS__HydroDynamics_1a9b3136e8e886ba65bb7343feeba4df96" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>fd_A_inf_freq</name></member>
       <member refid="classFS__HydroDynamics_1ad2257b368051b6ee9701e35132a9916a" prot="public" virt="non-virtual"><scope>FS_HydroDynamics</scope><name>fd_am_dmp_omega</name></member>

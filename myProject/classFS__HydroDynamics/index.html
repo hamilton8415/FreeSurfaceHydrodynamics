@@ -1186,10 +1186,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#function-excitingforce-12" class="md-nav__link">
+  <a href="#function-excitingforce-14" class="md-nav__link">
     <span class="md-ellipsis">
       
-        function ExcitingForce [1/2]
+        function ExcitingForce [1/4]
       
     </span>
   </a>
@@ -1197,10 +1197,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#function-excitingforce-22" class="md-nav__link">
+  <a href="#function-excitingforce-24" class="md-nav__link">
     <span class="md-ellipsis">
       
-        function ExcitingForce [2/2]
+        function ExcitingForce [2/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-excitingforce-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function ExcitingForce [3/4]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-excitingforce-44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function ExcitingForce [4/4]
       
     </span>
   </a>
@@ -1845,11 +1867,19 @@
 </tr>
 <tr>
 <td style="text-align: right;">Eigen::VectorXd</td>
-<td style="text-align: left;"><a href="#function-excitingforce-12"><strong>ExcitingForce</strong></a> () <br></td>
+<td style="text-align: left;"><a href="#function-excitingforce-14"><strong>ExcitingForce</strong></a> () <br></td>
 </tr>
 <tr>
 <td style="text-align: right;">Eigen::VectorXd</td>
-<td style="text-align: left;"><a href="#function-excitingforce-22"><strong>ExcitingForce</strong></a> (int n) <br></td>
+<td style="text-align: left;"><a href="#function-excitingforce-24"><strong>ExcitingForce</strong></a> (int n) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">Eigen::VectorXd</td>
+<td style="text-align: left;"><a href="#function-excitingforce-34"><strong>ExcitingForce</strong></a> (double x, double y, double yaw_angle) <br></td>
+</tr>
+<tr>
+<td style="text-align: right;">Eigen::VectorXd</td>
+<td style="text-align: left;"><a href="#function-excitingforce-44"><strong>ExcitingForce</strong></a> (double x, double y, double yaw_angle, int n) <br></td>
 </tr>
 <tr>
 <td style="text-align: right;"></td>
@@ -2270,13 +2300,32 @@
 </code></pre></div>
 <hr>
 
-<h3 id="function-excitingforce-12">function ExcitingForce [1/2]<a class="headerlink" href="#function-excitingforce-12" title="Permanent link">&para;</a></h3>
+<h3 id="function-excitingforce-14">function ExcitingForce [1/4]<a class="headerlink" href="#function-excitingforce-14" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="w"> </span><span class="n">FS_HydroDynamics</span><span class="o">::</span><span class="n">ExcitingForce</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
 </code></pre></div>
 <hr>
 
-<h3 id="function-excitingforce-22">function ExcitingForce [2/2]<a class="headerlink" href="#function-excitingforce-22" title="Permanent link">&para;</a></h3>
+<h3 id="function-excitingforce-24">function ExcitingForce [2/4]<a class="headerlink" href="#function-excitingforce-24" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="w"> </span><span class="n">FS_HydroDynamics</span><span class="o">::</span><span class="n">ExcitingForce</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-excitingforce-34">function ExcitingForce [3/4]<a class="headerlink" href="#function-excitingforce-34" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="w"> </span><span class="n">FS_HydroDynamics</span><span class="o">::</span><span class="n">ExcitingForce</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">yaw_angle</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+<hr>
+
+<h3 id="function-excitingforce-44">function ExcitingForce [4/4]<a class="headerlink" href="#function-excitingforce-44" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">Eigen</span><span class="o">::</span><span class="n">VectorXd</span><span class="w"> </span><span class="n">FS_HydroDynamics</span><span class="o">::</span><span class="n">ExcitingForce</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">yaw_angle</span><span class="p">,</span>
 <span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span>
 <span class="p">)</span><span class="w"> </span>
 </code></pre></div>

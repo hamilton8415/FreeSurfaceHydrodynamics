@@ -74,6 +74,8 @@ public:
   Eigen::VectorXd RadiationForce(Eigen::VectorXd last_xddot);
   Eigen::VectorXd ExcitingForce();
   Eigen::VectorXd ExcitingForce(int n);
+  Eigen::VectorXd ExcitingForce(double x, double y, double yaw_angle);
+  Eigen::VectorXd ExcitingForce(double x, double y, double yaw_angle, int n);
 
   Eigen::Matrix<std::complex<double>, 6, 1> ComplexAmplitude(double omega);
   std::complex<double> ComplexAmplitude(double omega, int mode);

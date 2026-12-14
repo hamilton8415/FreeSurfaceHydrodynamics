@@ -1,3 +1,57 @@
+[project]
+name = "fshd"
+version = "1.5.0"
+description = "A Python wrapper for FreeSurfaceHydrodynamics"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Michael Anderson", email = "anderson@mbari.org" },
+]
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "ode>=0.4.0",
+    "pandas>=3.0.5",
+    "scipy>=1.18.1",
+    "xarray>=2026.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hamilton8415/FreeSurfaceHydrodynamics"
+
+[project.scripts]
+fshd_buoyancyforce_example = "fshd.examples.buoyancyforce:main"
+fshd_excitingforce_example = "fshd.examples.excitingforce:main"
+fshd_gravityforce_example = "fshd.examples.gravityforce:main"
+fshd_incidentwave_example = "fshd.examples.incidentwave:main"
+fshd_motion_example = "fshd.examples.motion:main"
+fshd_plotcoeffs_example = "fshd.examples.plotcoeffs:main"
+fshd_radiationforce_example = "fshd.examples.radiationforce:main"
+fshd_customspectrum_example = "fshd.examples.customspectrum:main"
+
 [build-system]
 requires = ["setuptools", "build"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = [
+    "fshd",
+    "fshd.examples",
+    "fshd.examples.example_hydrodynamic_coeffs",
+    "fshd.examples.example_incwave_spectra",
+]
+include-package-data = true
+
+[tool.setuptools.package-data]
+fshd = ["*.so"]
+"fshd.examples.example_hydrodynamic_coeffs" = [
+    "BuoyA5.1",
+    "BuoyA5.3",
+    "BuoyA5_IR.1",
+    "BuoyA5_JR.3",
+    "BuoyA5_pan.dat",
+]
+"fshd.examples.example_incwave_spectra" = ["incwavespectra.json"]
+"*" = ["README.md"]

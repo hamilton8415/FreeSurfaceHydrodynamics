@@ -947,17 +947,7 @@ Eigen::VectorXd FS_HydroDynamics::GravityForce(Eigen::VectorXd x)
   return F_G;
 }
 
-// Returns force and moment due to gravity in the body frame,
-//  as applied at the origin of water-plane.
-//  Eigen::VectorXd FS_HydroDynamics::GravityForce(Eigen::VectorXd x)
-//  {
-//    Eigen::VectorXd F_G(6);
-//    F_G.setZero();
-//    F_G(2) = -this->m_grav * this->M(0, 0);
-//    F_G(3) = this->m_grav * this->M(0, 0) * (this->COG(2) * sin(x(3)));
-//    F_G(4) = this->m_grav * this->M(0, 0) * (this->COG(2) * sin(x(4)));
-//    return F_G;
-//  }
+
 
 // Returns linearized buoyancy force and moment in the body frame,
 //  as applied at the origin of water-plane.

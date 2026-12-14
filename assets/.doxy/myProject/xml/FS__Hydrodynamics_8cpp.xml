@@ -197,7 +197,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/FS_Hydrodynamics.cpp" line="1058" column="1" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1058" bodyend="1074"/>
+        <location file="src/FS_Hydrodynamics.cpp" line="1048" column="1" bodyfile="src/FS_Hydrodynamics.cpp" bodystart="1048" bodyend="1064"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -1129,147 +1129,137 @@
 <codeline lineno="947"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>F_G;</highlight></codeline>
 <codeline lineno="948"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="949"><highlight class="normal"></highlight></codeline>
-<codeline lineno="950"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Returns<sp/>force<sp/>and<sp/>moment<sp/>due<sp/>to<sp/>gravity<sp/>in<sp/>the<sp/>body<sp/>frame,</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="951"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>as<sp/>applied<sp/>at<sp/>the<sp/>origin<sp/>of<sp/>water-plane.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="952"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>Eigen::VectorXd<sp/>FS_HydroDynamics::GravityForce(Eigen::VectorXd<sp/>x)</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="953"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>{</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="954"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>Eigen::VectorXd<sp/>F_G(6);</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="955"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>F_G.setZero();</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="956"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>F_G(2)<sp/>=<sp/>-this-&gt;m_grav<sp/>*<sp/>this-&gt;M(0,<sp/>0);</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="957"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>F_G(3)<sp/>=<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;M(0,<sp/>0)<sp/>*<sp/>(this-&gt;COG(2)<sp/>*<sp/>sin(x(3)));</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="958"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>F_G(4)<sp/>=<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;M(0,<sp/>0)<sp/>*<sp/>(this-&gt;COG(2)<sp/>*<sp/>sin(x(4)));</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="959"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>return<sp/>F_G;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="960"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="961"><highlight class="normal"></highlight></codeline>
-<codeline lineno="962"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Returns<sp/>linearized<sp/>buoyancy<sp/>force<sp/>and<sp/>moment<sp/>in<sp/>the<sp/>body<sp/>frame,</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="963"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>as<sp/>applied<sp/>at<sp/>the<sp/>origin<sp/>of<sp/>water-plane.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="964"><highlight class="normal">Eigen::VectorXd<sp/>FS_HydroDynamics::BuoyancyForce(Eigen::VectorXd<sp/>x)</highlight></codeline>
-<codeline lineno="965"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="966"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>F_B(6);</highlight></codeline>
-<codeline lineno="967"><highlight class="normal"><sp/><sp/>F_B.setZero();</highlight></codeline>
-<codeline lineno="968"><highlight class="normal"><sp/><sp/>F_B(2)<sp/>=<sp/>this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref>;</highlight></codeline>
-<codeline lineno="969"><highlight class="normal"><sp/><sp/>F_B(3)<sp/>=<sp/>this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref><sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>(1);</highlight></codeline>
-<codeline lineno="970"><highlight class="normal"><sp/><sp/>F_B(4)<sp/>=<sp/>-this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref><sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>(0);</highlight></codeline>
-<codeline lineno="971"><highlight class="normal"><sp/><sp/>F_B<sp/>=<sp/>F_B<sp/>-<sp/>this-&gt;c<sp/>*<sp/>x;</highlight></codeline>
-<codeline lineno="972"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>F_B;</highlight></codeline>
-<codeline lineno="973"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="974"><highlight class="normal"></highlight></codeline>
-<codeline lineno="975"><highlight class="normal">Eigen::VectorXd<sp/>FS_HydroDynamics::RadiationForce(Eigen::VectorXd<sp/>last_xddot)</highlight></codeline>
-<codeline lineno="976"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="977"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>RadiationForces(6);</highlight></codeline>
-<codeline lineno="978"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>6;<sp/>i++)</highlight></codeline>
-<codeline lineno="979"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
-<codeline lineno="980"><highlight class="normal"><sp/><sp/><sp/><sp/>RadiationForces(i)<sp/>=<sp/>0.0;<sp/></highlight><highlight class="comment">//<sp/>set<sp/>to<sp/>zero.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="981"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
-<codeline lineno="982"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>There<sp/>is<sp/>no<sp/>memory<sp/>contribution<sp/>at<sp/>the<sp/>first<sp/>timestep,<sp/>so<sp/>no</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="983"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>need<sp/>to<sp/>compute<sp/>the<sp/>convolution<sp/>integrals<sp/>the<sp/>first<sp/>time.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="984"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>&lt;=<sp/>STORAGE_MULTIPLIER<sp/>*<sp/>_n_rad_intpts<sp/>-<sp/>2)</highlight></codeline>
-<codeline lineno="985"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
-<codeline lineno="986"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;<sp/>j++)</highlight></codeline>
+<codeline lineno="950"><highlight class="normal"></highlight></codeline>
+<codeline lineno="951"><highlight class="normal"></highlight></codeline>
+<codeline lineno="952"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Returns<sp/>linearized<sp/>buoyancy<sp/>force<sp/>and<sp/>moment<sp/>in<sp/>the<sp/>body<sp/>frame,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="953"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>as<sp/>applied<sp/>at<sp/>the<sp/>origin<sp/>of<sp/>water-plane.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="954"><highlight class="normal">Eigen::VectorXd<sp/>FS_HydroDynamics::BuoyancyForce(Eigen::VectorXd<sp/>x)</highlight></codeline>
+<codeline lineno="955"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="956"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>F_B(6);</highlight></codeline>
+<codeline lineno="957"><highlight class="normal"><sp/><sp/>F_B.setZero();</highlight></codeline>
+<codeline lineno="958"><highlight class="normal"><sp/><sp/>F_B(2)<sp/>=<sp/>this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref>;</highlight></codeline>
+<codeline lineno="959"><highlight class="normal"><sp/><sp/>F_B(3)<sp/>=<sp/>this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref><sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>(1);</highlight></codeline>
+<codeline lineno="960"><highlight class="normal"><sp/><sp/>F_B(4)<sp/>=<sp/>-this-&gt;m_rho<sp/>*<sp/>this-&gt;m_grav<sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a67a99f5858dc49285faa4415d1b272d8" kindref="member">Vol</ref><sp/>*<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a94eb442b49b469109c82cd6ecbda66fc" kindref="member">COB</ref>(0);</highlight></codeline>
+<codeline lineno="961"><highlight class="normal"><sp/><sp/>F_B<sp/>=<sp/>F_B<sp/>-<sp/>this-&gt;c<sp/>*<sp/>x;</highlight></codeline>
+<codeline lineno="962"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>F_B;</highlight></codeline>
+<codeline lineno="963"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="964"><highlight class="normal"></highlight></codeline>
+<codeline lineno="965"><highlight class="normal">Eigen::VectorXd<sp/>FS_HydroDynamics::RadiationForce(Eigen::VectorXd<sp/>last_xddot)</highlight></codeline>
+<codeline lineno="966"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="967"><highlight class="normal"><sp/><sp/>Eigen::VectorXd<sp/>RadiationForces(6);</highlight></codeline>
+<codeline lineno="968"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>6;<sp/>i++)</highlight></codeline>
+<codeline lineno="969"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="970"><highlight class="normal"><sp/><sp/><sp/><sp/>RadiationForces(i)<sp/>=<sp/>0.0;<sp/></highlight><highlight class="comment">//<sp/>set<sp/>to<sp/>zero.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="971"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="972"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>There<sp/>is<sp/>no<sp/>memory<sp/>contribution<sp/>at<sp/>the<sp/>first<sp/>timestep,<sp/>so<sp/>no</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="973"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>need<sp/>to<sp/>compute<sp/>the<sp/>convolution<sp/>integrals<sp/>the<sp/>first<sp/>time.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="974"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>&lt;=<sp/>STORAGE_MULTIPLIER<sp/>*<sp/>_n_rad_intpts<sp/>-<sp/>2)</highlight></codeline>
+<codeline lineno="975"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="976"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;<sp/>j++)</highlight></codeline>
+<codeline lineno="977"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="978"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j](_rad_tstep_index)<sp/>=<sp/>0;<sp/></highlight><highlight class="comment">//<sp/>This<sp/>is<sp/>unknown<sp/>at<sp/>this<sp/>timestep,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="979"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>but<sp/>can<sp/>be<sp/>set<sp/>to<sp/>zero<sp/>since<sp/>L_rad(tau<sp/>=<sp/>0)<sp/>=<sp/>0<sp/>always</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="980"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>&lt;<sp/>m_xddot[j].size()<sp/>-<sp/>1)</highlight></codeline>
+<codeline lineno="981"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="982"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j](_rad_tstep_index<sp/>+<sp/>1)<sp/>=</highlight></codeline>
+<codeline lineno="983"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>last_xddot(j);<sp/></highlight><highlight class="comment">//<sp/>Store<sp/>xddot<sp/>from<sp/>last<sp/>timestep</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="984"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="985"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="986"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>6;<sp/>i++)</highlight></codeline>
 <codeline lineno="987"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="988"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j](_rad_tstep_index)<sp/>=<sp/>0;<sp/></highlight><highlight class="comment">//<sp/>This<sp/>is<sp/>unknown<sp/>at<sp/>this<sp/>timestep,</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="989"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>but<sp/>can<sp/>be<sp/>set<sp/>to<sp/>zero<sp/>since<sp/>L_rad(tau<sp/>=<sp/>0)<sp/>=<sp/>0<sp/>always</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="990"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>&lt;<sp/>m_xddot[j].size()<sp/>-<sp/>1)</highlight></codeline>
-<codeline lineno="991"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="992"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j](_rad_tstep_index<sp/>+<sp/>1)<sp/>=</highlight></codeline>
-<codeline lineno="993"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>last_xddot(j);<sp/></highlight><highlight class="comment">//<sp/>Store<sp/>xddot<sp/>from<sp/>last<sp/>timestep</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="994"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="995"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="996"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>6;<sp/>i++)</highlight></codeline>
-<codeline lineno="997"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="998"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;</highlight></codeline>
-<codeline lineno="999"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>j++)<sp/></highlight><highlight class="comment">//<sp/>Sum<sp/>up<sp/>convolution<sp/>integrals,<sp/>no<sp/>need<sp/>to<sp/>adjust<sp/>ends<sp/>in<sp/>trap</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1000"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>rule<sp/>since<sp/>integrand<sp/>there<sp/>is<sp/>zero.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1001"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(m_L_rad[i][j].size()<sp/>&gt;<sp/>0)</highlight></codeline>
-<codeline lineno="1002"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="1003"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>num_int_pts<sp/>=<sp/>m_xddot[j].size()<sp/>-<sp/>_rad_tstep_index;</highlight></codeline>
-<codeline lineno="1004"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(num_int_pts<sp/>&gt;<sp/>_n_rad_intpts)</highlight></codeline>
-<codeline lineno="1005"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>Sufficiently<sp/>into<sp/>simulation<sp/>that</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1006"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>entire<sp/>IRF<sp/>can<sp/>be<sp/>used.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1007"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>num_int_pts<sp/>=<sp/>_n_rad_intpts;</highlight></codeline>
-<codeline lineno="1008"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1009"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>RadiationForces(i)<sp/>+=</highlight></codeline>
-<codeline lineno="1010"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_L_rad[i][j]</highlight></codeline>
-<codeline lineno="1011"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.head(num_int_pts)</highlight></codeline>
-<codeline lineno="1012"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.dot(m_xddot[j].segment(_rad_tstep_index,<sp/>num_int_pts));</highlight></codeline>
-<codeline lineno="1013"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1014"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1015"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1016"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1017"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1018"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Decrement<sp/>timestep<sp/>index<sp/>and<sp/>shift<sp/>stored<sp/>xddot<sp/>data<sp/>if<sp/>needed.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1019"><highlight class="normal"><sp/><sp/>_rad_tstep_index--;</highlight></codeline>
-<codeline lineno="1020"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>==<sp/>0)</highlight></codeline>
-<codeline lineno="1021"><highlight class="normal"><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>At<sp/>beginning<sp/>of<sp/>allocated<sp/>storage.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1022"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;<sp/>j++)</highlight></codeline>
-<codeline lineno="1023"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>Copy<sp/>most<sp/>recent<sp/>xdddot<sp/>data<sp/>to<sp/>end<sp/>of</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1024"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>acceleration<sp/>storage<sp/>vector.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1025"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j].tail(_n_rad_intpts)<sp/>=<sp/>m_xddot[j].head(_n_rad_intpts);</highlight></codeline>
-<codeline lineno="1026"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1027"><highlight class="normal"><sp/><sp/><sp/><sp/>_rad_tstep_index<sp/>=<sp/>STORAGE_MULTIPLIER<sp/>*<sp/>_n_rad_intpts<sp/>-<sp/>_n_rad_intpts;</highlight></codeline>
-<codeline lineno="1028"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
-<codeline lineno="1029"><highlight class="normal"><sp/><sp/>RadiationForces<sp/>*=<sp/>this-&gt;m_dt;</highlight></codeline>
-<codeline lineno="1030"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>RadiationForces;</highlight></codeline>
-<codeline lineno="1031"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="1032"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1033"><highlight class="normal">Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>1&gt;<sp/>FS_HydroDynamics::ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega)</highlight></codeline>
-<codeline lineno="1034"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="1035"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>i<sp/>=<sp/>{0,<sp/>1};</highlight></codeline>
-<codeline lineno="1036"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>A<sp/>=<sp/><ref refid="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" kindref="member">AddedMass</ref>(omega);</highlight></codeline>
-<codeline lineno="1037"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>B<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" kindref="member">RadiationDamping</ref>(omega);</highlight></codeline>
-<codeline lineno="1038"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>Chi<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" kindref="member">WaveExcitingForceComponents</ref>(omega);</highlight></codeline>
-<codeline lineno="1039"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>6&gt;<sp/>LinDamping;</highlight></codeline>
-<codeline lineno="1040"><highlight class="normal"><sp/><sp/>LinDamping<sp/>=<sp/>m_b.asDiagonal();</highlight></codeline>
-<codeline lineno="1041"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>6&gt;<sp/>C;</highlight></codeline>
-<codeline lineno="1042"><highlight class="normal"><sp/><sp/>C<sp/>=<sp/>-pow(omega,<sp/>2)<sp/>*<sp/>(A<sp/>+<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>)<sp/>+<sp/>i<sp/>*<sp/>omega<sp/>*<sp/>B<sp/>+<sp/>i<sp/>*<sp/>LinDamping<sp/>+<sp/>this-&gt;c;</highlight></codeline>
-<codeline lineno="1043"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>C.inverse()<sp/>*<sp/>Chi;</highlight></codeline>
-<codeline lineno="1044"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="1045"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1046"><highlight class="normal">std::complex&lt;double&gt;<sp/>FS_HydroDynamics::ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j)</highlight></codeline>
-<codeline lineno="1047"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="1048"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>A<sp/>=<sp/><ref refid="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" kindref="member">AddedMass</ref>(omega);</highlight></codeline>
-<codeline lineno="1049"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>B<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" kindref="member">RadiationDamping</ref>(omega);</highlight></codeline>
-<codeline lineno="1050"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>Chi<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" kindref="member">WaveExcitingForceComponents</ref>(omega);</highlight></codeline>
-<codeline lineno="1051"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>i<sp/>=<sp/>{0,<sp/>1};</highlight></codeline>
-<codeline lineno="1052"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>Xi;</highlight></codeline>
-<codeline lineno="1053"><highlight class="normal"><sp/><sp/>Xi<sp/>=<sp/>Chi(j)<sp/>/</highlight></codeline>
-<codeline lineno="1054"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(-pow(omega,<sp/>2)<sp/>*<sp/>(A(j,<sp/>j)<sp/>+<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>(j,<sp/>j))<sp/>+<sp/>i<sp/>*<sp/>omega<sp/>*<sp/>B(j,<sp/>j)<sp/>+<sp/>i<sp/>*<sp/>m_b(j)<sp/>+<sp/>this-&gt;c(j,<sp/>j));</highlight></codeline>
-<codeline lineno="1055"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Xi;</highlight></codeline>
-<codeline lineno="1056"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="1057"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1058"><highlight class="normal">std::ostream<sp/>&amp;operator&lt;&lt;(std::ostream<sp/>&amp;out,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics" kindref="compound">FS_HydroDynamics</ref><sp/>&amp;f)</highlight></codeline>
-<codeline lineno="1059"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="1060"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>Freq<sp/>Domain<sp/>File<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_fd_filename<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;.1&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1061"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>L<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_L<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1062"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>gravity<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_grav<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1063"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>rho<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_rho<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1064"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1065"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#tps<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.fd_am_dmp_tps.transpose()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1066"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#omega<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.fd_am_dmp_omega.transpose()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1067"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#inf<sp/>freq<sp/>fd_A<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
-<codeline lineno="1068"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>f.fd_A[0]<sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
-<codeline lineno="1069"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1070"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#inf<sp/>freq<sp/>fd_B<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
-<codeline lineno="1071"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>f.fd_B[0]<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="1072"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1073"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>out;<sp/></highlight><highlight class="comment">//<sp/>return<sp/>std::ostream<sp/>so<sp/>we<sp/>can<sp/>chain<sp/>calls<sp/>to<sp/>operator&lt;&lt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="1074"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="1075"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1076"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>FS_HydroDynamics::operator()(</highlight></codeline>
-<codeline lineno="1077"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;double&gt;<sp/>&amp;x,<sp/>std::vector&lt;double&gt;<sp/>&amp;dxdt,</highlight></codeline>
-<codeline lineno="1078"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/></highlight><highlight class="comment">/*<sp/>t<sp/>*/</highlight><highlight class="normal">)</highlight></codeline>
-<codeline lineno="1079"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="1080"><highlight class="normal"><sp/><sp/>dxdt[0]<sp/>=<sp/>x[1];</highlight></codeline>
-<codeline lineno="1081"><highlight class="normal"><sp/><sp/>dxdt[1]<sp/>=<sp/>-x[0]<sp/>-<sp/>m_gam<sp/>*<sp/>x[1];</highlight></codeline>
-<codeline lineno="1082"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="1083"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1085"><highlight class="normal">std::string<sp/><ref refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kindref="member">FS_HydroDynamics::Version</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER;<sp/>}</highlight></codeline>
-<codeline lineno="1086"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1088"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" kindref="member">FS_HydroDynamics::MajorVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_MAJOR;<sp/>}</highlight></codeline>
-<codeline lineno="1089"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1091"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" kindref="member">FS_HydroDynamics::MinorVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_MINOR;<sp/>}</highlight></codeline>
-<codeline lineno="1092"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1094"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" kindref="member">FS_HydroDynamics::PatchVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_PATCH;<sp/>}</highlight></codeline>
+<codeline lineno="988"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;</highlight></codeline>
+<codeline lineno="989"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>j++)<sp/></highlight><highlight class="comment">//<sp/>Sum<sp/>up<sp/>convolution<sp/>integrals,<sp/>no<sp/>need<sp/>to<sp/>adjust<sp/>ends<sp/>in<sp/>trap</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="990"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>rule<sp/>since<sp/>integrand<sp/>there<sp/>is<sp/>zero.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="991"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(m_L_rad[i][j].size()<sp/>&gt;<sp/>0)</highlight></codeline>
+<codeline lineno="992"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="993"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>num_int_pts<sp/>=<sp/>m_xddot[j].size()<sp/>-<sp/>_rad_tstep_index;</highlight></codeline>
+<codeline lineno="994"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(num_int_pts<sp/>&gt;<sp/>_n_rad_intpts)</highlight></codeline>
+<codeline lineno="995"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>Sufficiently<sp/>into<sp/>simulation<sp/>that</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="996"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>entire<sp/>IRF<sp/>can<sp/>be<sp/>used.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="997"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>num_int_pts<sp/>=<sp/>_n_rad_intpts;</highlight></codeline>
+<codeline lineno="998"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="999"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>RadiationForces(i)<sp/>+=</highlight></codeline>
+<codeline lineno="1000"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_L_rad[i][j]</highlight></codeline>
+<codeline lineno="1001"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.head(num_int_pts)</highlight></codeline>
+<codeline lineno="1002"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.dot(m_xddot[j].segment(_rad_tstep_index,<sp/>num_int_pts));</highlight></codeline>
+<codeline lineno="1003"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1004"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1005"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1006"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1007"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1008"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Decrement<sp/>timestep<sp/>index<sp/>and<sp/>shift<sp/>stored<sp/>xddot<sp/>data<sp/>if<sp/>needed.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="1009"><highlight class="normal"><sp/><sp/>_rad_tstep_index--;</highlight></codeline>
+<codeline lineno="1010"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_rad_tstep_index<sp/>==<sp/>0)</highlight></codeline>
+<codeline lineno="1011"><highlight class="normal"><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>At<sp/>beginning<sp/>of<sp/>allocated<sp/>storage.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="1012"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>6;<sp/>j++)</highlight></codeline>
+<codeline lineno="1013"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="comment">//<sp/>Copy<sp/>most<sp/>recent<sp/>xdddot<sp/>data<sp/>to<sp/>end<sp/>of</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="1014"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>acceleration<sp/>storage<sp/>vector.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="1015"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>m_xddot[j].tail(_n_rad_intpts)<sp/>=<sp/>m_xddot[j].head(_n_rad_intpts);</highlight></codeline>
+<codeline lineno="1016"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1017"><highlight class="normal"><sp/><sp/><sp/><sp/>_rad_tstep_index<sp/>=<sp/>STORAGE_MULTIPLIER<sp/>*<sp/>_n_rad_intpts<sp/>-<sp/>_n_rad_intpts;</highlight></codeline>
+<codeline lineno="1018"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="1019"><highlight class="normal"><sp/><sp/>RadiationForces<sp/>*=<sp/>this-&gt;m_dt;</highlight></codeline>
+<codeline lineno="1020"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>RadiationForces;</highlight></codeline>
+<codeline lineno="1021"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="1022"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1023"><highlight class="normal">Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>1&gt;<sp/>FS_HydroDynamics::ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega)</highlight></codeline>
+<codeline lineno="1024"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="1025"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>i<sp/>=<sp/>{0,<sp/>1};</highlight></codeline>
+<codeline lineno="1026"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>A<sp/>=<sp/><ref refid="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" kindref="member">AddedMass</ref>(omega);</highlight></codeline>
+<codeline lineno="1027"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>B<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" kindref="member">RadiationDamping</ref>(omega);</highlight></codeline>
+<codeline lineno="1028"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>Chi<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" kindref="member">WaveExcitingForceComponents</ref>(omega);</highlight></codeline>
+<codeline lineno="1029"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>6&gt;<sp/>LinDamping;</highlight></codeline>
+<codeline lineno="1030"><highlight class="normal"><sp/><sp/>LinDamping<sp/>=<sp/>m_b.asDiagonal();</highlight></codeline>
+<codeline lineno="1031"><highlight class="normal"><sp/><sp/>Eigen::Matrix&lt;std::complex&lt;double&gt;,<sp/>6,<sp/>6&gt;<sp/>C;</highlight></codeline>
+<codeline lineno="1032"><highlight class="normal"><sp/><sp/>C<sp/>=<sp/>-pow(omega,<sp/>2)<sp/>*<sp/>(A<sp/>+<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>)<sp/>+<sp/>i<sp/>*<sp/>omega<sp/>*<sp/>B<sp/>+<sp/>i<sp/>*<sp/>LinDamping<sp/>+<sp/>this-&gt;c;</highlight></codeline>
+<codeline lineno="1033"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>C.inverse()<sp/>*<sp/>Chi;</highlight></codeline>
+<codeline lineno="1034"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="1035"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1036"><highlight class="normal">std::complex&lt;double&gt;<sp/>FS_HydroDynamics::ComplexAmplitude(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>omega,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j)</highlight></codeline>
+<codeline lineno="1037"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="1038"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>A<sp/>=<sp/><ref refid="classFS__HydroDynamics_1aaf620d47ec27a0b790878a72ef451a65" kindref="member">AddedMass</ref>(omega);</highlight></codeline>
+<codeline lineno="1039"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>B<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a41ed907ab8c75462109d80a04e741b6f" kindref="member">RadiationDamping</ref>(omega);</highlight></codeline>
+<codeline lineno="1040"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>Chi<sp/>=<sp/><ref refid="classFS__HydroDynamics_1a70628226098539b88d1a4c24b6b78969" kindref="member">WaveExcitingForceComponents</ref>(omega);</highlight></codeline>
+<codeline lineno="1041"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>i<sp/>=<sp/>{0,<sp/>1};</highlight></codeline>
+<codeline lineno="1042"><highlight class="normal"><sp/><sp/>std::complex&lt;double&gt;<sp/>Xi;</highlight></codeline>
+<codeline lineno="1043"><highlight class="normal"><sp/><sp/>Xi<sp/>=<sp/>Chi(j)<sp/>/</highlight></codeline>
+<codeline lineno="1044"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(-pow(omega,<sp/>2)<sp/>*<sp/>(A(j,<sp/>j)<sp/>+<sp/>this-&gt;<ref refid="classFS__HydroDynamics_1a3e06f30323b1f5c081b6386367268c1a" kindref="member">M</ref>(j,<sp/>j))<sp/>+<sp/>i<sp/>*<sp/>omega<sp/>*<sp/>B(j,<sp/>j)<sp/>+<sp/>i<sp/>*<sp/>m_b(j)<sp/>+<sp/>this-&gt;c(j,<sp/>j));</highlight></codeline>
+<codeline lineno="1045"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Xi;</highlight></codeline>
+<codeline lineno="1046"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="1047"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1048"><highlight class="normal">std::ostream<sp/>&amp;operator&lt;&lt;(std::ostream<sp/>&amp;out,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics" kindref="compound">FS_HydroDynamics</ref><sp/>&amp;f)</highlight></codeline>
+<codeline lineno="1049"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="1050"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>Freq<sp/>Domain<sp/>File<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_fd_filename<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;.1&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1051"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>L<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_L<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1052"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>gravity<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_grav<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1053"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#<sp/>rho<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.m_rho<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1054"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1055"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#tps<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.fd_am_dmp_tps.transpose()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1056"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#omega<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>f.fd_am_dmp_omega.transpose()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1057"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#inf<sp/>freq<sp/>fd_A<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
+<codeline lineno="1058"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>f.fd_A[0]<sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
+<codeline lineno="1059"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1060"><highlight class="normal"><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;#inf<sp/>freq<sp/>fd_B<sp/>=<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl</highlight></codeline>
+<codeline lineno="1061"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/>f.fd_B[0]<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
+<codeline lineno="1062"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1063"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>out;<sp/></highlight><highlight class="comment">//<sp/>return<sp/>std::ostream<sp/>so<sp/>we<sp/>can<sp/>chain<sp/>calls<sp/>to<sp/>operator&lt;&lt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="1064"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="1065"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1066"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>FS_HydroDynamics::operator()(</highlight></codeline>
+<codeline lineno="1067"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::vector&lt;double&gt;<sp/>&amp;x,<sp/>std::vector&lt;double&gt;<sp/>&amp;dxdt,</highlight></codeline>
+<codeline lineno="1068"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/></highlight><highlight class="comment">/*<sp/>t<sp/>*/</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="1069"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="1070"><highlight class="normal"><sp/><sp/>dxdt[0]<sp/>=<sp/>x[1];</highlight></codeline>
+<codeline lineno="1071"><highlight class="normal"><sp/><sp/>dxdt[1]<sp/>=<sp/>-x[0]<sp/>-<sp/>m_gam<sp/>*<sp/>x[1];</highlight></codeline>
+<codeline lineno="1072"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="1073"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1075"><highlight class="normal">std::string<sp/><ref refid="classFS__HydroDynamics_1a00b58e62e8a768521c504429f7d3e209" kindref="member">FS_HydroDynamics::Version</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER;<sp/>}</highlight></codeline>
+<codeline lineno="1076"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1078"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1aea9287b3ea4964885330ec968b9dbe14" kindref="member">FS_HydroDynamics::MajorVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_MAJOR;<sp/>}</highlight></codeline>
+<codeline lineno="1079"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1081"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1a4bd2e399890b594de7a0fef5beda1f5f" kindref="member">FS_HydroDynamics::MinorVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_MINOR;<sp/>}</highlight></codeline>
+<codeline lineno="1082"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1084"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classFS__HydroDynamics_1ab99d313d6db76a6a3bc29b3e0b172858" kindref="member">FS_HydroDynamics::PatchVersionNumber</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>PROJECT_VER_PATCH;<sp/>}</highlight></codeline>
     </programlisting>
     <location file="src/FS_Hydrodynamics.cpp"/>
   </compounddef>
